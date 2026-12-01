@@ -70,10 +70,10 @@ episodes:
 - 01-introduction.md
 - 02-storage-spaces.md
 - 03-data-management.md
-- setup.md
 
 # Information for Learners
 learners:
+- setup.md
 
 # Information for Instructors
 instructors:
