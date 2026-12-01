@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://demuth.github.io/computing-basics-R/01-introduction.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/02-storage-spaces.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/03-data-management.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/04-Spack.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/05-end-of-basics.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/10-closing-remarks.html</loc>
+  </url>
+  <url>
     <loc>https://demuth.github.io/computing-basics-R/404.html</loc>
   </url>
   <url>
@@ -20,6 +38,24 @@
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/index.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/01-introduction.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/02-storage-spaces.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/03-data-management.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/04-Spack.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/05-end-of-basics.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/10-closing-remarks.html</loc>
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/instructor/404.html</loc>
@@ -58,6 +94,9 @@
     <loc>https://demuth.github.io/computing-basics-R/instructor/reference.html</loc>
   </url>
   <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/vnc.html</loc>
+  </url>
+  <url>
     <loc>https://demuth.github.io/computing-basics-R/instructor-notes.html</loc>
   </url>
   <url>
@@ -71,5 +110,8 @@
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/reference.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/vnc.html</loc>
   </url>
 </urlset>

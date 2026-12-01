@@ -252,6 +252,90 @@
 </div>
 <!--/div.accordion-flush-->
 
+<div class="accordion accordion-flush" id="accordionFlush3">
+  <div class="accordion-item">
+    <div class="accordion-header" id="flush-heading3">
+        <a href="01-introduction.html">2. Online Tutorial Welcome and Introduction</a>
+    </div>
+<!--/div.accordion-header-->
+
+  </div>
+<!--/div.accordion-item-->
+</div>
+<!--/div.accordion-flush-->
+
+<div class="accordion accordion-flush" id="accordionFlush4">
+  <div class="accordion-item">
+    <div class="accordion-header" id="flush-heading4">
+        <a href="02-storage-spaces.html">3. Storage Spaces (2026)</a>
+    </div>
+<!--/div.accordion-header-->
+
+  </div>
+<!--/div.accordion-item-->
+</div>
+<!--/div.accordion-flush-->
+
+<div class="accordion accordion-flush" id="accordionFlush5">
+  <div class="accordion-item">
+    <div class="accordion-header" id="flush-heading5">
+        <a href="03-data-management.html">4. Data Management (2025 updated for metacat/justIN/rucio)</a>
+    </div>
+<!--/div.accordion-header-->
+
+  </div>
+<!--/div.accordion-item-->
+</div>
+<!--/div.accordion-flush-->
+
+<div class="accordion accordion-flush" id="accordionFlush6">
+  <div class="accordion-item">
+    <div class="accordion-header" id="flush-heading6">
+        <a href="04-Spack.html">5. The new Spack code management system</a>
+    </div>
+<!--/div.accordion-header-->
+
+  </div>
+<!--/div.accordion-item-->
+</div>
+<!--/div.accordion-flush-->
+
+<div class="accordion accordion-flush" id="accordionFlush7">
+  <div class="accordion-item">
+    <div class="accordion-header" id="flush-heading7">
+        <a href="05-end-of-basics.html">6. End of the basics lesson - Continue on your own to learn how to build code and submit batch jobs</a>
+    </div>
+<!--/div.accordion-header-->
+
+  </div>
+<!--/div.accordion-item-->
+</div>
+<!--/div.accordion-flush-->
+
+<div class="accordion accordion-flush" id="accordionFlush8">
+  <div class="accordion-item">
+    <div class="accordion-header" id="flush-heading8">
+        <a href="10-closing-remarks.html">7. Closing Remarks</a>
+    </div>
+<!--/div.accordion-header-->
+
+  </div>
+<!--/div.accordion-item-->
+</div>
+<!--/div.accordion-flush-->
+
+<div class="accordion accordion-flush" id="accordionFlush9">
+  <div class="accordion-item">
+    <div class="accordion-header" id="flush-heading9">
+        <a href="vnc.html">8. vnc</a>
+    </div>
+<!--/div.accordion-header-->
+
+  </div>
+<!--/div.accordion-item-->
+</div>
+<!--/div.accordion-flush-->
+
                 </div>
               </div>
             </div>
@@ -327,7 +411,7 @@
         
 <section id="aio-introduction"><p>Content from <a href="introduction.html">Using Markdown</a></p>
 <hr>
-<p>Last updated on 2026-11-29 |
+<p>Last updated on 2026-12-01 |
 
         <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/introduction.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -466,6 +550,1990 @@ to a commonly-asked question.</p>
 </div>
 </div>
 </section><section><h2 class="section-heading" id="math">Math<a class="anchor" aria-label="anchor" href="#math"></a>
+</h2>
+<hr class="half-width">
+<p>One of our episodes contains <span class="math inline">\(\LaTeX\)</span> equations when describing how to
+create dynamic reports with {knitr}, so we now use mathjax to describe
+this:</p>
+<p><code>$\alpha = \dfrac{1}{(1 - \beta)^2}$</code> becomes: <span class="math inline">\(\alpha = \dfrac{1}{(1 - \beta)^2}\)</span></p>
+<p>Cool, right?</p>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul>
+<li>Use <code>.md</code> files for episodes when you want static
+content</li>
+<li>Use <code>.Rmd</code> files for episodes when you need to generate
+output</li>
+<li>Run <code>sandpaper::check_lesson()</code> to identify any issues
+with your lesson</li>
+<li>Run <code>sandpaper::build_lesson()</code> to preview your lesson
+locally</li>
+</ul>
+</div>
+</div>
+</div>
+<!--
+Place links that you need to refer to multiple times across pages here. Delete
+any links that you are not going to use.
+ -->
+</section></section><section id="aio-01-introduction"><p>Content from <a href="01-introduction.html">Online Tutorial Welcome and Introduction</a></p>
+<hr>
+<p>Last updated on 2026-12-01 |
+
+        <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/01-introduction.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
+<div class="text-end">
+          <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
+        </div>
+<p>{% include 01-introduction.toc.md %} ## DUNE Computing Consortium</p>
+<p>The DUNE Computing Consortium works to establish a global computing
+network that will handle the massive data streams produced by
+distributing these across the computing grid. Selected consortia members
+coordinate DUNE computing activities to new members to acquaint them
+with the specific and DUNE software and resources.</p>
+<p>DUNE Computing Consortium Coordinator: Michael Kirby (Brookhave
+National Laboratory)</p>
+<p>This is a short 3 hour version of the basics which follows the agenda
+at <a href="https://indico.fnal.gov/event/75882/" class="external-link">Indico 75882</a>.</p>
+<p>We will be adding/offering additional tutorials. An important recent
+one is:</p>
+<p><a href="https://indico.cern.ch/event/1461779/" class="external-link">The LArSoft tutorial
+at CERN, February 3-7, 2025</a> password on the <a href="https://wiki.dunescience.org/wiki/Computing_tutorials" class="external-link">tutorials
+page</a></p>
+<p><a href="https://wiki.dunescience.org/wiki/Computing_tutorials" class="external-link">Also
+check out the longer list of DUNE computing tutorials</a> (collaborators
+only)</p>
+<div class="section level3">
+<h3 id="workshop-welcome-and-introduction-video-from-september-2026">Workshop Welcome and Introduction Video from September 2026<a class="anchor" aria-label="anchor" href="#workshop-welcome-and-introduction-video-from-september-2026"></a>
+</h3>
+<!--
+The session will be captured on video a placed here after the workshop for asynchronous study.
+A similar session from May 2022 was captured for your asynchronous review.
+-->
+<!--
+01-DUNE_Computing_Unicamp_20260912-Welcome.mp4 https://youtu.be/J2QcIQc_dlw
+-->
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/J2QcIQc_dlw" title="01-DUNE_Computing_Unicamp_20260912-Welcome" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+</iframe>
+</center>
+<p><a href="https://www.youtube.com/playlist?list=PLeEzdJBclJ6I" class="external-link">Link to
+Full Unicamp 2026 Video Playlist</a></p>
+<!--
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Yfa5SQlc8yM" title="DUNE Computing Tutorial Dec 2024 Introduction" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</center>
+-->
+<p>Archive: earlier version: <a href="https://youtu.be/Yfa5SQlc8yM" class="external-link">DUNE
+Computing Tutorial Dec 2024 Introduction</a></p>
+</div>
+<section><h2 class="section-heading" id="people-you-will-meet-in-the-version-of-the-training">People you will meet in the version of the training<a class="anchor" aria-label="anchor" href="#people-you-will-meet-in-the-version-of-the-training"></a>
+</h2>
+<hr class="half-width">
+<ul>
+<li>Heidi Schellman (Oregon State) and Dave DeMuth (Valley City State
+University) the training coordinators</li>
+<li>Nilay Bostan (Marmara University, Türkiye)</li>
+<li>Ken Herner (FNAL) - head of US DUNE Computing Operations</li>
+<li>Steve Timm (FNAL) - DUNE Data Management lead</li>
+<li>Aaron Higuera (Rice) - Data Collection Manager and Production
+Lead</li>
+<li>Gavin S. Davies (Mississippi) - DUNE Global Software Technical
+Lead</li>
+</ul>
+<p><a href="https://docs.google.com/presentation/d/1h9T9U2wYeICoCtuXq8ol7tAUohyKMRUhmOQsViqZ3PI/edit?usp=sharing" class="external-link">Slides
+on the Unicamp participant demographics</a></p>
+</section><section><h2 class="section-heading" id="basic-setup-reminder">Basic setup reminder<a class="anchor" aria-label="anchor" href="#basic-setup-reminder"></a>
+</h2>
+<hr class="half-width">
+<p>You should have gone through the <a href="%7B%7B%20site.baseurl%20%7D%7D/setup">setup sequence</a></p>
+<p>As a reminder you need to choose between running on sl7 in a
+container or al9. You do NOT want to mix them.</p>
+<p>You also need to be starting in a clean terminal session. We
+recommend not having a <code>.profile</code> or <code>.login</code> at
+all and deliberately creating setup scripts that you source whenever you
+start using DUNE code.</p>
+<p>If you did the setup you made one of these in your home area.</p>
+<pre><code>source dune_presetup_2026_al9.sh
+# We just renamed these so you may still have dune_presetup_2025_al9.sh</code></pre>
+<p>{: .language-bash}</p>
+<p>Here are some example scripts that do most of the setups explained in
+this tutorial. You need to store these in your home area, source them
+every time you log in, and possibly update them as code versions
+evolve.</p>
+<ul>
+<li><p><a href="%7B%7B%20site.baseurl%20%7D%7D/sl7_setup">SL7
+setup</a></p></li>
+<li><p><a href="%7B%7B%20site.baseurl%20%7D%7D/al9_setup">AL9 setup</a>
+RECOMMENDED</p></li>
+</ul>
+<blockquote>
+<h2 id="if-you-run-into-problems-check-out-the-common-error-messages-page-and-the-faq-page">If
+you run into problems, check out the <a href="%7B%7B%20site.baseurl%20%7D%7D/ErrorMessages">Common Error
+Messages</a> page and the <a href="https://github.com/orgs/DUNE/projects/19/" class="external-link">FAQ page</a>
+</h2>
+<p>if that doesn’t help, use Slack to ask us about the problem - there
+is always a new one cropping up. {: .challenge}</p>
+</blockquote>
+<!-- ## Instructional Crew -->
+<!-- **Organizers:**
+- Heidi Schellman (Oregon State University /FNAL)
+- David DeMuth (Valley City State University)
+
+**Module Authors (in order of appearance in the schedule):**
+- Michael Kirby (FNAL): storage spaces
+- Steven Timm (FNAL): data management
+- Tom Junk (FNAL): art and LArSoft
+
+
+**Mentors**
+- Amit Bashyal (ANL)
+- Aaron Higuera (Rice University)
+- Pengfei Ding (FNAL)
+- Barnali Chowdury (ANL)
+- Nilay Bostan (University of Iowa) -->
+</section><section><h2 class="section-heading" id="support">Support<a class="anchor" aria-label="anchor" href="#support"></a>
+</h2>
+<hr class="half-width">
+<!--
+There will be live documents linked from [Indico][indico-event-link] for each [Zoom][zoom-link] session. You can write questions there, anonymously or not, and experts will reply. The chat on Zoom can quickly saturate so this is a more convenient solution and proved very successful at the previous training. We will collect all questions and release a Q&A after the event.
+--><p>You must be on the DUNE Collaboration member list and have a valid
+FNAL or CERN account. See the old [Indico Requirement
+page][indico-event-requirements] for more information. Windows users are
+invited to review the <a href="%7B%7B%20site.baseurl%20%7D%7D/Windows.html">Windows Setup
+page</a>.</p>
+<p>You should join the DUNE Slack instance and look in <a href="https://dunescience.slack.com/archives/C02TJDHUQPR" class="external-link">#computing-training-basics</a>
+for help with this tutorial</p>
+<p>go to <a href="https://atwork.dunescience.org/tools/" class="external-link">https://atwork.dunescience.org/tools/</a>
+scroll down to Slack and request an invite. Please do not do this if you
+are already in DUNE Slack.</p>
+<p>The livedoc is here <a href="https://docs.google.com/document/d/1lFJmNGIPYaqGWQxGzisxleJYUH6t8_Be20P8t4iixqk/edit?usp=sharing" class="external-link">livedoc</a></p>
+</section><section><h2 class="section-heading" id="extra-bonus-">Extra bonus.<a class="anchor" aria-label="anchor" href="#extra-bonus-"></a>
+</h2>
+<hr class="half-width">
+<p>This lesson comes with extras - go to the top of the page and click
+on extras to get a pulldown menu of useful items.</p>
+<p><img src="fig/extras.png" alt="Extras List" class="figure">{: .image-with-shadow
+}</p>
+<p>{%include links.md%}</p>
+<!--[indico-event-link]: https://indico.fnal.gov/event/59762/
+[slack-join-link]: https://dunescience.slack.com/
+[zoom-link]: https://fnal.zoom.us/
+[indico-event-requirements]: https://indico.fnal.gov/event/59762/page/3229-requirements
+-->
+<!--
+Place links that you need to refer to multiple times across pages here. Delete
+any links that you are not going to use.
+ -->
+</section></section><section id="aio-02-storage-spaces"><p>Content from <a href="02-storage-spaces.html">Storage Spaces (2026)</a></p>
+<hr>
+<p>Last updated on 2026-12-01 |
+
+        <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/02-storage-spaces.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
+<div class="text-end">
+          <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
+        </div>
+<p>{% include 02-storage-spaces.toc.md %}</p>
+<div class="section level4">
+<h4 id="workshop-video-for-storage-spaces-from-september-2026">Workshop Video for Storage Spaces from September 2026<a class="anchor" aria-label="anchor" href="#workshop-video-for-storage-spaces-from-september-2026"></a>
+</h4>
+<!--
+The session will be captured on video a placed here after the workshop for asynchronous study.
+-->
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/RrH4L_beS2c" title="04-DUNE_Computing_Unicamp_20260912-Data-Storage" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+</iframe>
+</center>
+<!--
+04-DUNE_Computing_Unicamp_20260912-Data-Storage.mp4 https://youtu.be/RrH4L_beS2c
+-->
+<p><a href="https://www.youtube.com/playlist?list=PLeEzdJBclJ6I" class="external-link">Link to
+Full Unicamp 2026 Video Playlist</a></p>
+<!--
+### Workshop Storage Spaces Video from December 2024
+-->
+<!--
+The session will be captured on video a placed here after the workshop for asynchronous study.
+A similar session from May 2022 was captured for your asynchronous review.
+-->
+<!--
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/5dX2BsgW05Y" title="DUNE Computing Tutorial Dec 2024 Storage Spaces" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</center>
+-->
+<p>Archive of an earlier version of this storage spaces training: <a href="https://youtu.be/5dX2BsgW05Y" class="external-link">DUNE Computing Tutorial Dec 2024
+Storage Spaces</a></p>
+</div>
+<section><h2 class="section-heading" id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a>
+</h2>
+<hr class="half-width">
+<p>There are five types of storage volumes that you will encounter at
+Fermilab (or CERN):</p>
+<ul>
+<li>local hard drives</li>
+<li>network attached storage</li>
+<li>large-scale, distributed storage</li>
+<li>Rucio Storage Elements (RSE’s) (a specific type of large-scale,
+distributed storage)</li>
+<li>CERN Virtual Machine File System (CVMFS)</li>
+</ul>
+<p>Each has its own advantages and limitations, and knowing which one to
+use when isn’t all straightforward or obvious. But with some amount of
+foresight, you can avoid some of the common pitfalls that have caught
+out other users.</p>
+</section><section><h2 class="section-heading" id="vocabulary">Vocabulary<a class="anchor" aria-label="anchor" href="#vocabulary"></a>
+</h2>
+<hr class="half-width">
+<p><strong>What is POSIX?</strong> A volume with POSIX access (Portable
+Operating System Interface <a href="https://en.wikipedia.org/wiki/POSIX" class="external-link">Wikipedia</a>) allow users to
+directly read, write and modify using standard commands, e.g. using bash
+scripts, fopen(). In general, volumes mounted directly into the
+operating system.</p>
+<p><strong>What is meant by ‘grid accessible’?</strong> Volumes that are
+grid accessible require specific tool suites to handle data stored
+there. Grid access to a volume is NOT POSIX access. This will be
+explained in the following sections.</p>
+<p><strong>What is immutable?</strong> A file that is immutable means
+that once it is written to the volume it cannot be modified. It can only
+be read, moved, or deleted. This property is in general a restriction
+imposed by the storage volume on which the file is stored. Not a good
+choice for code or other files you want to change.</p>
+</section><section><h2 class="section-heading" id="interactive-storage-volumes---mounted-on-dunegpvmxx-fnal-gov-or-lxplus-cern-ch">Interactive storage volumes - mounted on dunegpvmXX.fnal.gov or
+lxplus.cern.ch<a class="anchor" aria-label="anchor" href="#interactive-storage-volumes---mounted-on-dunegpvmxx-fnal-gov-or-lxplus-cern-ch"></a>
+</h2>
+<hr class="half-width">
+<div class="section level3">
+<h3 id="your-home-area">Your home area<a class="anchor" aria-label="anchor" href="#your-home-area"></a>
+</h3>
+<p>Your home area is similar to the user’s local hard drive but network
+mounted * access speed to the volume very high, on top of full POSIX
+access * network volumes are NOT safe to store certificates and tickets
+* important: users have a single home area at FNAL used for all
+experiments * not accessible from grid worker nodes * not for code
+development (home area is 5 GB)</p>
+<div class="section level4">
+<h4 id="at-fermilab">at Fermilab<a class="anchor" aria-label="anchor" href="#at-fermilab"></a>
+</h4>
+<ul>
+<li>you need a valid Kerberos ticket in order to access files in your
+Home area</li>
+<li>periodic snapshots are taken so you can recover deleted files.
+(/nashome/.snapshot)</li>
+<li>permissions are set so your collaborators cannot see files in your
+home area</li>
+</ul>
+</div>
+<div class="section level4">
+<h4 id="at-cern">at CERN<a class="anchor" aria-label="anchor" href="#at-cern"></a>
+</h4>
+<ul>
+<li>CERN uses AFS for your home area</li>
+<li><a href="https://twiki.cern.ch/twiki/bin/view/Main/HowtoUseLxplus" class="external-link">AFS info
+from CERN</a></li>
+</ul>
+<blockquote>
+<h2 id="note-your-home-area-is-small-and-private">Note: your home area
+is small and private</h2>
+<p>You want to use your home area for things that only you should see.
+If you want to share files with collaborators you need to put them in
+the /app/ or /data/ areas described below. {: .callout}</p>
+</blockquote>
+<!-- FIXME - notes on caches for VNC/VScode PIP -->
+</div>
+</div>
+<div class="section level3">
+<h3 id="locally-mounted-volumes">Locally mounted volumes<a class="anchor" aria-label="anchor" href="#locally-mounted-volumes"></a>
+</h3>
+<p>local volumes are physical disks, mounted directly on the computer *
+physically inside the computer node you are remotely accessing * mounted
+on the machine through the motherboard (not over network) * used as
+temporary storage for infrastructure services (e.g. /var, /tmp,) * can
+be used to store certificates and tickets. (These are saved there
+automatically with owner-read enabled and other permissions disabled.) *
+usually very small and should not be used to store data files or for
+code development * files on these volumes are not backed up</p>
+</div>
+<div class="section level3">
+<h3 id="network-attached-storage-nas">Network Attached Storage (NAS)<a class="anchor" aria-label="anchor" href="#network-attached-storage-nas"></a>
+</h3>
+<p>NAS elements behave similarly to a locally mounted volume. *
+functions similar to services such as Dropbox or OneDrive * fast and
+stable POSIX access to these volumes * volumes available only on a
+limited number of computers or servers * not available on grid computing
+(FermiGrid, Open Science Grid, WLCG, HPC, etc.) #### At Fermilab *
+/exp/dune/app/users/….<yourdir> has periodic snapshots in
+/exp/dune/app/….<yourdir>/.snap, but /exp/dune/data does NOT * easy to
+share files with colleagues using /exp/dune/data and /exp/dune/app * See
+the <a href="https://fifewiki.fnal.gov/wiki/Ceph" class="external-link">Ceph</a> documentation
+for details on those systems. #### At CERN At CERN the analog is EOS See
+<a href="https://cern.service-now.com/service-portal?id=kb_article&amp;n=KB0001998" class="external-link">EOS</a>
+for information about using EOS</yourdir></yourdir></p>
+</div>
+<div class="section level3">
+<h3 id="grid-accessible-storage-volumes---dcache">Grid-accessible storage volumes - dCache<a class="anchor" aria-label="anchor" href="#grid-accessible-storage-volumes---dcache"></a>
+</h3>
+<p>The following areas are dCache volumes that are grid accessible via
+methods such as <code>xrdcp/xrootd</code> and <code>ifdh</code>. You can
+read files residing in dCache across DUNE if you have the appropriate
+authorization. Writing files may require special permissions.</p>
+<p>Whenever possible, these storage elements should be accessed via
+<code>ifdh</code> or <code>xrootd</code> rather than cp or scp (see next
+section) as the visible NFS mount points on interactive nodes are slow,
+unstable, and can cause the node to become unusable.</p>
+<ul>
+<li>At Fermilab, an instance of dCache+CTA is used for large-scale,
+distributed storage with capacity for more than 100 PB of storage and
+O(10000) connections.</li>
+<li>At CERN, the analog is EOS+CTA</li>
+</ul>
+<p>At Fermilab (CTA) and CERN (CTA), some files are backed up to tape
+and may not be immediately accessible.</p>
+<p>DUNE also maintains disk copies of most recent files across many
+sites worldwide.</p>
+<p>Here are the different dCache volumes:</p>
+<div class="section level4">
+<h4 id="persistent-dcache">Persistent dCache<a class="anchor" aria-label="anchor" href="#persistent-dcache"></a>
+</h4>
+<p><code>/pnfs/dune/persistent/</code> is “persistent” storage. If a
+file is in persistent dCache, the data in the file is actively available
+for reads at any time and will not be removed until manually deleted by
+user. The persistent dCache contains 3 logical areas:</p>
+<ol style="list-style-type: decimal">
+<li><p><code>/pnfs/dune/persistent/users</code> in which every user has
+a quota up to 5TB total</p></li>
+<li><p><code>/pnfs/dune/persistent/physicsgroups</code>. This is
+dedicated for DUNE Physics groups and managed by the respective physics
+conveners of those physics groups. <a href="https://wiki.dunescience.org/wiki/DUNE_Computing/Using_the_Physics_Groups_Persistent_Space_at_Fermilab" class="external-link">Physics
+Groups Persistent Space</a> gives more details on how to get access to
+these groups. In general, if you need to store more than 5TB in
+persistent dCache you should be working with the Physics Groups
+areas.</p></li>
+<li><p>the “staging” area <code>/pnfs/dune/persistent/staging</code>
+which is not accessible by regular users but is by far the largest of
+the three. It is used for official datasets.</p></li>
+</ol>
+</div>
+<div class="section level4">
+<h4 id="scratch-dcache">Scratch dCache<a class="anchor" aria-label="anchor" href="#scratch-dcache"></a>
+</h4>
+<p><code>/pnfs/dune/scratch/</code> is a large volume shared across all
+experiments. When a new file is written to scratch space, old files are
+removed in order to make room for the newer file. Removal is based on
+Least Recently Utilized (LRU) policy, and performed by an automated
+daemon. In DUNE the most common use of this volume is for writing output
+from grid batch jobs.</p>
+</div>
+<div class="section level4">
+<h4 id="tape-backed-dcache">Tape-backed dCache<a class="anchor" aria-label="anchor" href="#tape-backed-dcache"></a>
+</h4>
+<p>Tape-backed disk based storage areas that have their contents
+mirrored to permanent storage on CTA tape.</p>
+<p>Files are not available for immediate read on disk, but needs to be
+‘staged’ from tape first (<a href="https://www.youtube.com/watch?v=kiNWOhl00Ao" class="external-link">see video of a tape
+storage robot</a>).</p>
+<!-- **Resilient dCache**: NOTE: DIRECT USAGE is being phased out and if the Rapid Code Distribution function in POMS/jobsub does not work for you, consult with the FIFE team for a solution (handles custom user code for their grid jobs, often in the form of a tarball. Inappropriate to store any other files here (NO DATA OR NTUPLES)). -->
+</div>
+<div class="section level4">
+<h4 id="rucio-storage-elements">Rucio Storage Elements<a class="anchor" aria-label="anchor" href="#rucio-storage-elements"></a>
+</h4>
+<p>Rucio Storage Elements (or RSEs) are storage elements provided by
+collaborating institutions for official DUNE datasets. Data stored in
+DUNE RSE’s must be fully cataloged in the [metacat][metacat] catalog and
+is managed by the DUNE data management team. This is where you find the
+official data samples.</p>
+<p>See the <a href="%7B%7B%20site.baseurl%20%7D%7D/03-data-management">data
+management</a> lesson for much more information about using the
+<code>rucio</code> system to find official data.</p>
+<blockquote>
+<h2 id="reminder---when-reading-from-dcache-always-use-the-xroot-root-syntax-not-direct-pnfs">Reminder
+- When reading from dcache always use the xroot root: syntax, not direct
+/pnfs</h2>
+<p>The Fermilab dcache areas have NFS mounts. These are for your
+convenience, they allow you to look at the directory structure and, for
+example, remove files. However, NFS access is slow, inconsistent, and
+can hang the machine if I/O heavy processes use it. Always use the
+<code>xroot root://&lt;site&gt;</code> … when reading/accessing files
+instead of <code>/pnfs/</code> directly. Once you have your dune
+environment set up the <code>pnfs2xrootd</code> command can do the
+conversion to <code>root:</code> format for you (only for files at FNAL
+for now). {: .callout}</p>
+</blockquote>
+</div>
+</div>
+<div class="section level3">
+<h3 id="cvmfs">CVMFS<a class="anchor" aria-label="anchor" href="#cvmfs"></a>
+</h3>
+<p>CVMFS is the CERN Virtual Machine File System is a centrally managed
+storage area that is distributed over the network, and utilized to
+distribute common software and a limited set of reference files. CVMFS
+is mounted over the network, and can be utilized on grid nodes,
+interactive nodes, and personal desktops/laptops. It is read only, and
+the most common source for centrally maintained versions of experiment
+software libraries/executables. CVMFS is mounted at <code>/cvmfs/</code>
+and access is POSIX-like, but read only.</p>
+<p>See <a href="%7B%7B%20site.baseurl%20%7D%7D/02.3-cvmfs">CVMFS</a> for
+more information.</p>
+<blockquote>
+<h2 id="side-note-what-is-my-quota">Side note: What is my quota?</h2>
+<p>We use multiple systems so there are multiple ways for checking your
+disk quota.</p>
+<blockquote>
+<h2 id="your-home-area-at-fnal">Your home area at FNAL</h2>
+<pre><code><span><span class="va">quota</span> <span class="op">-</span><span class="va">u</span> <span class="op">-</span><span class="va">m</span> <span class="op">-</span><span class="va">s</span></span></code></pre>
+<p>{: ..language-bash} {: .solution} ## Your home area at CERN
+<sub></sub>~ fs listquota <sub></sub>~ {: ..language-bash} {: .solution}
+## The /app/ and /data/ areas at FNAL</p>
+<p>These use the Ceph file system which has directory quotas instead of
+user quotas. See the quota section of: <a href="https://fifewiki.fnal.gov/wiki/Ceph#Quotas" class="external-link">https://fifewiki.fnal.gov/wiki/Ceph#Quotas</a></p>
+<p>The most useful commands for general users are <sub></sub>~ getfattr
+-n ceph.quota.max_bytes /exp/dune/app/users/<span class="math inline">\(USER
+getfattr -n ceph.quota.max_bytes /exp/dune/data/users/\)</span>USER
+<sub></sub>~ {: ..language-bash} {: .solution} ## EOS at CERN</p>
+<pre><code>export EOS_MGM_URL=root://eosuser.cern.ch
+eos quota</code></pre>
+<p>{: ..language-bash} {: .solution} ## Fermilab dCache</p>
+<p>To see your persistent usage visit <a href="https://fifemon.fnal.gov/monitor/d/000000175/dcache-persistent-usage-by-vo?orgId=1&amp;var-VO=dune" class="external-link">here</a>
+(bottom left) or go to <a href="https://fndca.fnal.gov/cgi-bin/quota.py" class="external-link">https://fndca.fnal.gov/cgi-bin/quota.py</a>
+- you need to be on the Fermilab VPN - otherwise it sits there not
+loading.</p>
+<p>{: .solution} {: .challenge}</p>
+</blockquote>
+</blockquote>
+</div>
+</section><section><h2 class="section-heading" id="summary-on-storage-spaces">Summary on storage spaces<a class="anchor" aria-label="anchor" href="#summary-on-storage-spaces"></a>
+</h2>
+<hr class="half-width">
+<p>Full documentation: <a href="https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Understanding_storage_volumes" class="external-link">Understanding
+Storage Volumes</a></p>
+<p>|————-+——————+———-+————-+—————-+————+————–+———–| | | Quota/Space |
+Retention Policy | Tape Backed? | Retention Lifetime on disk | Use for |
+Path | Grid Accessible |
+|————-+——————+———-+————-+—————-+————+————–+———–| | Home Area (NFS mount)
+| Yes (~10 GB) | Centrally Managed by ITD | No | Until manually deleted
+| Storing global environment scripts (All FNAL Exp) |
+/nashome/&lt;letter&gt;/&lt;uid&gt;| No |
+|————-+——————+———-+————-+—————-+————+————–+———–| | NAS Data | Yes (~1
+TB)/ 62 TB total | Managed by Experiment | No | Until manually deleted |
+Storing final analysis samples | /exp/dune/data | No |
+|————-+——————+———-+————-+—————-+————+————–+———–| | NAS App | Yes (~100
+GB)/ ~50 TB total | Managed by Experiment | No | Until manually deleted
+| Storing and compiling software | /exp/dune/app | No |
+|————-+——————+———-+————-+—————-+————+————–+———–| | Persistent dCache |
+Yes(5)/~400 TB/exp | Managed by User/Exp| No| Until manually deleted |
+immutable files w/ long lifetime | /pnfs/dune/persistent/users | Yes |
+|————-+——————+———-+————-+—————-+————+————–+———–| | Persistent PhysGrp |
+Yes(50)/~500 TB/exp | Managed by PhysGrp| No| Until manually deleted |
+immutable files w/ long lifetime | /pnfs/dune/persistent/physicsgroups |
+Yes | |————-+——————+———-+————-+—————-+————+————–+———–| | Scratch dCache
+| No/no limit | LRU eviction - least recently used file deleted | No |
+Varies, ~30 days (<em>NOT</em> guaranteed) | immutable files w/ short
+lifetime | /pnfs/dune/scratch | Yes |
+|————-+——————+———-+————-+—————-+————+————–+———–| | Tape backed| dCache
+No/O(40) PB | LRU eviction (from disk) | Yes | Approx 30 days |
+Long-term archive | /pnfs/dune/… | Yes |
+|————-+——————+———-+————-+—————-+————+————–+———–| | Rucio | 25 PB |
+Centrally Managed by DUNE | Yes | Each file has retention policy |
+Official DUNE Data samples | use rucio/justIN to access| Yes |
+|————-+——————+———-+————-+—————-+————+————–+———–|</p>
+<p><img src="fig/Storage2026.png" alt="Storage Picture" class="figure">{:
+.image-with-shadow }</p>
+</section><section><h2 class="section-heading" id="monitoring-and-usage">Monitoring and Usage<a class="anchor" aria-label="anchor" href="#monitoring-and-usage"></a>
+</h2>
+<hr class="half-width">
+<p>Remember that these volumes are not infinite, and monitoring your and
+the experiment’s usage of these volumes is important to smooth access to
+data and simulation samples. To see your persistent usage visit <a href="https://fifemon.fnal.gov/monitor/d/000000175/dcache-persistent-usage-by-vo?orgId=1&amp;var-VO=dune" class="external-link">here</a>
+(bottom left):</p>
+<p>And to see the total volume usage at Rucio Storage Elements around
+the world:</p>
+<!-- FIXME - make a table of how to check quotas -->
+<p><strong>Resource</strong> <a href="https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/70a0baa0-8a3b-11ef-9dc8-5d2d451cf204?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-1d,to:now))&amp;_a=(description:'',filters:!(),fullScreenMode:!f,options:(hidePanelTitles:!f,useMargins:!t),query:(language:kuery,query:''),timeRestore:!t,title:'Rucio%20Overview',viewMode:view)" class="external-link">DUNE
+Rucio Storage</a></p>
+<blockquote>
+<h2 id="note---do-not-blindly-copy-files-from-personal-machines-to-dune-systems.">Note
+- do not blindly copy files from personal machines to DUNE systems.</h2>
+<p>You may have files on your personal machine that contain personal
+information, licensed software or (god forbid) malware or pornography.
+Do not transfer any files from your personal machine to DUNE machines
+unless they are directly related to work on DUNE. You must be fully
+aware of any file’s contents. We have seen it all and we do not want to.
+{: .callout}</p>
+</blockquote>
+<div class="section level3">
+<h3 id="the-df-command">The df command<a class="anchor" aria-label="anchor" href="#the-df-command"></a>
+</h3>
+<p>To find out what types of volumes are available on a node can be
+achieved with the command <code>df</code>. The <code>-h</code> is for
+<em>human readable format</em>. It will list a lot of information about
+each volume (total size, available size, mount point, device location).
+<sub></sub>~ df -h <sub></sub>~ {: .language-bash}</p>
+<blockquote>
+<h2 id="exercise-1">Exercise 1</h2>
+<p>From the output of the <code>df -h</code> command, identify: 1. the
+home area 2. the NAS storage spaces 3. the different dCache volumes {:
+.challenge}</p>
+</blockquote>
+</div>
+</section><section><h2 class="section-heading" id="global-data-access-tools">Global data access tools<a class="anchor" aria-label="anchor" href="#global-data-access-tools"></a>
+</h2>
+<hr class="half-width">
+<p>This section will teach you the main tools and commands to display
+storage information and access data.</p>
+<div class="section level3">
+<h3 id="authentication-for-dcache">authentication for dCache<a class="anchor" aria-label="anchor" href="#authentication-for-dcache"></a>
+</h3>
+<p>Fast access to data in dCache volumes requires authentication. See <a href="%7B%7B%20site.baseurl%20%7D%7D/Tokens">Tokens</a> for instruction
+on authenticating via tokens.</p>
+<blockquote>
+<h2 id="exercise-2">Exercise 2</h2>
+<ul>
+<li>use the instructions at <a href="%7B%7B%20site.baseurl%20%7D%7D/Tokens">Tokens</a> to get a
+token</li>
+<li>issue the command:</li>
+</ul>
+<pre><code><span><span class="va">httokendecode</span></span></code></pre>
+<p>{: .language-bash} to check that you have a token {: .challenge}</p>
+</blockquote>
+</div>
+<div class="section level3">
+<h3 id="ifdh">ifdh<a class="anchor" aria-label="anchor" href="#ifdh"></a>
+</h3>
+<p><code>ifdh</code> stands for Intensity Frontier Data Handling. It is
+a Fermilab specific tool suite that facilitates selecting the
+appropriate data transfer method from many possibilities while
+protecting shared resources from overload. You may see <em>ifdhc</em>,
+where <em>c</em> refers to <em>client</em>.</p>
+<p><code>ifdh</code> is useful if you want to make directories and write
+files at Fermilab. If you just want to read files, the
+<code>xroot</code> system (described below) works globally.</p>
+<!-- > ## Note
+>  `ifdh` is much more efficient than NFS file access.  Please use it and/or `xrdcp/xrootd` when accessing remote files.
+{: .challenge} -->
+</div>
+<div class="section level3">
+<h3 id="example-of-an-ifdh-copy">example of an ifdh copy<a class="anchor" aria-label="anchor" href="#example-of-an-ifdh-copy"></a>
+</h3>
+<p>Here is an example of copying a file. Refer to the <a href="%7B%7B%20site.baseurl%20%7D%7D/setup.html">Mission Setup</a> for
+the setups.</p>
+<p>Do the standard <a href="%7B%7B%20site.baseurl%20%7D%7D/al9_setup">al9 setup</a></p>
+<p>once you are set up <sub></sub>~ export IFDH_TOKEN_ENABLE=1 # only
+need to do this once ifdh cp
+root://fndcadoor.fnal.gov:1094/pnfs/fnal.gov/usr/dune/tape_backed/dunepro/physics/full-reconstructed/2023/mc/out1/MC_Winter2023_RITM1592444_reReco/54/05/35/65/NNBarAtm_hA_BR_dune10kt_1x2x6_54053565_607_20220331T192335Z_gen_g4_detsim_reco_65751406_0_20230125T150414Z_reReco.root
+/dev/null <sub></sub>~ {: .language-bash}</p>
+<p>This should go quickly as you are not actually writing the file.</p>
+<!-- FIXME - make certain we have a valid file -->
+<p>Note, if the destination for an <code>ifdh cp</code> command is a
+directory instead of filename with full path, you have to add the “-D”
+option to the command line.</p>
+<p>Prior to attempting the first exercise, please take a look at the
+full list of IFDH commands, to be able to complete the exercise. In
+particular, <code>cp</code>, <code>rmdir</code>,</p>
+<p><strong>Resource:</strong> <a href="https://github.com/fnal-fife/ifdhc/wiki/Ifdh-commands" class="external-link">ifdh
+commands</a></p>
+<blockquote>
+<h2 id="exercise-3">Exercise 3</h2>
+<p>use normal <code>mkdir</code> to create a directory in your dCache
+scratch area (/pnfs/dune/scratch/users/<span class="math inline">\({USER}/) called "DUNE_tutorial_2026"
+Using the `ifdh command, complete the following tasks:
+* copy /exp/dune/app/users/\)</span>{USER}/my_first_login.txt file to
+that directory * copy the my_first_login.txt file from your dCache
+scratch directory (i.e. DUNE_tutorial_2026) to /dev/null * remove the
+directory DUNE_tutorial_2026 * create the directory
+DUNE_tutorial_2026_data_file Note, if the destination for an ifdh cp
+command is a directory instead of filename with full path, you have to
+add the “-D” option to the command line. Also, for a directory to be
+deleted, it must be empty.</p>
+<p>Note <code>ifdh</code> no longer has a <code>mkdir</code> command as
+it auto-creates directories. In this example, we use the NFS command
+<code>mkdir</code> directly for clarity.</p>
+<blockquote>
+<h2 id="answer">Answer</h2>
+<pre><code>mkdir /pnfs/dune/scratch/users/${USER}/DUNE_tutorial_2026
+ifdh cp -D /exp/dune/app/users/${USER}/my_first_login.txt /pnfs/dune/scratch/users/${USER}/DUNE_tutorial_2026
+ifdh cp /pnfs/dune/scratch/users/${USER}/DUNE_tutorial_2026/my_first_login.txt /dev/null
+ifdh rm /pnfs/dune/scratch/users/${USER}/DUNE_tutorial_2026/my_first_login.txt
+ifdh rmdir /pnfs/dune/scratch/users/${USER}/DUNE_tutorial_2026
+mkdir /pnfs/dune/scratch/users/${USER}/DUNE_tutorial_2026_data_file</code></pre>
+<p>{: .language-bash} {: .solution} {: .challenge}</p>
+</blockquote>
+</blockquote>
+</div>
+<div class="section level3">
+<h3 id="xrootd">xrootd<a class="anchor" aria-label="anchor" href="#xrootd"></a>
+</h3>
+<p>The eXtended ROOT daemon (xrootd) is a software framework designed
+for accessing data from various architectures in a complete scalable way
+(in size and performance).</p>
+<p>XRootD is most suitable for read-only data access. <a href="https://xrootd.slac.stanford.edu/docs.html" class="external-link">XRootD Man
+pages</a></p>
+<div class="section level4">
+<h4 id="xrootd-or-ifdh">xrootd or ifdh?<a class="anchor" aria-label="anchor" href="#xrootd-or-ifdh"></a>
+</h4>
+<p><code>ifdh</code> is Fermilab specific while <code>xrootd</code> can
+access any DUNE dCache server.</p>
+<p><code>ifdh</code> handles some of the server details internally while
+<code>xrootd</code> expects special XRoot Uniform Identifies (URI’s)
+that include the server info.</p>
+</div>
+<div class="section level4">
+<h4 id="a-test">a test<a class="anchor" aria-label="anchor" href="#a-test"></a>
+</h4>
+<p>Issue the following command. Please look at the input and output of
+the command, and recognize that this is a listing of
+/pnfs/dune/scratch/users/${USER}/DUNE_tutorial_2026 Try and understand
+how the translation between a NFS path and an xrootd URI could be done
+by hand if you needed to do so.</p>
+<pre><code>xrdfs root://fndcadoor.fnal.gov:1094/ ls /pnfs/fnal.gov/usr/dune/scratch/users/${USER}/</code></pre>
+<p>{: .language-bash}</p>
+<p>Note that you use the xrootd_urls to stream remote data.</p>
+<p>It can be implemented in standalone C++ as</p>
+<pre><code>TFile * thefile = TFile::Open(&lt;xrootd_uri&gt;)</code></pre>
+<p>{: .language-c++}</p>
+<p>or PyROOT code as</p>
+<pre><code>thefile = ROOT.TFile.Open(&lt;xrootd_uri&gt;)</code></pre>
+<p>{: .language-python}</p>
+<p>You can even use it with larsoft</p>
+<pre><code>lar -c my.fcl &lt;xrootd_uri&gt;</code></pre>
+<p>{: .language-bash}</p>
+</div>
+</div>
+<div class="section level3">
+<h3 id="what-is-the-right-xroot-path---uri---for-a-file">What is the right xroot path - URI - for a file?<a class="anchor" aria-label="anchor" href="#what-is-the-right-xroot-path---uri---for-a-file"></a>
+</h3>
+<div class="section level4">
+<h4 id="use-metacatrucio-to-find-a-file-replica">Use metacat/rucio to find a file replica<a class="anchor" aria-label="anchor" href="#use-metacatrucio-to-find-a-file-replica"></a>
+</h4>
+<p>(This is the next <a href="%7B%7B%20site.baseurl%20%7D%7D/03-data-management">episode</a>).
+It describes tools to find files globally that return the URI.</p>
+</div>
+<div class="section level4">
+<h4 id="if-file-is-in-pnfs-you-can-directly-convert-its-path-to-a-uri">if file is in /pnfs/ you can directly convert its path to a URI<a class="anchor" aria-label="anchor" href="#if-file-is-in-pnfs-you-can-directly-convert-its-path-to-a-uri"></a>
+</h4>
+<p>If a file is in
+<code>/pnfs/dune/tape_backed/dunepro/protodune-sp/reco-recalibrated/2021/detector/physics/PDSPProd4/00/00/51/41/\' 'np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root</code></p>
+<p>the command</p>
+<pre><code><span><span class="va">pnfs2xrootd</span> <span class="op">/</span><span class="va">pnfs</span><span class="op">/</span><span class="va">dune</span><span class="op">/</span><span class="va">tape_backed</span><span class="op">/</span><span class="va">dunepro</span><span class="op">/</span><span class="va">protodune</span><span class="op">-</span><span class="va">sp</span><span class="op">/</span><span class="va">reco</span><span class="op">-</span><span class="va">recalibrated</span><span class="op">/</span><span class="fl">2021</span><span class="op">/</span><span class="va">detector</span><span class="op">/</span><span class="va">physics</span><span class="op">/</span><span class="va">PDSPProd4</span><span class="op">/</span><span class="fl">00</span><span class="op">/</span><span class="fl">00</span><span class="op">/</span><span class="fl">51</span><span class="op">/</span><span class="fl">41</span><span class="op">/</span><span class="va">np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root</span></span></code></pre>
+<p>{: .language-bash}</p>
+<p>will return the correct xrootd URI:</p>
+<pre><code>root://fndcadoor.fnal.gov:1094//pnfs/fnal.gov/usr/dune/tape_backed/dunepro/protodune-sp/reco-recalibrated/2021/detector/physics/PDSPProd4/00/00/51/41/np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root</code></pre>
+<p>{: .output}</p>
+<blockquote>
+<h2 id="note---if-you-dont-have-pnfs2xrootd-on-your-system">Note - if
+you don’t have pnfs2xrootd on your system</h2>
+<p>pnfs2xrootd is not native in al9 yet so you need to copy it over.
+Copy <a href="%7B%7B%20site.baseurl%7D%7D/pnfs2xrootd">this file</a> to
+your local area, make it executable and use it instead. {: .callout}</p>
+</blockquote>
+<p>you can then</p>
+<pre><code>root -l &lt;that long root: path&gt;</code></pre>
+<p>{: .language-bash}</p>
+<p>to open the root file.</p>
+<p>This even works if the file is in Europe - which you cannot do with a
+direct /pnfs! (NOTE! when using tokens, if root:// doesn’t work, try
+roots:// this doesn’t work with the root command yet but it will
+shortly.)</p>
+<pre><code>#Need to setup root executable in the environment first...
+    # SL7commented out
+    #export DUNELAR_VERSION=v10_22_00d01
+    #export DUNELAR_QUALIFIER=e26:prof
+    #export UPS_OVERRIDE="-H Linux64bit+3.10-2.17"
+    #source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
+    #setup dunesw $DUNELAR_VERSION -q $DUNELAR_QUALIFIER
+    #setup justin # use justin to get appropriate tokens
+
+# now do AL9
+
+. /cvmfs/dune.opensciencegrid.org/spack/setup-env.sh
+spack env activate dune-prototype
+justin time  # this will ask you to authenticate via web browser
+justin get-token # this actually gets you a token</code></pre>
+<p>{: .language-bash}</p>
+<pre><code>{% include examplerootfile.md %}</code></pre>
+<p>{: .language-bash}</p>
+<!-- FIXME update the root version  -->
+<p>See the next episode on <a href="%7B%7B%20site.baseurl%20%7D%7D/03-data-management">data
+management</a> for instructions on finding files worldwide.</p>
+<blockquote>
+<h2 id="note-files-in-tape_backed-may-not-be-immediately-accessible-those-in-persistent-and-scratch-are.">Note
+Files in /tape_backed/ may not be immediately accessible, those in
+/persistent/ and /scratch/ are.</h2>
+<p>{: .callout}</p>
+</blockquote>
+<blockquote>
+<h2 id="is-my-file-available-or-stuck-on-tape">Is my file available or
+stuck on tape?</h2>
+<p>files in /tape_backed/ storage at Fermilab are migrated to tape and
+may not be on disk? You can check this by doing the following <strong>in
+an AL9 window</strong> <sub></sub>~ gfal-xattr <xrootpath> user.status
+<sub></sub>~ {: .language-bash} if it is on disk you get <sub></sub>~
+ONLINE <sub></sub>~ {: .output} if it is only on tape you get
+<sub></sub>~ NEARLINE <sub></sub>~ {: .output} or ‘UNKNOWN’ (This
+command doesn’t always work on SL7 so use an AL9 window) {:
+.challenge}</xrootpath></p>
+</blockquote>
+</div>
+</div>
+</section><section><h2 class="section-heading" id="quiz">Quiz<a class="anchor" aria-label="anchor" href="#quiz"></a>
+</h2>
+<hr class="half-width">
+<blockquote>
+<h2 id="question-01">Question 01</h2>
+Which volumes are directly accessible (POSIX) from grid worker nodes?
+<ol type="A">
+<li>
+/exp/dune/data
+</li>
+<li>
+DUNE CVMFS repository
+</li>
+<li>
+/pnfs/dune/scratch
+</li>
+<li>
+/pnfs/dune/persistent
+</li>
+<li>
+None of the Above
+</li>
+</ol>
+<blockquote>
+<h2 id="answer-1">Answer</h2>
+<p>The correct answer is B - DUNE CVMFS repository. {: .output} {:
+.solution} {: .challenge}</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<h2 id="question-02">Question 02</h2>
+Which data volume is the best location for the output of an
+analysis-user grid job?
+<ol type="A">
+<li>
+dCache scratch (/pnfs/dune/scratch/users/<span class="math inline">\({USER}/)&lt;/li&gt;
+&lt;li&gt;dCache persistent
+(/pnfs/dune/persistent/users/\)</span>{USER}/)
+</li>
+<li>
+CTA tape (/pnfs/dune/tape_backed/users/<span class="math inline">\({USER}/)&lt;/li&gt;
+&lt;li&gt;user’s home area (`~\)</span>{USER}`)
+</li>
+<li>
+CEPH data volume (/exp/dune/data or /exp/dune/app)
+</li>
+</ol>
+<blockquote>
+<h2 id="answer-2">Answer</h2>
+<p>The correct answer is A, dCache scratch
+(/pnfs/dune/scratch/users/${USER}/). {: .output} {: .solution} {:
+.challenge}</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<h2 id="question-03">Question 03</h2>
+You have written a shell script that sets up your environment for both
+DUNE and another FNAL experiment. Where should you put it?
+<ol type="A">
+<li>
+DUNE CVMFS repository
+</li>
+<li>
+/pnfs/dune/scratch/
+</li>
+<li>
+/exp/dune/app/
+</li>
+<li>
+Your GPVM home area
+</li>
+<li>
+Your laptop home area
+</li>
+</ol>
+<blockquote>
+<h2 id="answer-3">Answer</h2>
+<p>The correct answer is D - Your GPVM home area. {: .output} {:
+.solution} {: .challenge}</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<h2 id="question-04">Question 04</h2>
+What is the preferred way of reading a file interactively?
+<ol type="A">
+<li>
+Read it across the nfs mount on the GPVM
+</li>
+<li>
+Download the whole file to /tmp with xrdcp
+</li>
+<li>
+Open it for streaming via xrootd
+</li>
+<li>
+None of the above
+</li>
+</ol>
+<blockquote>
+<h2 id="answer-4">Answer</h2>
+<p>The correct answer is C - Open it for streaming via xrootd. Use
+<code>pnfs2xrootd</code> or <code>metacat/rucio</code> to generate the
+streaming path. {: .output} Comment here {: .solution} {:
+.challenge}</p>
+</blockquote>
+</blockquote>
+</section><section><h2 class="section-heading" id="useful-links-to-bookmark">Useful links to bookmark<a class="anchor" aria-label="anchor" href="#useful-links-to-bookmark"></a>
+</h2>
+<hr class="half-width">
+<ul>
+<li><a href="https://github.com/fnal-fife/ifdhc/wiki/Ifdh-commands" class="external-link">ifdh
+commands (redmine)</a></li>
+<li>
+<a href="https://github.com/fnal-fife/ifdhc/wiki/Ifdh-commands" class="external-link">Understanding
+storage volumes (redmine)</a>
+<!-- * How DUNE storage works: [pdf](https://dune-data.fnal.gov/tutorial/howitworks.pdf) -->
+</li>
+</ul>
+<hr>
+<p>{%include links.md%}</p>
+<!--
+Place links that you need to refer to multiple times across pages here. Delete
+any links that you are not going to use.
+ -->
+</section></section><section id="aio-03-data-management"><p>Content from <a href="03-data-management.html">Data Management (2025 updated for metacat/justIN/rucio)</a></p>
+<hr>
+<p>Last updated on 2026-12-01 |
+
+        <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/03-data-management.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
+<div class="text-end">
+          <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
+        </div>
+<p>{% include 03-data-management.toc.md %}</p>
+<div class="section level4">
+<h4 id="workshop-data-search-video-from-september-2026">Workshop Data Search Video from September 2026<a class="anchor" aria-label="anchor" href="#workshop-data-search-video-from-september-2026"></a>
+</h4>
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pPmMlQZ-bgA" title="05-DUNE_Computing_Unicamp_20260912-Data-Search" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+</iframe>
+</center>
+<p><a href="https://www.youtube.com/playlist?list=PLeEzdJBclJ6I" class="external-link">Link to
+Full Unicamp 2026 Video Playlist</a></p>
+<!--
+05-DUNE_Computing_Unicamp_20260912-Data-Search.mp4 https://youtu.be/pPmMlQZ-bgA
+-->
+<p>Session materials associated with Dr. Higuero’s Data Search
+presentation can be found on <a href="https://indico.fnal.gov/event/75882/" class="external-link">Indico 75882</a>.</p>
+<!--
+## Session Video from December 2024
+-->
+<!--The session will be captured on video a placed here after the workshop for asynchronous study.
+
+The session video on December 10, 2024 was captured for your asynchronous review.
+
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/BGDdeflZDUs" title="DUNE Computing Tutorial Dec 2024 Data Management" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</center>
+-->
+<p>Archive of an earlier version of a data management training: <a href="https://youtu.be/BGDdeflZDUs" class="external-link">DUNE Computing Tutorial Dec 2024
+Data Management</a></p>
+<!--
+#### Live Notes
+
+Participants are encouraged to monitor and utilize the [Livedoc for May. 2023](https://docs.google.com/document/d/19XMQqQ0YV2AtR5OdJJkXoDkuRLWv30BnHY9C5N92uYs/edit?usp=sharing) to ask questions and learn.  For reference, the [Livedoc from Jan. 2023](https://docs.google.com/document/d/1sgRQPQn1OCMEUHAk28bTPhZoySdT5NUSDnW07aL-iQU/edit?usp=sharing) is provided.
+
+<!--Temporary Note: The May 2023 version of the DUNE Software and Computing training was imported from the May 2022 version because it was a two day event, similar to this one, see [03-data-management.md (May 2022)](https://github.com/DUNE/computing-training-basics/blob/gh-pages/_episodes/03-data-management.md) for reference.
+
+This lesson (03-data-management.md) was imported from the [Jan. 2023 lesson](https://github.com/DUNE/computing-training-basics-short/tree/gh-pages/_episodes) which was a shortened version of the training.
+
+Quiz blocks are added in this lesson and should be administered in the closing minutes of this lesson. Feel free to modify or add quiz questions. Some of these quiz questions might be more appropriate for 02-storage-spaces.md -->
+</div>
+<section><h2 class="section-heading" id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a>
+</h2>
+<hr class="half-width">
+<div class="section level3">
+<h3 id="what-we-need-to-do-to-produce-accurate-physics-results">What we need to do to produce accurate physics results<a class="anchor" aria-label="anchor" href="#what-we-need-to-do-to-produce-accurate-physics-results"></a>
+</h3>
+<p>DUNE has a lot of data which is processed through a complicated chain
+of steps. We try to abide by <a href="https://www.go-fair.org/fair-principles/" class="external-link">FAIR</a> (Findable,
+Accesible, Intepretable and Reproducible) principles in our use of
+data.</p>
+<p>Our <a href="https://docs.dunescience.org/cgi-bin/sso/RetrieveFile?docid=28237&amp;filename=physics_analysis_review_v7.pdf" class="external-link">DUNE
+Physics Analysis Review Procedures</a> state that:</p>
+<ol style="list-style-type: decimal">
+<li>
+<p>Software must be documented, and committed to a repository
+accessible to the collaboration.</p>
+<p>The preferred location is any repository managed within the official
+DUNE GitHub page: <a href="https://github.com/DUNE" class="external-link uri">https://github.com/DUNE</a>.</p>
+<p>There should be sufficient instructions on how to reproduce the
+results included with the software. In particular, a good goal is that
+the working group conveners are able to remake plots, in case cosmetic
+changes need to be made. Software repositories should adhere to
+licensing and copyright guidelines detailed in DocDB-27141.</p>
+</li>
+<li><p><strong>Data and simulation samples must come from
+well-documented, reproducible production campaigns. For most analyses,
+input samples should be official, catalogued DUNE
+productions.</strong></p></li>
+</ol>
+</div>
+<div class="section level3">
+<h3 id="how-we-do-it">How we do it ?<a class="anchor" aria-label="anchor" href="#how-we-do-it"></a>
+</h3>
+<p>DUNE offical data samples are produced using released code, cataloged
+with metadata that describes the processing chain and stored so that
+they are accessible to collaborators.</p>
+<p>DUNE data is stored around the world and you cannot directly log into
+most of the systems. For this purpose we use the [metacat][metacat] data
+catalog to describe the data and collections and the [rucio][rucio] file
+storage system to determine where replicas of files are and provide a
+url that allows you to process them. There is also a legacy SAM data
+access system that can be used for older files.</p>
+<p>There are currently &gt; 27M files cataloged in metacat with a total
+size of &gt; 48 PB.</p>
+<p>Key ideas:</p>
+<ul>
+<li><p>Official datasets are groups of files already defined for you.
+Ask your physics group for pointers. Otherwise you can browse the data
+yourself using the generic <code>metacat</code> and <code>rucio</code>
+tools.</p></li>
+<li><p><code>metacat</code> tells us <em>what</em> the file is and
+<em>how</em> it was made, with what software.<br></p></li>
+<li><p><code>rucio</code> tells us <em>where</em> the file is, and gets
+it and keeps it where it is supposed to be.</p></li>
+</ul>
+<p>All rucio entries should have a metacat entry describing them. With a
+few exceptions (retired, intermediate files), metacat entries correspond
+to real files in rucio.</p>
+</div>
+<div class="section level3">
+<h3 id="how-do-i-use-this-">How do I use this.<a class="anchor" aria-label="anchor" href="#how-do-i-use-this-"></a>
+</h3>
+<p>If you want to access data, this module will help you find and
+examine it.</p>
+<p>If you want to process data using the full power of DUNE computing,
+you should talk to the data management group about methods for
+cataloging any data files you plan to produce. This will allow you to
+use DUNE’s collaborative storage capabilities to preserve and share your
+work with others and will be required for publication of results.</p>
+</div>
+</section><section><h2 class="section-heading" id="how-to-find-and-access-official-data">How to find and access official data<a class="anchor" aria-label="anchor" href="#how-to-find-and-access-official-data"></a>
+</h2>
+<hr class="half-width">
+<p>{% include OfficialDatasets_include.md %}</p>
+<p>You can also query the catalogs yourself using [metacat][metacat] and
+[rucio][rucio] catalogs. Metacat contains information about file content
+and official datasets, rucio stores the physical location of those
+files. Files should have entries in both catalogs. Generally you ask
+metacat first to find the files you want and then ask rucio for their
+location.</p>
+</section><section><h2 class="section-heading" id="what-is-metacat">What is metacat?<a class="anchor" aria-label="anchor" href="#what-is-metacat"></a>
+</h2>
+<hr class="half-width">
+<p>Metacat is a file and dataset catalog - it allows you to search for
+files and datasets that have particular attributes and understand their
+provenance, including details on all of their processing steps. It also
+allows for querying jointly the file catalog and the DUNE conditions
+database.</p>
+<p>You can find extensive documentation on metacat at:</p>
+<p><a href="https://fermitools.github.io/metacat" class="external-link">General metacat
+documentation</a></p>
+<p><a href="https://dune.github.io/DataCatalogDocs/index.html" class="external-link">DUNE
+metacat examples</a></p>
+<div class="section level3">
+<h3 id="find-a-file-in-metacat">Find a file in metacat<a class="anchor" aria-label="anchor" href="#find-a-file-in-metacat"></a>
+</h3>
+<p>DUNE runs multiple experiments (far detectors, protodune-sp,
+protodune-dp hd-protodune, vd-protodune, iceberg, coldboxes… ) and
+produces various kinds of data (mc/detector) and process them through
+different phases.</p>
+<p>To find your data you need to specify at the minimum</p>
+<ul>
+<li>
+<code>core.run_type</code> (the experiment: fardet-vd, hd-protodune
+…)</li>
+<li>
+<code>core.file_type</code> (mc or detector)</li>
+<li>
+<code>core.data_tier</code> (the level of processing raw,
+full-reconstructed, root-tuple …)</li>
+</ul>
+<p>and when searching for specific types of data</p>
+<ul>
+<li>
+<code>core.data_stream</code> (physics, calibration, cosmics)</li>
+<li><code>core.runs[any]=&lt;runnumber&gt;</code></li>
+</ul>
+<p>For processed data you also need to know about</p>
+<ul>
+<li>
+<code>core.application.version</code> (version of code run)</li>
+<li>
+<code>dune.config_file</code> (configuration file for the
+reconstruction/simulation)</li>
+<li>
+<code>dune_mc.gen_fcl_filename</code> (configuration for the initial
+simulation physics)</li>
+<li>
+<code>dune.output_status</code> (This should be ‘confirmed’ for
+processed files. If it is not, the file likely never got stored.)</li>
+<li>
+<code>core.data_tier</code> (what kind of output is it?)</li>
+</ul>
+</div>
+<div class="section level3">
+<h3 id="example-of-doing-a-metacat-search">Example of doing a metacat search<a class="anchor" aria-label="anchor" href="#example-of-doing-a-metacat-search"></a>
+</h3>
+<p>Here is an example of a metacat query that gets you raw files from a
+recent ‘hd-protodune’ cosmics run.</p>
+<p>First set up metacat if you have not already done so</p>
+<blockquote>
+<h2 id="choose-your-os">Choose your OS</h2>
+<blockquote>
+<h2 id="sl7">SL7</h2>
+<p>Make certain you have dune software set up <a href="%7B%7B%20site.baseurl%20%7D%7D/sl7_setup">SL7 setup</a>
+<sub></sub>~ setup metacat setup rucio <sub></sub>~ {: .language-bash}
+{: .solution} ## AL9 Make certain you have AL9 set up <a href="%7B%7B%20site.baseurl%20%7D%7D/al9_setup">AL9 setup</a>
+<code>metacat</code> and <code>rucio</code> are part of the default
+spack setup {: .solution} {: .challenge}</p>
+</blockquote>
+</blockquote>
+</div>
+<div class="section level3">
+<h3 id="then-do-queries-to-find-particular-groups-of-files">then do queries to find particular groups of files<a class="anchor" aria-label="anchor" href="#then-do-queries-to-find-particular-groups-of-files"></a>
+</h3>
+<pre><code>metacat query "files from dune:all where core.file_type=detector and core.run_type=hd-protodune and core.data_tier=raw and core.runs[any]=27331 ordered limit 1"</code></pre>
+<p>{: .language-bash}</p>
+<p>this should give you a file:</p>
+<pre><code><span><span class="va">hd</span><span class="op">-</span><span class="va">protodune</span><span class="op">:</span><span class="va">np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408.hdf5</span></span></code></pre>
+<p>{: .output}</p>
+<p>the string before the ‘:’ is the namespace and the string after is
+the filename.</p>
+<p>You can find out more about your file by doing:</p>
+<pre><code>metacat file show -m -l hd-protodune:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408.hdf5</code></pre>
+<p>{: .language-bash}</p>
+<p>which gives you a lot of information:</p>
+<pre><code>checksums:
+    adler32   : 5222f2ae
+created_timestamp   :	2024-06-20 17:38:45.141418+00:00
+creator             :	dunepro
+fid                 :	83316551
+name                :	np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408.hdf5
+namespace           :	hd-protodune
+size                :	4238541524
+updated_timestamp   :	1718905125.141418
+metadata:
+    core.data_stream    : physics
+    core.data_tier      : raw
+    core.end_time       : 1718904863.0
+    core.event_count    : 35
+    core.events         : [35564, 35568, 35572, 35576, 35580, 35584, 35588, 35592, 35596, 35600, 35604, 35608, 35612, 35616, 35620, 35624, 35628, 35632, 35636, 35640, 35644, 35648, 35652, 35656, 35660, 35664, 35668, 35672, 35676, 35680, 35684, 35688, 35692, 35696, 35700]
+    core.file_content_status: good
+    core.file_format    : hdf5
+    core.file_type      : detector
+    core.first_event_number: 35564
+    core.last_event_number: 35700
+    core.run_type       : hd-protodune
+    core.runs           : [27331]
+    core.runs_subruns   : [2733100001]
+    core.start_time     : 1718904848.0
+    dune.daq_test       : False
+    retention.class     : physics
+    retention.status    : active
+children:
+   hd-protodune-det-reco:np04hd_run27331_calibana_merged_1.root (cl7b7XQpTpS3PGm5)
+   hd-protodune-det-reco:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408_reco_stage1_reco_stage2_20240926T225231_keepup_hists.root (Kf6CttcJRJu2uk58)
+   hd-protodune-det-reco:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408_reco_stage1_reco_stage2_20240926T225231_keepup.root (sxh5FHKLTGym6pDp)
+   hd-protodune-det-reco:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408_reco_stage1_reco_stage2_20240623T013207_keepup.root (Xl9QXEo0RouAqO0s)
+   hd-protodune-det-reco:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408_reco_stage1_20240623T013207_keepup_hists.root (xWIH9tmnSWqWBJE5)</code></pre>
+<p>{: .output}</p>
+</div>
+<div class="section level3">
+<h3 id="what-do-those-fields-mean">What do those fields mean?<a class="anchor" aria-label="anchor" href="#what-do-those-fields-mean"></a>
+</h3>
+<p>look in the <a href="https://dune.github.io/DataCatalogDocs/glossary.html" class="external-link">glossary</a>
+to see what those fields mean.</p>
+<blockquote>
+<h3 id="warning---there-are-multiple-child-files-that-look-similar">Warning
+- there are multiple child files that look similar</h3>
+<p>Files can be reprocessed with different versions and can be
+reprocessesd twice if the batch system gets confused. Experts can tell
+them apart with specific queries about reconstruction versions and file
+status (in this case there were 2 reconstruction versions
+core.application.version = v09_90_02d00 and v09_91_02d01).</p>
+<p><strong>If you are doing real analysis please use the <a href="#Official_Datasets">official datasets</a> which experts have
+defined</strong></p>
+<p>if no official dataset exists, you need to require additional fields
+like: <code>dune.output_status=confirmed</code> and
+<code>core.application.version=v09_91_02d01</code> and
+<code>dune.config_file=standard_reco_stage2_calibration_protodunehd_keepup.fcl</code>
+to make certain that the job that created the file actually wrote the
+output back to storage and you are not looking at 2 versions of the same
+file. {: .callout}</p>
+</blockquote>
+</div>
+<div class="section level3">
+<h3 id="find-out-how-much-raw-data-there-is-in-a-run-using-the-summary-option">find out how much raw data there is in a run using the summary
+option<a class="anchor" aria-label="anchor" href="#find-out-how-much-raw-data-there-is-in-a-run-using-the-summary-option"></a>
+</h3>
+<pre><code>metacat query -s "files from dune:all where core.file_type=detector \
+ and core.run_type=hd-protodune and core.data_tier=raw \
+ and core.data_stream=physics and core.runs[any]=27331"</code></pre>
+<p>{: .language-bash}</p>
+<pre><code>Files:        4144
+Total size:   17553648200600 (17.554 TB)</code></pre>
+<p>{: .output}</p>
+</div>
+<div class="section level3">
+<h3 id="get-a-limited-number-of-files-in-a-query">get a limited number of files in a query<a class="anchor" aria-label="anchor" href="#get-a-limited-number-of-files-in-a-query"></a>
+</h3>
+<p>Batch workflows with more than 10,000 files are strongly discouraged
+(largely as when they fail, they fail BIG!). You can chop up larger sets
+by using the skip and limit fields in your query.</p>
+<p>To chop up a big query into smaller chunks:</p>
+<pre><code>export MYBIGQUERY=&lt;your query&gt;
+export MYQUERY1="$MYBIGQUERY ordered skip 0 limit 1000"
+export MYQUERY2="$MYBIGQUERY ordered skip 1000 limit 1000"
+export MYQUERY3="$MYBIGQUERY ordered skip 2000 limit 1000"
+..etc.</code></pre>
+<p>{: .language-bash}</p>
+<ul>
+<li><p>the <code>ordered</code> assures that your query is
+reproducible</p></li>
+<li><p>the <code>skip</code> needs to appear before the
+<code>limit</code></p></li>
+</ul>
+<p>Always look at the output of your workflow on one of the queries
+before submitting them all.</p>
+</div>
+<div class="section level3">
+<h3 id="find-out-how-much-data-there-is-in-a-dataset">find out how much data there is in a dataset<a class="anchor" aria-label="anchor" href="#find-out-how-much-data-there-is-in-a-dataset"></a>
+</h3>
+<p>Do a query of a dataset using the <code>-s</code> or
+<code>--summary</code> option</p>
+<pre><code>metacat query -s "files from fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official"</code></pre>
+<p>{: .language-bash}</p>
+<pre><code>Files:        20648
+Total size:   34550167782531 (34.550 TB)</code></pre>
+<p>{: .output}</p>
+<p>this may take a while as that is a big dataset.</p>
+</div>
+<div class="section level3">
+<h3 id="what-describes-a-dataset">What describes a dataset?<a class="anchor" aria-label="anchor" href="#what-describes-a-dataset"></a>
+</h3>
+<p>Let’s look at the metadata describing an anti-neutrino dataset: the
+-j means json output</p>
+<pre><code>metacat dataset show -j fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official</code></pre>
+<p>{: .language-bash}</p>
+<pre><code>{
+    "created_timestamp": 1722620726.662696,
+    "creator": "dunepro",
+    "description": "files where namespace='fardet-vd' and core.application.version=v09_81_00d02 and core.application.name=reco2 and core.data_stream=out1 and core.data_tier='full-reconstructed' and core.file_type=mc and core.run_type='fardet-vd' and dune.campaign=fd_mc_2023a_reco2 and dune.config_file=reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3.fcl and dune.requestid=ritm1780305 and dune_mc.detector_type='fardet-vd' and dune_mc.gen_fcl_filename=prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg.fcl and dune.output_status=confirmed and core.group=dune",
+    "file_count": 20648,
+    "file_meta_requirements": {},
+    "frozen": true,
+    "metadata": {
+        "core.application.name": "reco2",
+        "core.application.version": "v09_81_00d02",
+        "core.data_stream": "out1",
+        "core.data_tier": "full-reconstructed",
+        "core.file_type": "mc",
+        "core.group": "dune",
+        "core.run_type": "fardet-vd",
+        "datasetpar.deftag": "v2_official",
+        "datasetpar.max_time": null,
+        "datasetpar.min_time": null,
+        "datasetpar.namespace": "fardet-vd",
+        "dune.campaign": "fd_mc_2023a_reco2",
+        "dune.config_file": "reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3.fcl",
+        "dune.output_status": "confirmed",
+        "dune.requestid": "ritm1780305",
+        "dune_mc.detector_type": "fardet-vd",
+        "dune_mc.gen_fcl_filename": "prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg.fcl"
+    },
+    "monotonic": false,
+    "name": "fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official",
+    "namespace": "fardet-vd",
+    "updated_by": null,
+    "updated_timestamp": null
+}</code></pre>
+<p>{: .output}</p>
+<p>You can use any of those keys to refine dataset searches as we did
+above. You probably have to ask your physics group which are
+interesting.</p>
+</div>
+<div class="section level3">
+<h3 id="what-files-are-in-that-dataset-and-how-do-i-use-them">What files are in that dataset and how do I use them?<a class="anchor" aria-label="anchor" href="#what-files-are-in-that-dataset-and-how-do-i-use-them"></a>
+</h3>
+<p>You can either locate and click on a dataset in the <a href="https://dune-tech.rice.edu/dunecatalog/" class="external-link">web data catalog</a> or
+use the <a href="https://metacat.fnal.gov:9443/dune_meta_prod/app/gui" class="external-link">metacat web
+interface</a> or use the command line:</p>
+<pre><code>metacat query  "files from  fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official ordered limit 10"</code></pre>
+<p>{: .languate-bash}</p>
+<p>will list the first 10 files in that dataset (you probably don’t want
+to list all 20648)</p>
+<p>You can also use a similar query in your batch job to get the files
+you want.</p>
+<!-- ### What is(was) SAM?
+Sequential Access with Metadata (SAM) is/was a data handling system developed at Fermilab.  It is designed to track locations of files and other file metadata.  It has been replaced by the combination of MetaCat and Rucio.  New files are not getting declared to SAM anymore.  Any SAM locations after June of 2024 should be presumed to be wrong.  Still being used in some legacy ProtoDUNE analyses. -->
+<!--This lecture will show you how to access data files that have been defined to the DUNE Data Catalog. Execute the following commands after logging in to the DUNE interactive node, and sourcing the main dune setups.
+
+Once per session:
+~~~
+setup sam_web_client
+export SAM_EXPERIMENT=dune
+~~~
+-->
+</div>
+</section><section><h2 class="section-heading" id="getting-file-locations-using-rucio">Getting file locations using Rucio<a class="anchor" aria-label="anchor" href="#getting-file-locations-using-rucio"></a>
+</h2>
+<hr class="half-width">
+<p>To find the physical location of your files, you need to use <a href="#Rucio">Rucio</a> directly or give the <a href="https://dunejustin.fnal.gov/docs/tutorials.dune.md" class="external-link">justIN</a>
+batch system your <code>metacat</code> query and it will locate them for
+you.</p>
+<div class="section level3">
+<h3 id="what-is-rucio">What is Rucio?<a class="anchor" aria-label="anchor" href="#what-is-rucio"></a>
+</h3>
+<!-- <a name="Rucio"></a> -->
+<p><code>rucio</code> is the next-generation Data Replica service and is
+part of DUNE’s new Distributed Data Management (DDM) system that is
+currently in deployment. Rucio has two functions: 1. A rule-based system
+to get files to Rucio Storage Elements around the world and keep them
+there. 2. To return the “nearest” replica of any data file for use
+either in interactive or batch file use. It is expected that most DUNE
+users will not be regularly using direct Rucio commands, but other
+wrapper scripts that calls them indirectly.</p>
+<p>As of the date of the 2026 tutorial: - The <code>rucio</code> client
+is available in CVMFS and Spack - Most DUNE users are now enabled to use
+it. New users may not automatically be added.</p>
+</div>
+<div class="section level3">
+<h3 id="authenticate">Authenticate<a class="anchor" aria-label="anchor" href="#authenticate"></a>
+</h3>
+<p>You may need to redo this as tokens expire. The first time it will
+ask you to open a web browser, authenticate and enter the long string it
+delivers to you.</p>
+<pre><code>justin time
+justin get-token</code></pre>
+<p>{: .language-bash}</p>
+<!-- {: .callout} -->
+<!-- You need to authenticate to rucio:
+
+~~~
+justin time
+~~~
+{: .language-bash}
+
+The first time it will ask you to open a web browser, authenticate and enter the long string it delivers to you.
+
+~~~
+justin get-token
+~~~
+{: .language-bash}
+
+~~~
+To authorize this computer to run the justin command, visit this page with your
+usual web browser and follow the instructions within the next 10 minutes:
+https://dunejustin.fnal.gov/authorize/_W_azUJcLhYmAOqClYz9RAsnKbDgzQ6lNA
+
+Check that the Session ID displayed on that page is -cprbbe
+
+Once you've followed the instructions on that web page, you can run the justin
+command without needing to authorize this computer again for 7 days.
+~~~
+{.. .output}
+
+That gave you authorization to use justin. Now do the command again to get an actual token.
+
+~~~
+justin get-token
+~~~
+{.. .language-bash}
+
+You will have to do this sequence weekly as your token expires.  -->
+</div>
+<div class="section level3">
+<h3 id="finding-a-file">finding a file<a class="anchor" aria-label="anchor" href="#finding-a-file"></a>
+</h3>
+<p>Then use rucio to find out about a file’s locations. the –protocols
+flag makes certain you get the streaming <code>root:</code>
+location.</p>
+<pre><code>rucio replica list file fardet-vd:prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root --pfns --protocols=root</code></pre>
+<p>{: .language-bash}</p>
+<p>returns 2 locations:</p>
+<pre><code>root://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/dune/tape_backed/dunepro//fardet-vd/hit-reconstructed/2025/mc/out1/le_mc_2024a/00/00/51/85/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root
+root://meitner.tier2.hep.manchester.ac.uk:1094//cephfs/experiments/dune/RSE/fardet-vd/fd/a6/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root</code></pre>
+<p>{: .output}</p>
+<p>which the locations of the file on disk and tape. We can use this to
+copy the file to our local disk or access the file via xroot.</p>
+<blockquote>
+<h2 id="testing---access-a-file">Testing - access a file</h2>
+<p>Try to access the file at manchester using the command: <sub></sub>~
+root -l
+root://meitner.tier2.hep.manchester.ac.uk:1094//cephfs/experiments/dune/RSE/fardet-vd/fd/a6/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root
+_file0-&gt;ls() <sub></sub>~ {: .language-bash} {: .challenge}</p>
+</blockquote>
+<p>It will complain because you haven’t loaded all the information
+needed to read an artroot file but you should be able to read it.</p>
+<blockquote>
+<h2 id="note-if-you-see-a-path-in-pnfsusrdunetape_backed-at-fermilab-or-on-eosctapublic.cern.ch">NOTE
+if you see a path in <code>/pnfs/usr/dune/tape_backed</code> at Fermilab
+or on <code>eosctapublic.cern.ch</code>
+</h2>
+<p>those are on tape and not generally accessible to the user. Try to
+get the file from the remaining one (in this case hep.manchester.ac.uk)
+{: .callout}</p>
+</blockquote>
+<!-- ## More finding files by characteristics using metacat
+
+There isn't always an official dataset so you can also list files directly using metacat.
+
+To list raw data files for a given run:
+~~~
+metacat query "files where core.file_type=detector \
+ and core.run_type='protodune-sp' and core.data_tier=raw \
+ and core.data_stream=physics and core.runs[any] in (5141)"
+~~~
+{: .language-bash}
+
+- `core.run_type` tells you which of the many DAQ's this came from.
+- `core.file_type` tells detector from mc
+- `core.data_tier` could be raw, full-reconstructed, root-tuple.  Same data different formats.
+
+~~~
+protodune-sp:np04_raw_run005141_0013_dl7.root
+protodune-sp:np04_raw_run005141_0005_dl3.root
+protodune-sp:np04_raw_run005141_0003_dl1.root
+protodune-sp:np04_raw_run005141_0004_dl7.root
+...
+protodune-sp:np04_raw_run005141_0009_dl7.root
+protodune-sp:np04_raw_run005141_0014_dl11.root
+protodune-sp:np04_raw_run005141_0007_dl6.root
+protodune-sp:np04_raw_run005141_0011_dl8.root
+~~~
+{: .output}
+
+Note the presence of both a *namespace* and a *filename*
+
+What about some files from a reconstructed version?
+~~~
+metacat query "files from dune:all where core.file_type=detector \
+ and core.run_type='protodune-sp' and core.data_tier=full-reconstructed  \
+ and core.data_stream=physics and core.runs[any] in (5141) and dune.campaign=PDSPProd4 ordered limit 10"
+~~~
+{: .language-bash}
+
+~~~
+pdsp_det_reco:np04_raw_run005141_0013_dl10_reco1_18127013_0_20210318T104043Z.root
+pdsp_det_reco:np04_raw_run005141_0015_dl4_reco1_18126145_0_20210318T101646Z.root
+pdsp_det_reco:np04_raw_run005141_0008_dl12_reco1_18127279_0_20210318T104635Z.root
+pdsp_det_reco:np04_raw_run005141_0002_dl2_reco1_18126921_0_20210318T103516Z.root
+pdsp_det_reco:np04_raw_run005141_0002_dl14_reco1_18126686_0_20210318T102955Z.root
+pdsp_det_reco:np04_raw_run005141_0015_dl5_reco1_18126081_0_20210318T122619Z.root
+pdsp_det_reco:np04_raw_run005141_0017_dl10_reco1_18126384_0_20210318T102231Z.root
+pdsp_det_reco:np04_raw_run005141_0006_dl4_reco1_18127317_0_20210318T104702Z.root
+pdsp_det_reco:np04_raw_run005141_0007_dl9_reco1_18126730_0_20210318T102939Z.root
+pdsp_det_reco:np04_raw_run005141_0011_dl7_reco1_18127369_0_20210318T104844Z.root
+~~~
+{: .output}
+
+
+To see the total number (and size) of files that match a certain query expression, then add the `-s` option to `metacat query`. -->
+<!---`samweb` allows you to select on a lot of parameters which are documented here:
+
+* [Useful ProtoDUNE samweb parameters][useful-samweb]
+
+* [dune-data.fnal.gov](https://dune-data.fnal.gov) lists some official dataset definitions
+
+-->
+<!-- See the metacat documentation for more information about queries.  [DataCatalogDocs][DataCatalogDocs]  and check out the glossary of common fields at: [MetaCatGlossary][MetaCatGlossary] -->
+<blockquote>
+<h2 id="reminder---accessing-data-for-use-in-your-analysis-do-not-use-nfs-links">Reminder
+- Accessing data for use in your analysis, do not use NFS links</h2>
+<p>To access data without copying it, <code>XRootD</code> is the tool to
+use. However it will work only if the file is staged to the disk. You
+can stream files worldwide if you have a DUNE VO certificate as
+described in the preparation part of this tutorial. {: .callout}</p>
+</blockquote>
+<blockquote>
+<p>To learn more about using Rucio and Metacat to run over large data
+samples go here: ## Full justIN/Rucio/Metacat Tutorial The <a href="https://dunejustin.fnal.gov/docs/tutorials.dune.md" class="external-link">justIN
+tutorial</a> and <a href="https://docs.dunescience.org/cgi-bin/sso/RetrieveFile?docid=30145" class="external-link">justIN/Rucio/Metacat
+Tutorial</a><br>
+{: .challenge}</p>
+</blockquote>
+<blockquote>
+<h2 id="exercise-1">Exercise 1</h2>
+<ul>
+<li>Use <code>metacat query ....</code> to find a file from a particular
+experiment/run/processing stage. Look in <a href="https://dune.github.io/DataCatalogDocs/index.html" class="external-link">DataCatalogDocs</a>
+for hints on constructing queries.<br>
+</li>
+<li>Use <code>metacat file show -m -l namespace:filename</code> to get
+metadata for this file. Note that <code>--json</code> gives the output
+in json format. {: .challenge}</li>
+</ul>
+</blockquote>
+<p>When we are analyzing large numbers of files in a group of batch
+jobs, we use a metacat dataset to describe the full set of files that we
+are going to analyze and use the JustIn system to run over that dataset.
+Each job will then come up and ask metacat and rucio to give it the next
+file in the list. It will try to find the nearest copy. For instance if
+you are running at CERN and analyzing this file it will automatically
+take it from the CERN storage space EOS.</p>
+<blockquote>
+<h2 id="exercise-2---explore-in-the-gui">Exercise 2 - explore in the
+gui</h2>
+<p><a href="https://metacat.fnal.gov:9443/dune_meta_prod/app/auth/login" class="external-link">The
+Metacat Gui</a> is a nice place to explore the data we have.</p>
+<p>You need to log in with your services (not kerberos) password.</p>
+<p>do a datasets search of all namespaces for the word official in a
+dataset name</p>
+<p>you can then click on sets to see what they contain {:
+.challenge}</p>
+</blockquote>
+<blockquote>
+<h2 id="exercise-3---explore-a-dataset">Exercise 3 - explore a
+dataset</h2>
+<p>Use metacat to find information about the dataset
+justin-tutorial:justin-tutorial-2024 How many files are in it, what is
+the total size. (metacat dataset show command, and metacat dataset files
+command) Use rucio to find one of the files in it. {: .challenge}</p>
+</blockquote>
+<p><strong>Resources</strong>:</p>
+<ul>
+<li>
+<a href="https://dune.github.io/DataCatalogDocs/index.html" class="external-link">DataCatalogDocs</a><br>
+</li>
+<li>The <a href="https://docs.dunescience.org/cgi-bin/sso/RetrieveFile?docid=30145" class="external-link">Justin/Rucio/Metacat
+Tutorial</a>
+</li>
+<li><a href="https://dunejustin.fnal.gov/docs/tutorials.dune.md" class="external-link">justin
+tutorial</a></li>
+</ul>
+</div>
+</section><section><h2 class="section-heading" id="quiz">Quiz<a class="anchor" aria-label="anchor" href="#quiz"></a>
+</h2>
+<hr class="half-width">
+<blockquote>
+<h2 id="question-01">Question 01</h2>
+What is file metadata?
+<ol type="A">
+<li>
+Information about how and when a file was made
+</li>
+<li>
+Information about what type of data the file contains
+</li>
+<li>
+Conditions such as liquid argon temperature while the file was being
+written
+</li>
+<li>
+Both A and B
+</li>
+<li>
+All of the above
+</li>
+</ol>
+<blockquote>
+<h2 id="answer">Answer</h2>
+<p>The correct answer is D - Both A and B. {: .output} Comment here {:
+.solution} {: .challenge}</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<h2 id="question-02">Question 02</h2>
+How do we determine a DUNE data file location?
+<ol type="A">
+<li>
+Do <code>ls -R</code> on /pnfs/dune and grep
+</li>
+<li>
+Use <code>rucio replica list file</code> (namespace:filename) –pnfs
+–protocols=root
+</li>
+<li>
+Ask the data management group
+</li>
+<li>
+None of the Above
+</li>
+</ol>
+<blockquote>
+<h2 id="answer-1">Answer</h2>
+<p>The correct answer is B - use <code>rucio replica list file</code>
+(namespace:filename). {: .output} Comment here {: .solution} {:
+.challenge}</p>
+</blockquote>
+</blockquote>
+</section><section><h2 class="section-heading" id="useful-links-to-bookmark">Useful links to bookmark<a class="anchor" aria-label="anchor" href="#useful-links-to-bookmark"></a>
+</h2>
+<hr class="half-width">
+<ul>
+<li>DataCatalog: <a href="https://dune.github.io/DataCatalogDocs/index.html" class="external-link">https://dune.github.io/DataCatalogDocs</a>
+</li>
+<li>metacat: [<a href="https://dune.github.io/DataCatalogDocs/" class="external-link uri">https://dune.github.io/DataCatalogDocs/</a>]</li>
+<li>rucio: [<a href="https://rucio.github.io/documentation/" class="external-link uri">https://rucio.github.io/documentation/</a>]</li>
+<li>Pre-2024 Official dataset definitions: <a href="https://dune-data.fnal.gov" class="external-link">dune-data.fnal.gov</a>
+</li>
+<li><a href="http://www.fnal.gov/docs/products/ups/ReferenceManual/" class="external-link">UPS
+reference manual</a></li>
+<li><a href="https://cdcvs.fnal.gov/redmine/projects/ups/wiki" class="external-link">UPS
+documentation (redmine)</a></li>
+<li>UPS qualifiers: <a href="https://cdcvs.fnal.gov/redmine/projects/cet-is-public/wiki/AboutQualifiers" class="external-link">About
+Qualifiers (redmine)</a>
+</li>
+<li><a href="https://cdcvs.fnal.gov/redmine/projects/mrb/wiki/MrbRefereceGuide" class="external-link">mrb
+reference guide (redmine)</a></li>
+<li>CVMFS on DUNE wiki: <a href="https://wiki.dunescience.org/wiki/DUNE_Computing/Access_files_in_CVMFS" class="external-link">Access
+files in CVMFS</a>
+</li>
+</ul>
+<p>{%include links.md%}</p>
+<!--
+Place links that you need to refer to multiple times across pages here. Delete
+any links that you are not going to use.
+ -->
+</section></section><section id="aio-04-Spack"><p>Content from <a href="04-Spack.html">The new Spack code management system</a></p>
+<hr>
+<p>Last updated on 2026-12-01 |
+
+        <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/04-Spack.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
+<div class="text-end">
+          <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
+        </div>
+<p>{% include 04-Spack.toc.md %} ## What is Spack and why do we need
+it?</p>
+<blockquote>
+<h2 id="note">Note</h2>
+<p>UPS is being replaced by a new <a href="https://fifewiki.fnal.gov/wiki/Spack" class="external-link">spack</a> system for
+Alma9.</p>
+<p>{: .callout}</p>
+</blockquote>
+<p>An important requirement for making valid physics results is
+computational reproducibility. You need to be able to repeat the same
+calculations on the data and MC and get the same answers every time. You
+may be asked to produce a slightly different version of a plot for
+example, and the data that goes into it has to be the same every time
+you run the program.</p>
+<p>This requirement is in tension with a rapidly-developing software
+environment, where many collaborators are constantly improving software
+and adding new features. We therefore require strict version control;
+the workflows must be stable and not constantly changing due to
+updates.</p>
+<p>DUNE must provide installed binaries and associated files for every
+version of the software that anyone could be using. Users must then
+specify which version they want to run before they run it. All software
+dependencies must be set up with consistent versions in order for the
+whole stack to run and run reproducibly.</p>
+<p>Spack is a tool to handle the software product setup operation.</p>
+<section><h2 class="section-heading" id="minimal-spack-for-root-analysis-and-file-access">Minimal spack for root analysis and file access<a class="anchor" aria-label="anchor" href="#minimal-spack-for-root-analysis-and-file-access"></a>
+</h2>
+<hr class="half-width">
+<p>You can get spack going with our minimal implementation</p>
+<pre><code>. /cvmfs/dune.opensciencegrid.org/spack/setup-env.sh
+spack env activate dune-prototype</code></pre>
+<p>{: .language-bash}</p>
+<p>Use <a href="%7B%7B%20site.baseurl%20%7D%7D/al9_setup.html">the Al9
+setup example</a> for a more complete setup experience.</p>
+<p>This sets up the file and job management packages (metacat, rucio,
+justin) and a version of root that can do streaming transfers. It is
+useful for end stage tuple analysis.</p>
+<p>It now also sets up a version of larsoft.</p>
+</section><section><h2 class="section-heading" id="what-is-in-spack">What is in spack?<a class="anchor" aria-label="anchor" href="#what-is-in-spack"></a>
+</h2>
+<hr class="half-width">
+<p>You can list what is available in that environment via</p>
+<pre><code>spack find</code></pre>
+<p>{: .language-bash}</p>
+<p>Which lists packages like this:</p>
+<pre><code>{% include spack_find_Nov2026.md %}</code></pre>
+<p>{: .output}</p>
+<p>This particular environment loads only one version of most of the
+packages.</p>
+<div class="section level3">
+<h3 id="spack-commands">Spack commands<a class="anchor" aria-label="anchor" href="#spack-commands"></a>
+</h3>
+<p>You can find a list of common spack commands for DUNE <a href="https://github.com/DUNE/FAQ/blob/main/docs/Spack.md" class="external-link">here</a></p>
+</div>
+</section><section><h2 class="section-heading" id="there-is-a-larsoft-release-in-spack-now">There is a larsoft release in spack now<a class="anchor" aria-label="anchor" href="#there-is-a-larsoft-release-in-spack-now"></a>
+</h2>
+<hr class="half-width">
+<pre><code>spack find dunesw</code></pre>
+<p>{: .language-bash}</p>
+<pre><code>-- linux-almalinux9-x86_64_v3 / %c,cxx=gcc@12.5.0 ---------------
+dunesw@10.22.00d01
+==&gt; 1 installed package</code></pre>
+<p>{: .output}</p>
+<p>You can use it with released code and your own fcls. To modify you
+need to try out the new tools described in the next section.</p>
+</section><section><h2 class="section-heading" id="tools-to-build-code-against-spack-releases---under-development">Tools to build code against spack releases - under development<a class="anchor" aria-label="anchor" href="#tools-to-build-code-against-spack-releases---under-development"></a>
+</h2>
+<hr class="half-width">
+<p>You can find tools for building/developing code <a href="https://wiki.dunescience.org/wiki/Spack_Tools" class="external-link">here</a></p>
+<!-- ## A more flexible environment with more packages but you have to make choices of versions
+
+An older instance with more packages and more flexibility is here: [AL9 setup]({{ site.baseurl }}/al9_setup)
+
+Here if you execute the setup in [AL9 setup]({{ site.baseurl }}/al9_setup) and then try to do, for example
+
+~~~
+spack load geant4
+~~~
+{: .language-bash}
+
+you have to make a choice
+
+~~~
+==> Error: geant4 matches multiple packages.
+  Matching packages:
+    r2dcnvb geant4@10.6.1%gcc@12.2.0 arch=linux-almalinux9-x86_64_v3
+    5pqylh6 geant4@10.6.1%gcc@12.2.0 arch=linux-almalinux9-x86_64_v2
+  Use a more specific spec (e.g., prepend '/' to the hash).
+~~~
+{: .output}
+
+Now you have to choose. I would go with 'v3'.  You can either use the hash or the full string - I tend to use the full string as it has more information.
+
+> ## You can do
+> ~~~
+> spack load geant4@10.6.1%gcc@12.2.0 arch=linux-almalinux9-x86_64_v3 # pick v3
+> ~~~
+> {: .language-bash}
+> or if you change your mind
+>
+> ~~~
+> spack unload geant4
+> spack load geant4/5pqylh6. # changed my mind and used the hash for v2
+> ~~~
+> {: .language-bash}
+{: .callout} -->
+<!--
+> ## Exercise 3
+> * show all the versions of dunesw that are currently available by using the `ups list -aK+ dunesw` command
+> * pick one version and substitute that for DUNELAR_VERSION and DUNELAR_QUALIFIER above and set up dunesw
+{: .callout}
+
+Many products modify the following search path variables, prepending their pieces when set up. These search paths are needed by _art_ jobs.
+
+`PATH`: colon-separated list of directories the shell uses when searching for programs to execute when you type their names at the command line. The command `which` tells you which version of a program is found first in the PATH search list. Example:
+~~~
+which lar
+~~~
+{: .language-bash}
+
+will tell you where the lar command you would execute is if you were to type `lar` at the command prompt.
+The other paths are needed by _art_ for finding plug-in libraries, fcl files, and other components, like gdml files.
+`CET_PLUGIN_PATH`
+`LD_LIBRARY_PATH`
+`FHICL_FILE_PATH`
+`FW_SEARCH_PATH`   -->
+<p>Also the PYTHONPATH describes where Python modules will be loaded
+from.</p>
+<p>Try</p>
+<pre><code>which root</code></pre>
+<p>{: .language-bash} to see the version of root that spack sets up. Try
+it out!</p>
+<div class="section level3">
+<h3 id="spack-basic-commands">Spack basic commands<a class="anchor" aria-label="anchor" href="#spack-basic-commands"></a>
+</h3>
+<table class="table">
+<colgroup>
+<col width="42%">
+<col width="57%">
+</colgroup>
+<thead><tr>
+<th>Command</th>
+<th>Action</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><code>spack list</code></td>
+<td>List everything spack knows about</td>
+</tr>
+<tr>
+<td><code>spack find</code></td>
+<td>Displays what is available in your environment</td>
+</tr>
+<tr>
+<td><code>spack load</code></td>
+<td>Load a package</td>
+</tr>
+<tr>
+<td><code>spack unload</code></td>
+<td>Unload a package</td>
+</tr>
+</tbody>
+</table>
+<!-- > ## Exercise 4
+> * show all the dependencies of dunesw by using "ups depend dunesw $DUNELAR_VERSION -q $DUNELAR_QUALIFIER"
+{: .challenge}
+>## UPS Documentation Links
+>
+> * [UPS reference manual](http://www.fnal.gov/docs/products/ups/ReferenceManual/)
+> * [UPS documentation](https://cdcvs.fnal.gov/redmine/projects/ups/wiki)
+> * [UPS qualifiers](https://cdcvs.fnal.gov/redmine/projects/cet-is-public/wiki/AboutQualifiers)
+{: .callout} --><p>[Spack documention]: (<a href="https://fifewiki.fnal.gov/wiki/Spack" class="external-link uri">https://fifewiki.fnal.gov/wiki/Spack</a>) (requires FNAL
+SSO)</p>
+<!--
+Place links that you need to refer to multiple times across pages here. Delete
+any links that you are not going to use.
+ -->
+</div>
+</section></section><section id="aio-05-end-of-basics"><p>Content from <a href="05-end-of-basics.html">End of the basics lesson - Continue on your own to learn how to build code and submit batch jobs</a></p>
+<hr>
+<p>Last updated on 2026-12-01 |
+
+        <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/05-end-of-basics.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
+<div class="text-end">
+          <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
+        </div>
+<section><h2 class="section-heading" id="you-can-ask-questions-here">You can ask questions here:<a class="anchor" aria-label="anchor" href="#you-can-ask-questions-here"></a>
+</h2>
+<hr class="half-width">
+<ul>
+<li>
+<p><a href="https://app.slack.com/client/T03RN7KU3/C03RN7KV9" class="external-link">DUNE
+Slack</a> (collaborators only)</p>
+<p>Channels <code>#computing-training-basics</code> and
+<code>#larsoft-beginners</code> are a good start.
+<code>#user_grid_usage</code> is where you go to check if there are
+system problems.</p>
+</li>
+<li><p><a href="https://github.com/orgs/DUNE/projects/19/views/1" class="external-link">DUNE
+computing FAQ</a></p></li>
+<li><p><a href="https://fermi.servicenowservices.com/wp" class="external-link">Fermilab
+Helpdesk</a></p></li>
+<li><p><a href="https://wiki.dunescience.org/wiki/Computing_tutorials" class="external-link">List of
+DUNE computing tutorials</a> (collaborators only)</p></li>
+<li><p><a href="https://hsf-training.org/training-center/" class="external-link">HEP Software
+Foundation Training</a> Learn about <code>bash</code>,
+<code>github</code>, <code>python</code>, <code>cmake</code>,
+<code>root</code> and many more HEP computing packages</p></li>
+</ul></section><section><h2 class="section-heading" id="you-can-continue-on-with-these-additional-modules-">You can continue on with these additional modules.<a class="anchor" aria-label="anchor" href="#you-can-continue-on-with-these-additional-modules-"></a>
+</h2>
+<hr class="half-width">
+<ul>
+<li><p><a href="https://indico.cern.ch/event/1461779/" class="external-link">The LArSoft
+tutorial at CERN, February 3-7, 2025</a> password on the <a href="https://wiki.dunescience.org/wiki/Computing_tutorials" class="external-link">tutorials
+page</a></p></li>
+<li><p><a href="%7B%7B%20site.baseurl%20%7D%7D/05.1-improve-code-efficiency">Make
+your code more efficient</a></p></li>
+<li><p><a href="https://dune.github.io/computing-basics-larsoft" class="external-link">LArSoft
+basics</a></p></li>
+<li><p><a href="https://dune.github.io/computing-basics-batch" class="external-link">Batch
+submission basics</a> (coming soon)</p></li>
+</ul>
+<!--
+Place links that you need to refer to multiple times across pages here. Delete
+any links that you are not going to use.
+ --></section></section><section id="aio-10-closing-remarks"><p>Content from <a href="10-closing-remarks.html">Closing Remarks</a></p>
+<hr>
+<p>Last updated on 2026-12-01 |
+
+        <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/10-closing-remarks.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
+<div class="text-end">
+          <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
+        </div>
+<div class="section level1">
+<h1 id="closing-remarks">Closing Remarks<a class="anchor" aria-label="anchor" href="#closing-remarks"></a>
+</h1>
+<!--
+## Video Session
+
+The session will be captured on video a placed here after the workshop for asynchronous study.
+
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/hdjR4M6B8FM" title="DUNE Computing Tutorial May 2022 Closing Remarks" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</center>-->
+<div class="section level2">
+<h2 id="two-days-of-training">Two Days of Training<a class="anchor" aria-label="anchor" href="#two-days-of-training"></a>
+</h2>
+<p>The instruction in this one day version of the DUNE computing
+workshop was provided by several experienced physicists and is based on
+years of experience.</p>
+<p>The secure access to Fermilab computing systems and a familiarity
+with data storage are key components.</p>
+<p>Data management and event processing tools were described and
+modeled.</p>
+<p>Art and LArSoft were introduced</p>
+<p>We are thankful for the instructor’s hard work, and for the numerous
+participants who joined.</p>
+</div>
+<div class="section level2">
+<h2 id="survey-time">Survey time!<a class="anchor" aria-label="anchor" href="#survey-time"></a>
+</h2>
+<p>Please give us feedback on this training by filling out our <a href="https://forms.gle/qPW8t97EWvbxQtKGA" class="external-link">S U R V E Y</a>. Entries to
+the survey are anonymous, any impressions, praise, critiques and
+suggestions are appreciated.</p>
+</div>
+<div class="section level2">
+<h2 id="next-steps">Next Steps<a class="anchor" aria-label="anchor" href="#next-steps"></a>
+</h2>
+<p>Session recordings have been posted within each lesson after
+processed.</p>
+<p>We invite you to bookmark this training site and to revisit the
+content regularly.</p>
+<p>Point a colleague to the material.</p>
+</div>
+<div class="section level2">
+<h2 id="long-term-support">Long Term Support<a class="anchor" aria-label="anchor" href="#long-term-support"></a>
+</h2>
+<p>You made some excellent connections with computing experts and invite
+your continued dialog.</p>
+<p>A DUNE <a href="https://dunescience.slack.com/archives/C02TJDHUQPR" class="external-link">Slack
+channel</a> (#computing-training-basics) will remain available and we
+encourage your activity in the dialog.</p>
+<p>See also the <a href="https://github.com/DUNE/FAQ/issues" class="external-link">GitHub
+FAQ</a> site for DUNE Computing.</p>
+<p>{%include links.md%}</p>
+<!--
+Place links that you need to refer to multiple times across pages here. Delete
+any links that you are not going to use.
+ -->
+</div>
+</div></section><section id="aio-vnc"><p>Content from <a href="vnc.html">vnc</a></p>
+<hr>
+<p>Last updated on 2026-12-01 |
+
+        <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/vnc.Rmd" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
+<div class="text-end">
+          <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
+        </div>
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul>
+<li>How do you write a lesson using R Markdown and
+<a href="https://carpentries.github.io/sandpaper/" class="external-link">sandpaper</a>?</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul>
+<li>Explain how to use markdown with the new lesson template</li>
+<li>Demonstrate how to include pieces of code, figures, and nested
+challenge blocks</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section><h2 class="section-heading" id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a>
+</h2>
+<hr class="half-width">
+<p>This is a lesson created via The Carpentries Workbench. It is written
+in <a href="https://pandoc.org/MANUAL.html" class="external-link">Pandoc-flavored Markdown</a>
+for static files (with extension <code>.md</code>) and <a href="https://rmarkdown.rstudio.com/" class="external-link">R Markdown</a> for dynamic files
+that can render code into output (with extension <code>.Rmd</code>).
+Please refer to the <a href="https://carpentries.github.io/sandpaper-docs/" class="external-link">Introduction to The
+Carpentries Workbench</a> for full documentation.</p>
+<p>What you need to know is that there are three sections required for a
+valid Carpentries lesson template:</p>
+<ol style="list-style-type: decimal">
+<li>
+<code>questions</code> are displayed at the beginning of the episode
+to prime the learner for the content.</li>
+<li>
+<code>objectives</code> are the learning objectives for an episode
+displayed with the questions.</li>
+<li>
+<code>keypoints</code> are displayed at the end of the episode to
+reinforce the objectives.</li>
+</ol>
+<div id="challenge-1-can-you-do-it" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div id="challenge-1-can-you-do-it" class="callout-inner">
+<h3 class="callout-title">Challenge 1: Can you do it?</h3>
+<div class="callout-content">
+<p>What is the output of this command?</p>
+<div class="codewrapper sourceCode" id="cb1">
+<h3 class="code-label">R<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu">paste</span><span class="op">(</span><span class="st">"This"</span>, <span class="st">"new"</span>, <span class="st">"lesson"</span>, <span class="st">"looks"</span>, <span class="st">"good"</span><span class="op">)</span></span></code></pre>
+</div>
+</div>
+</div>
+</div>
+<div id="accordionSolution1" class="accordion challenge-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
+  <h4 class="accordion-header" id="headingSolution1"> Output </h4>
+</button>
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
+<div class="accordion-body">
+<div class="codewrapper">
+<h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="output" tabindex="0"><code>[1] "This new lesson looks good"</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="challenge-2-how-do-you-nest-solutions-within-challenge-blocks" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div id="challenge-2-how-do-you-nest-solutions-within-challenge-blocks" class="callout-inner">
+<h3 class="callout-title">Challenge 2: how do you nest solutions within
+challenge blocks?</h3>
+<div class="callout-content">
+
+</div>
+</div>
+</div>
+<div id="accordionSolution2" class="accordion challenge-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
+  <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
+</button>
+<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
+<div class="accordion-body">
+<p>You can add a line with at least three colons and a
+<code>solution</code> tag.</p>
+</div>
+</div>
+</div>
+</div>
+</section><section><h2 class="section-heading" id="figures">Figures<a class="anchor" aria-label="anchor" href="#figures"></a>
+</h2>
+<hr class="half-width">
+<p>You can include figures generated from R Markdown:</p>
+<div class="codewrapper sourceCode" id="cb3">
+<h3 class="code-label">R<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu">pie</span><span class="op">(</span></span>
+<span>  <span class="fu">c</span><span class="op">(</span>Sky <span class="op">=</span> <span class="fl">78</span>, <span class="st">"Sunny side of pyramid"</span> <span class="op">=</span> <span class="fl">17</span>, <span class="st">"Shady side of pyramid"</span> <span class="op">=</span> <span class="fl">5</span><span class="op">)</span>, </span>
+<span>  init.angle <span class="op">=</span> <span class="fl">315</span>, </span>
+<span>  col <span class="op">=</span> <span class="fu">c</span><span class="op">(</span><span class="st">"deepskyblue"</span>, <span class="st">"yellow"</span>, <span class="st">"yellow3"</span><span class="op">)</span>, </span>
+<span>  border <span class="op">=</span> <span class="cn">FALSE</span></span>
+<span><span class="op">)</span></span></code></pre>
+</div>
+<figure style="text-align: center"><img src="fig/vnc-rendered-pyramid-1.png" alt="pie chart illusion of a pyramid" class="figure mx-auto d-block"><figcaption>
+Sun arise each and every morning
+</figcaption></figure><p>Or you can use pandoc markdown for static figures with the following
+syntax:</p>
+<p><code>![optional caption that appears below the figure](figure url){alt='alt text for accessibility purposes'}</code></p>
+<figure><img src="https://raw.githubusercontent.com/carpentries/logo/master/Badge_Carpentries.svg" alt="Blue Carpentries hex person logo with no text." class="figure mx-auto d-block"><div class="figcaption">You belong in The Carpentries!</div>
+</figure></section><section><h2 class="section-heading" id="math">Math<a class="anchor" aria-label="anchor" href="#math"></a>
 </h2>
 <hr class="half-width">
 <p>One of our episodes contains <span class="math inline">\(\LaTeX\)</span> equations when describing how to
