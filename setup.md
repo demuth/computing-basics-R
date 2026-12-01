@@ -371,9 +371,6 @@ Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
 
 {% include sl7_setup_2025.md %}
 
-
-
-
 > #### See if ROOT works
 >
 > > ## Try testing ROOT to make certain things are working
@@ -462,11 +459,6 @@ Here is how you set up basic DUNE software on Alma 9. We are using the super-com
 ### Alma9 Caveats
 
 We don't have a full ability to rebuild DUNE Software packages such as LArSoft using Spack yet.  We will be adding more functionality soon. You can run LArSoft code but if you are building code you need to use the [SL7 Container](#sl7-version) method for now. 
-
-
-
-
-
 
 ## Step 5. Exercises
 
@@ -822,5 +814,3 @@ The [DUNE FAQ][DUNE FAQ] on GitHub.
 [anaconda-faq-kinit]: https://github.com/DUNE/FAQ/issues/22
 [dunefaq]: https://github.com/DUNE/FAQ
 [DUNE FAQ]: https://github.com/orgs/DUNE/projects/19/views/1
-
-
