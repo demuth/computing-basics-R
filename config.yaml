@@ -69,6 +69,17 @@ contact: 'david.demuth@vcsu.edu' # FIXED
 # Order of episodes in your lesson
 episodes: 
 - introduction.md
+- 01-introduction.md
+- 01.5-documentation.md
+- 01.7-InteractiveComputingResources.md
+- 02-storage-spaces.md
+- 02.3-cvmfs.md
+- 03-data-management.md
+- 03.2-UPS.md
+- 04-Spack.md
+- 05-end-of-basics.md
+- 05.1-improve-code-efficiency.md
+- 10-closing-remarks.md
 
 # Information for Learners
 learners: 
