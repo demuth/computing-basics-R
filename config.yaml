@@ -67,14 +67,10 @@ contact: 'david.demuth@vcsu.edu'
 
 # Order of episodes in your lesson
 episodes:
-- introduction.md
 - 01-introduction.md
 - 02-storage-spaces.md
 - 03-data-management.md
-- 04-Spack.md
-- 05-end-of-basics.md
-- 10-closing-remarks.md
-- vnc.Rmd
+- setup.md
 
 # Information for Learners
 learners:
