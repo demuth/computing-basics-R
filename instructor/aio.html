@@ -490,10 +490,13 @@ on extras to get a pulldown menu of useful items.</p>
 [zoom-link]: https://fnal.zoom.us/
 [indico-event-requirements]: https://indico.fnal.gov/event/59762/page/3229-requirements
 -->
+<p>{% include base_path.html %}</p>
 <!--
-Place links that you need to refer to multiple times across pages here. Delete
-any links that you are not going to use.
- -->
+```{r, child="files/base_path.html"}
+```
+-->
+<p>[Spack documention]: (<a href="https://fifewiki.fnal.gov/wiki/Spack" class="external-link uri">https://fifewiki.fnal.gov/wiki/Spack</a>) (requires FNAL
+SSO)</p>
 </section></section><section id="aio-02-storage-spaces"><p>Content from <a href="02-storage-spaces.html">Storage Spaces (2026)</a></p>
 <hr>
 <p>Last updated on 2026-12-01 |
@@ -708,8 +711,8 @@ storage robot</a>).</p>
 </h4>
 <p>Rucio Storage Elements (or RSEs) are storage elements provided by
 collaborating institutions for official DUNE datasets. Data stored in
-DUNE RSE’s must be fully cataloged in the [metacat][metacat] catalog and
-is managed by the DUNE data management team. This is where you find the
+DUNE RSE’s must be fully cataloged in the <a href="https://dune.github.io/DataCatalogDocs" class="external-link">metacat</a> catalog and is
+managed by the DUNE data management team. This is where you find the
 official data samples.</p>
 <p>See the <a href="../%7B%7B%20site.baseurl%20%7D%7D/03-data-management">data
 management</a> lesson for much more information about using the
@@ -1163,10 +1166,13 @@ storage volumes (redmine)</a>
 </ul>
 <hr>
 <p>{%include links.md%}</p>
+<p>{% include base_path.html %}</p>
 <!--
-Place links that you need to refer to multiple times across pages here. Delete
-any links that you are not going to use.
- -->
+```{r, child="files/base_path.html"}
+```
+-->
+<p>[Spack documention]: (<a href="https://fifewiki.fnal.gov/wiki/Spack" class="external-link uri">https://fifewiki.fnal.gov/wiki/Spack</a>) (requires FNAL
+SSO)</p>
 </section></section><section id="aio-03-data-management"><p>Content from <a href="03-data-management.html">Data Management (2025 updated for metacat/justIN/rucio)</a></p>
 <hr>
 <p>Last updated on 2026-12-01 |
@@ -1252,11 +1258,11 @@ productions.</strong></p></li>
 with metadata that describes the processing chain and stored so that
 they are accessible to collaborators.</p>
 <p>DUNE data is stored around the world and you cannot directly log into
-most of the systems. For this purpose we use the [metacat][metacat] data
-catalog to describe the data and collections and the [rucio][rucio] file
-storage system to determine where replicas of files are and provide a
-url that allows you to process them. There is also a legacy SAM data
-access system that can be used for older files.</p>
+most of the systems. For this purpose we use the <a href="https://dune.github.io/DataCatalogDocs" class="external-link">metacat</a> data catalog
+to describe the data and collections and the <a href="https://rucio.github.io/documentation" class="external-link">rucio</a> file storage
+system to determine where replicas of files are and provide a url that
+allows you to process them. There is also a legacy SAM data access
+system that can be used for older files.</p>
 <p>There are currently &gt; 27M files cataloged in metacat with a total
 size of &gt; 48 PB.</p>
 <p>Key ideas:</p>
@@ -1289,12 +1295,11 @@ work with others and will be required for publication of results.</p>
 </h2>
 <hr class="half-width">
 <p>{% include OfficialDatasets_include.md %}</p>
-<p>You can also query the catalogs yourself using [metacat][metacat] and
-[rucio][rucio] catalogs. Metacat contains information about file content
-and official datasets, rucio stores the physical location of those
-files. Files should have entries in both catalogs. Generally you ask
-metacat first to find the files you want and then ask rucio for their
-location.</p>
+<p>You can also query the catalogs yourself using <a href="https://dune.github.io/DataCatalogDocs" class="external-link">metacat</a> and <a href="https://rucio.github.io/documentation" class="external-link">rucio</a> catalogs. Metacat
+contains information about file content and official datasets, rucio
+stores the physical location of those files. Files should have entries
+in both catalogs. Generally you ask metacat first to find the files you
+want and then ask rucio for their location.</p>
 </section><section><h2 class="section-heading" id="what-is-metacat">What is metacat?<a class="anchor" aria-label="anchor" href="#what-is-metacat"></a>
 </h2>
 <hr class="half-width">
@@ -1859,10 +1864,13 @@ files in CVMFS</a>
 </li>
 </ul>
 <p>{%include links.md%}</p>
+<p>{% include base_path.html %}</p>
 <!--
-Place links that you need to refer to multiple times across pages here. Delete
-any links that you are not going to use.
- -->
+```{r, child="files/base_path.html"}
+```
+-->
+<p>[Spack documention]: (<a href="https://fifewiki.fnal.gov/wiki/Spack" class="external-link uri">https://fifewiki.fnal.gov/wiki/Spack</a>) (requires FNAL
+SSO)</p>
 </section></section>
 </div>
     </main>
