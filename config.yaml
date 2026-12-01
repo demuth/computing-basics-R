@@ -18,31 +18,30 @@ carpentry: 'incubator'
 # carpentry_description: "Custom Carpentry"
 
 # Overall title for pages.
-title: 'DUNE Computing Basics' # FIXED by DeMuth
+title: 'DUNE Computing Basics'
 
 # Date the lesson was created (YYYY-MM-DD, this is empty by default)
-created: 2026-11-29~ # FIXED
+created: '2026-11-29'
 
 # Comma-separated list of keywords for the lesson
-keywords: 'software, data, lesson, The Carpentries, DUNE, computing, training' # FIXED
+keywords: 'software, data, lesson, The Carpentries, DUNE, computing, training'
 
 # Life cycle stage of the lesson
 # refer to <https://docs.carpentries.org/resources/curriculum/lesson-life-cycle.html> for details
 # possible values: pre-alpha, alpha, beta, stable, retired
-life_cycle: 'pre-alpha' # FIXME AGAIN LATER
+life_cycle: 'pre-alpha'
 
-# License of the lesson
+# License of the lesson materials (recommended CC-BY 4.0)
 license: 'CC-BY 4.0'
 
 # Link to the source repository for this lesson
-#source: 'https://github.com/carpentries/workbench-template-md' # FIXME
-source:  'https://github.com/demuth/computing-basics-R' #FIXME AGAIN LATER
+source: 'https://github.com/demuth/computing-basics-R'
 
 # Default branch of your lesson
 branch: 'main'
 
 # Who to contact if there are any issues
-contact: 'david.demuth@vcsu.edu' # FIXED
+contact: 'david.demuth@vcsu.edu'
 
 # Navigation ------------------------------------------------
 #
@@ -67,17 +66,20 @@ contact: 'david.demuth@vcsu.edu' # FIXED
 # - another-learner.md
 
 # Order of episodes in your lesson
-episodes: 
-- introduction.md
+episodes:
+- 01-introduction.md
+- 02-storage-spaces.md
+- 03-data-management.md
 
 # Information for Learners
-learners: 
+learners:
+- setup.md
 
 # Information for Instructors
-instructors: 
+instructors:
 
 # Learner Profiles
-profiles: 
+profiles:
 
 # Customisation ---------------------------------------------
 #
