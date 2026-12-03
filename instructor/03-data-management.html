@@ -107,7 +107,8 @@
           <button class="nav-link dropdown-toggle" id="navbarDropdown" data-bs-toggle="dropdown" aria-expanded="false">
             More <i data-feather="chevron-down"></i>
           </button>
-          <ul class="dropdown-menu" aria-labelledby="navbarDropdown"><hr></ul></li>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown"><hr><li><a class="dropdown-item" href="reference.html">Learner Reference</a></li>
+          </ul></li>
       </ul></div>
     <!--
     <form class="d-flex col-md-2 search-form">
@@ -283,7 +284,8 @@
                 </h2>
                 <div id="flush-collapse-resources-toggle" class="accordion-collapse collapse" data-bs-parent="#accordion-resources-toggle">
                   <div class="accordion-body">
-                    <ul><hr></ul></div>
+                    <ul><hr><li><a class="dropdown-item" href="reference.html">Learner Reference</a></li>
+                    </ul></div>
                 </div>
               </div>
             </div>
@@ -401,11 +403,11 @@ productions.</strong></p></li>
 with metadata that describes the processing chain and stored so that
 they are accessible to collaborators.</p>
 <p>DUNE data is stored around the world and you cannot directly log into
-most of the systems. For this purpose we use the <a href="https://dune.github.io/DataCatalogDocs" class="external-link">metacat</a> data catalog
-to describe the data and collections and the <a href="https://rucio.github.io/documentation" class="external-link">rucio</a> file storage
-system to determine where replicas of files are and provide a url that
-allows you to process them. There is also a legacy SAM data access
-system that can be used for older files.</p>
+most of the systems. For this purpose we use the [metacat][metacat] data
+catalog to describe the data and collections and the [rucio][rucio] file
+storage system to determine where replicas of files are and provide a
+url that allows you to process them. There is also a legacy SAM data
+access system that can be used for older files.</p>
 <p>There are currently &gt; 27M files cataloged in metacat with a total
 size of &gt; 48 PB.</p>
 <p>Key ideas:</p>
@@ -433,11 +435,12 @@ work with others and will be required for publication of results.</p>
 </div>
 </section><section><h2 class="section-heading" id="how-to-find-and-access-official-data">How to find and access official data<a class="anchor" aria-label="anchor" href="#how-to-find-and-access-official-data"></a></h2>
 <hr class="half-width"><p>{% include OfficialDatasets_include.md %}</p>
-<p>You can also query the catalogs yourself using <a href="https://dune.github.io/DataCatalogDocs" class="external-link">metacat</a> and <a href="https://rucio.github.io/documentation" class="external-link">rucio</a> catalogs. Metacat
-contains information about file content and official datasets, rucio
-stores the physical location of those files. Files should have entries
-in both catalogs. Generally you ask metacat first to find the files you
-want and then ask rucio for their location.</p>
+<p>You can also query the catalogs yourself using [metacat][metacat] and
+[rucio][rucio] catalogs. Metacat contains information about file content
+and official datasets, rucio stores the physical location of those
+files. Files should have entries in both catalogs. Generally you ask
+metacat first to find the files you want and then ask rucio for their
+location.</p>
 </section><section><h2 class="section-heading" id="what-is-metacat">What is metacat?<a class="anchor" aria-label="anchor" href="#what-is-metacat"></a></h2>
 <hr class="half-width"><p>Metacat is a file and dataset catalog - it allows you to search for
 files and datasets that have particular attributes and understand their
@@ -962,13 +965,6 @@ reference guide (redmine)</a></li>
 files in CVMFS</a>
 </li>
 </ul><p>{%include links.md%}</p>
-<p>{% include base_path.html %}</p>
-<!--
-```{r, child="files/base_path.html"}
-```
--->
-<p>[Spack documention]: (<a href="https://fifewiki.fnal.gov/wiki/Spack" class="external-link uri">https://fifewiki.fnal.gov/wiki/Spack</a>) (requires FNAL
-SSO)</p>
 </section></div> <!-- / div.lesson-content -->
     </main><!-- / main#main-content.main-content --><nav class="bottom-pagination mx-md-4" aria-label="Previous and Next Chapter Bottom"><div class="d-block d-sm-block d-md-none">
         <a class="chapter-link" href="../instructor/02-storage-spaces.html"><i aria-hidden="true" class="small-arrow" data-feather="arrow-left"></i>Previous</a>
@@ -1030,7 +1026,7 @@ SSO)</p>
   "identifier": "https://demuth.github.io/computing-basics-R/instructor/03-data-management.html",
   "dateCreated": "2026-11-29",
   "dateModified": "2026-12-01",
-  "datePublished": "2026-12-01"
+  "datePublished": "2026-12-03"
 }
 
   </script><script>
