@@ -36,12 +36,17 @@ GNOME is a standard core graphical interface layer that manages windows, applica
 The iceWM is launched from the dunegpvm, and securely piped to your remote computer. There is no need to install iceWM on your personal computer, instead we extend it from the HPC and enjoy that FNAL manages the software; below, install notes seeded on [Ken Herner’s document][kensvnc].
 
 Starting from your personal computer, we build a dunegpvm connector script in your .ssh directory located in your home directory. If needed, from your computer’s terminal:
-
+```bash
 macprompt$ mkdir .ssh 
 macprompt$ cd .ssh
 macprompt$ emacs -nw config-dunegpvmHH
+```
 
-Seen below on an xterm window image:
+![Seen above on an xterm window image](fig/dune-vnc-figs/dune-vnc-fig1.png)
+
+
+
+![The Carpentries!](https://raw.githubusercontent.com/carpentries/logo/master/Badge_Carpentries.svg){alt='Blue Carpentries hex person logo with no text.'}
 
 [wikivnc]: https://en.wikipedia.org/wiki/VNC
 [kensvnc]: https://wiki.dunescience.org/wiki/DUNE_Computing/Using_VNC_Connections_on_the_dunegpvms
