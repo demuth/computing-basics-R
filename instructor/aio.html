@@ -1961,7 +1961,7 @@ from your computer’s terminal:</p>
 <span id="cb1-2"><a href="#cb1-2" tabindex="-1" aria-label="code-block-1-2"></a><span class="ex">macprompt$</span> cd .ssh</span>
 <span id="cb1-3"><a href="#cb1-3" tabindex="-1" aria-label="code-block-1-3"></a><span class="ex">macprompt$</span> emacs <span class="at">-nw</span> config-dunegpvmHH</span></code></pre>
 </div>
-<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig1.png" alt="Seen above on an xterm window image" class="figure mx-auto d-block"><div class="figcaption">Seen above on an xterm window image</div>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig1.png" alt="xterm window image" class="figure mx-auto d-block"><div class="figcaption">xterm window image</div>
 </figure><p>Create the file <code>config-dunegpvmHH</code> with the following
 content (but for your User)</p>
 <div class="codewrapper sourceCode" id="cb2">
@@ -1976,7 +1976,7 @@ content (but for your User)</p>
 <span id="cb2-7"><a href="#cb2-7" tabindex="-1" aria-label="code-block-2-7"></a>  <span class="ex">GSSAPIAuthentication</span> yes</span>
 <span id="cb2-8"><a href="#cb2-8" tabindex="-1" aria-label="code-block-2-8"></a>  <span class="ex">GSSAPIDelegateCredentials</span> yes</span></code></pre>
 </div>
-<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig2.png" alt="Seen above on an xterm window image" class="figure mx-auto d-block"><div class="figcaption">Seen above on an xterm window image</div>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig2.png" alt="xterm window image" class="figure mx-auto d-block"><div class="figcaption">xterm window image</div>
 </figure><p>Having this, connect to <code>dunegpvm14</code> using your version of
 the <code>config-dunegpvmHH</code>:</p>
 <div class="codewrapper sourceCode" id="cb3">
@@ -1984,12 +1984,284 @@ the <code>config-dunegpvmHH</code>:</p>
 </h3>
 <pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" tabindex="-1" aria-label="code-block-3-1"></a><span class="ex">$</span> ssh <span class="at">-F</span> ~/.ssh/config-dunegpvmHH dunegpvm14</span></code></pre>
 </div>
-<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig3.png" alt="Seen above on an xterm window image" class="figure mx-auto d-block"><div class="figcaption">Seen above on an xterm window image</div>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig3.png" alt="xterm window image" class="figure mx-auto d-block"><div class="figcaption">xterm window image</div>
 </figure><p>Here is my session window when I source Dom’s
 <code>setupVNCNew.sh</code> to start the VNC.</p>
-<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig4.png" alt="Seen above on an xterm window image" class="figure mx-auto d-block"><div class="figcaption">Seen above on an xterm window image</div>
-</figure><p>Testing</p>
-<figure><img src="https://raw.githubusercontent.com/carpentries/logo/master/Badge_Carpentries.svg" alt="Blue Carpentries hex person logo with no text." class="figure mx-auto d-block"><div class="figcaption">The Carpentries!</div>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig4.png" alt="xterm window image" class="figure mx-auto d-block"><div class="figcaption">xterm window image</div>
+</figure><!--
+<img src="fig/dune-vnc-figs/dune-vnc-fig4.png"
+     alt="Session window"
+     width="500">
+--><p>A localhost reference must still be added to your local
+<code>config-dunegpvmHH</code> file, to do so, and while on the dunegpvm
+of your choice, (run) source Dom’s shell script to start the server:</p>
+<div class="codewrapper sourceCode" id="cb4">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" tabindex="-1" aria-label="code-block-4-1"></a><span class="ex">$</span> source /nashome/d/dbrailsf/setupVNCNew.sh</span></code></pre>
+</div>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig5.png" alt="xterm window image" class="figure mx-auto d-block"><div class="figcaption">xterm window image</div>
+</figure><p>Note the <code>LocalFoward/localhost</code> line now listed, which is
+to be appended to your local file config-dunegpvmHH located in your
+personal computer’s .ssh; add/save the last line that was generated on
+the HPC, here mine reads:
+<code>LocalForward 5901 localhost:11564</code>.</p>
+<p>Save your edits and verify that that your LocalForward/localhost was
+inserted in your config-dungpvmHH file (located in your .ssh directory
+on your personal computer):</p>
+<div class="codewrapper sourceCode" id="cb5">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" tabindex="-1" aria-label="code-block-5-1"></a><span class="ex">$</span> more ~./ssh/config-dunegpvmHH dunegpvm14</span></code></pre>
+</div>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig6.png" alt="xterm window image" class="figure mx-auto d-block"><div class="figcaption">xterm window image</div>
+</figure><p>Now in a fresh terminal window, connect to one of the virtual
+machines, 01-14:</p>
+<div class="codewrapper sourceCode" id="cb6">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" tabindex="-1" aria-label="code-block-6-1"></a><span class="ex">$</span> kinit demuth@FNAL.GOV</span>
+<span id="cb6-2"><a href="#cb6-2" tabindex="-1" aria-label="code-block-6-2"></a><span class="ex">$</span> ssh <span class="at">-F</span> ~./ssh/config-dunegpvmHH dunegpvm14</span></code></pre>
+</div>
+<!--
+![Seen above on an xterm window image](fig/dune-vnc-figs/dune-vnc-fig7.png)
+-->
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig7.png" alt="Session window" width="500" class="figure mx-auto d-block"></figure><p>You need to do some configuration on the server side, let’s start
+with adding a <code>.vnc</code> directory in your <code>$HOME</code> on
+the dunepgvm:</p>
+<div class="codewrapper sourceCode" id="cb7">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" tabindex="-1" aria-label="code-block-7-1"></a><span class="ex">$</span> mkdir .vnc</span>
+<span id="cb7-2"><a href="#cb7-2" tabindex="-1" aria-label="code-block-7-2"></a><span class="ex">$</span> cd .vnc</span>
+<span id="cb7-3"><a href="#cb7-3" tabindex="-1" aria-label="code-block-7-3"></a><span class="ex">$</span> touch xstartup</span>
+<span id="cb7-4"><a href="#cb7-4" tabindex="-1" aria-label="code-block-7-4"></a><span class="ex">$</span> emacs <span class="at">-nw</span> xstartup</span></code></pre>
+</div>
+<p>Create xstartup using the following content:</p>
+<div class="codewrapper sourceCode" id="cb8">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" tabindex="-1" aria-label="code-block-8-1"></a><span class="co">#!/bin/sh</span></span>
+<span id="cb8-2"><a href="#cb8-2" tabindex="-1" aria-label="code-block-8-2"></a></span>
+<span id="cb8-3"><a href="#cb8-3" tabindex="-1" aria-label="code-block-8-3"></a><span class="bu">[</span> <span class="ot">-r</span> /etc/sysconfig/i18n <span class="bu">]</span> <span class="kw">&amp;&amp;</span> <span class="bu">.</span> /etc/sysconfig/i18n</span>
+<span id="cb8-4"><a href="#cb8-4" tabindex="-1" aria-label="code-block-8-4"></a><span class="bu">export</span> <span class="va">LANG</span></span>
+<span id="cb8-5"><a href="#cb8-5" tabindex="-1" aria-label="code-block-8-5"></a><span class="bu">export</span> <span class="va">SYSFONT</span></span>
+<span id="cb8-6"><a href="#cb8-6" tabindex="-1" aria-label="code-block-8-6"></a></span>
+<span id="cb8-7"><a href="#cb8-7" tabindex="-1" aria-label="code-block-8-7"></a><span class="bu">unset</span> <span class="va">SESSION_MANAGER</span></span>
+<span id="cb8-8"><a href="#cb8-8" tabindex="-1" aria-label="code-block-8-8"></a><span class="bu">unset</span> <span class="va">DBUS_SESSION_BUS_ADDRESS</span></span>
+<span id="cb8-9"><a href="#cb8-9" tabindex="-1" aria-label="code-block-8-9"></a></span>
+<span id="cb8-10"><a href="#cb8-10" tabindex="-1" aria-label="code-block-8-10"></a><span class="bu">.</span> /etc/X11/xinit/xinitrc-common</span>
+<span id="cb8-11"><a href="#cb8-11" tabindex="-1" aria-label="code-block-8-11"></a><span class="bu">exec</span> <span class="va">$CK_INIT_SESSION</span> <span class="va">$SSH_AGENT</span> icewm-session <span class="kw">||</span> <span class="dt">\</span></span>
+<span id="cb8-12"><a href="#cb8-12" tabindex="-1" aria-label="code-block-8-12"></a><span class="bu">exec</span> <span class="va">$CK_INIT_SESSION</span> <span class="va">$SSH_AGENT</span> icewm-session</span>
+<span id="cb8-13"><a href="#cb8-13" tabindex="-1" aria-label="code-block-8-13"></a></span>
+<span id="cb8-14"><a href="#cb8-14" tabindex="-1" aria-label="code-block-8-14"></a><span class="bu">[</span> <span class="ot">-r</span> <span class="va">$HOME</span>/.Xresources <span class="bu">]</span> <span class="kw">&amp;&amp;</span> <span class="ex">xrdb</span> <span class="va">$HOME</span>/.Xresources</span>
+<span id="cb8-15"><a href="#cb8-15" tabindex="-1" aria-label="code-block-8-15"></a><span class="ex">xsetroot</span> <span class="at">-solid</span> grey</span>
+<span id="cb8-16"><a href="#cb8-16" tabindex="-1" aria-label="code-block-8-16"></a><span class="ex">xterm</span> <span class="at">-geometry</span> 80x24+10+10 <span class="at">-ls</span> <span class="at">-title</span> <span class="st">"</span><span class="va">$VNCDESKTOP</span><span class="st"> Desktop"</span> <span class="kw">&amp;</span></span>
+<span id="cb8-17"><a href="#cb8-17" tabindex="-1" aria-label="code-block-8-17"></a><span class="ex">icewm-session</span> <span class="kw">&amp;</span></span></code></pre>
+</div>
+<p>Note the <code>icewm-session references</code>, and save your edits.
+Change the xterm -geometry if you want. Alter file permissions as:</p>
+<div class="codewrapper sourceCode" id="cb9">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" tabindex="-1" aria-label="code-block-9-1"></a><span class="ex">$</span> chmod a+x xstartup</span></code></pre>
+</div>
+<p>Create a config file for tigervnc:</p>
+<div class="codewrapper sourceCode" id="cb10">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" tabindex="-1" aria-label="code-block-10-1"></a><span class="ex">$</span> cd <span class="va">$HOME</span></span>
+<span id="cb10-2"><a href="#cb10-2" tabindex="-1" aria-label="code-block-10-2"></a><span class="ex">$</span> mkdir .config</span>
+<span id="cb10-3"><a href="#cb10-3" tabindex="-1" aria-label="code-block-10-3"></a><span class="ex">$</span> mkdir .config/tigervnc</span>
+<span id="cb10-4"><a href="#cb10-4" tabindex="-1" aria-label="code-block-10-4"></a><span class="ex">$</span> touch .config/tigervnc/config</span>
+<span id="cb10-5"><a href="#cb10-5" tabindex="-1" aria-label="code-block-10-5"></a><span class="ex">$</span> emacs <span class="at">-nw</span> .config/tigervnc/config</span></code></pre>
+</div>
+<p>Edit the file adding the following:</p>
+<div class="codewrapper sourceCode" id="cb11">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" tabindex="-1" aria-label="code-block-11-1"></a><span class="va">session</span><span class="op">=</span>icewm-session</span>
+<span id="cb11-2"><a href="#cb11-2" tabindex="-1" aria-label="code-block-11-2"></a><span class="va">securitytypes</span><span class="op">=</span>vncauth,tlsvnc</span>
+<span id="cb11-3"><a href="#cb11-3" tabindex="-1" aria-label="code-block-11-3"></a><span class="co"># geometry=2000x1200</span></span>
+<span id="cb11-4"><a href="#cb11-4" tabindex="-1" aria-label="code-block-11-4"></a><span class="ex">localhost</span></span>
+<span id="cb11-5"><a href="#cb11-5" tabindex="-1" aria-label="code-block-11-5"></a><span class="ex">alwaysshared</span></span></code></pre>
+</div>
+<p>Knife the # to uncomment the geometry line if desired. Save and more
+it (or less it) to verify:</p>
+<div class="codewrapper sourceCode" id="cb12">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" tabindex="-1" aria-label="code-block-12-1"></a><span class="ex">$</span> more .config/tigervnc/config</span></code></pre>
+</div>
+<p>Three more files to build on the dunegpvm:</p>
+<div class="codewrapper sourceCode" id="cb13">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" tabindex="-1" aria-label="code-block-13-1"></a><span class="ex">$</span> cd <span class="va">$HOME</span></span>
+<span id="cb13-2"><a href="#cb13-2" tabindex="-1" aria-label="code-block-13-2"></a><span class="ex">$</span> pwd</span>
+<span id="cb13-3"><a href="#cb13-3" tabindex="-1" aria-label="code-block-13-3"></a><span class="ex">$</span> touch .config/baloofilerc</span>
+<span id="cb13-4"><a href="#cb13-4" tabindex="-1" aria-label="code-block-13-4"></a><span class="ex">$</span> emacs <span class="at">-nw</span> .config/baloofilerc</span></code></pre>
+</div>
+<p>Contents of baloofilerc are:</p>
+<div class="codewrapper sourceCode" id="cb14">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" tabindex="-1" aria-label="code-block-14-1"></a><span class="ex">[General]</span></span>
+<span id="cb14-2"><a href="#cb14-2" tabindex="-1" aria-label="code-block-14-2"></a><span class="va">dbVersion</span><span class="op">=</span>2</span>
+<span id="cb14-3"><a href="#cb14-3" tabindex="-1" aria-label="code-block-14-3"></a><span class="ex">first</span> run=true</span>
+<span id="cb14-4"><a href="#cb14-4" tabindex="-1" aria-label="code-block-14-4"></a><span class="ex">[Basic</span> Settings]</span>
+<span id="cb14-5"><a href="#cb14-5" tabindex="-1" aria-label="code-block-14-5"></a><span class="ex">Indexing-Enabled=false</span></span></code></pre>
+</div>
+<p>Save edits and verify visually:</p>
+<div class="codewrapper sourceCode" id="cb15">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb15-1"><a href="#cb15-1" tabindex="-1" aria-label="code-block-15-1"></a><span class="ex">$</span> more .config/baloofilerc</span></code></pre>
+</div>
+<p>Create a second config file:</p>
+<div class="codewrapper sourceCode" id="cb16">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" tabindex="-1" aria-label="code-block-16-1"></a><span class="ex">$</span> touch .config/akonadi_indexing_agentrc</span>
+<span id="cb16-2"><a href="#cb16-2" tabindex="-1" aria-label="code-block-16-2"></a><span class="ex">$</span> emacs <span class="at">-nw</span> .config/akonadi_indexing_agentrc</span></code></pre>
+</div>
+<p>Contents of akonadi_indexing_agentrc:</p>
+<div class="codewrapper sourceCode" id="cb17">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb17-1"><a href="#cb17-1" tabindex="-1" aria-label="code-block-17-1"></a><span class="ex">[General]</span></span>
+<span id="cb17-2"><a href="#cb17-2" tabindex="-1" aria-label="code-block-17-2"></a><span class="va">agentIndexingVersion</span><span class="op">=</span>5</span>
+<span id="cb17-3"><a href="#cb17-3" tabindex="-1" aria-label="code-block-17-3"></a><span class="va">dirtyCollections</span><span class="op">=</span></span>
+<span id="cb17-4"><a href="#cb17-4" tabindex="-1" aria-label="code-block-17-4"></a><span class="va">initialIndexingDone</span><span class="op">=</span>true</span></code></pre>
+</div>
+<p>Save edits and verify visually:</p>
+<div class="codewrapper sourceCode" id="cb18">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb18-1"><a href="#cb18-1" tabindex="-1" aria-label="code-block-18-1"></a><span class="ex">$</span> more .config/akonadi_indexing_agentrc</span></code></pre>
+</div>
+<p>Create a third config file:</p>
+<div class="codewrapper sourceCode" id="cb19">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb19-1"><a href="#cb19-1" tabindex="-1" aria-label="code-block-19-1"></a><span class="ex">$</span> touch .config/akonadi/akonadiserverrc</span>
+<span id="cb19-2"><a href="#cb19-2" tabindex="-1" aria-label="code-block-19-2"></a><span class="ex">$</span> emacs <span class="at">-nw</span> .config/akonadi/akonadiserverrc</span></code></pre>
+</div>
+<p>Contents of <code>akonadiserverrc</code>:</p>
+<div class="codewrapper sourceCode" id="cb20">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb20-1"><a href="#cb20-1" tabindex="-1" aria-label="code-block-20-1"></a><span class="ex">[Debug]</span></span>
+<span id="cb20-2"><a href="#cb20-2" tabindex="-1" aria-label="code-block-20-2"></a><span class="va">Tracer</span><span class="op">=</span>null</span>
+<span id="cb20-3"><a href="#cb20-3" tabindex="-1" aria-label="code-block-20-3"></a></span>
+<span id="cb20-4"><a href="#cb20-4" tabindex="-1" aria-label="code-block-20-4"></a><span class="ex">[%General]</span></span>
+<span id="cb20-5"><a href="#cb20-5" tabindex="-1" aria-label="code-block-20-5"></a><span class="va">Driver</span><span class="op">=</span>QMYSQL</span>
+<span id="cb20-6"><a href="#cb20-6" tabindex="-1" aria-label="code-block-20-6"></a></span>
+<span id="cb20-7"><a href="#cb20-7" tabindex="-1" aria-label="code-block-20-7"></a><span class="ex">[QMYSQL]</span></span>
+<span id="cb20-8"><a href="#cb20-8" tabindex="-1" aria-label="code-block-20-8"></a><span class="va">Host</span><span class="op">=</span></span>
+<span id="cb20-9"><a href="#cb20-9" tabindex="-1" aria-label="code-block-20-9"></a><span class="va">Name</span><span class="op">=</span>akonadi</span>
+<span id="cb20-10"><a href="#cb20-10" tabindex="-1" aria-label="code-block-20-10"></a><span class="va">Options</span><span class="op">=</span><span class="st">"UNIX_SOCKET=/run/user/NNNNN/akonadi/mysql.socket"</span></span>
+<span id="cb20-11"><a href="#cb20-11" tabindex="-1" aria-label="code-block-20-11"></a><span class="va">ServerPath</span><span class="op">=</span>/usr/libexec/mysqld</span>
+<span id="cb20-12"><a href="#cb20-12" tabindex="-1" aria-label="code-block-20-12"></a><span class="va">StartServer</span><span class="op">=</span>false</span></code></pre>
+</div>
+<p>Where the <code>UNIX_SOCKET NNNNN</code> must be determined for the
+individual by running at the <code>dunegpvm</code> command line
+prompt:</p>
+<div class="codewrapper sourceCode" id="cb21">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb21-1"><a href="#cb21-1" tabindex="-1" aria-label="code-block-21-1"></a><span class="ex">$</span> id <span class="at">-u</span></span></code></pre>
+</div>
+<p>Save edits and verify visually (see that the last line
+StartServer=false is there).</p>
+<div class="codewrapper sourceCode" id="cb22">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb22-1"><a href="#cb22-1" tabindex="-1" aria-label="code-block-22-1"></a><span class="ex">$</span> more .config/akonadi/akonadiserverrc</span></code></pre>
+</div>
+<p>Add an 8 character vnc password for security, from the command line
+on the dunegpvm type $ vncpasswd The vnc password you set will be
+entered in a window prompt on your personal computer.</p>
+<p>Okay, now to log off of the gpvm</p>
+<div class="codewrapper sourceCode" id="cb23">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb23-1"><a href="#cb23-1" tabindex="-1" aria-label="code-block-23-1"></a><span class="ex">$</span> exit</span></code></pre>
+</div>
+<p>You might open a fresh terminal window on your personal computer, and
+reconnect to your favorite DUNE gpvm, I type:</p>
+<div class="codewrapper sourceCode" id="cb24">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb24-1"><a href="#cb24-1" tabindex="-1" aria-label="code-block-24-1"></a><span class="ex">$</span> pwd</span>
+<span id="cb24-2"><a href="#cb24-2" tabindex="-1" aria-label="code-block-24-2"></a><span class="ex">$</span> kinit demuth@FNAL.GOV</span>
+<span id="cb24-3"><a href="#cb24-3" tabindex="-1" aria-label="code-block-24-3"></a><span class="ex">$</span> ssh <span class="at">-F</span> ~./ssh/config-dunegpvmHH dunegpvm14</span></code></pre>
+</div>
+<p>Verify your login was successful, and return to your personal
+computer opening an xterm window.</p>
+<p>macOS includes a native Screen Sharing app that can connect to any
+standard VNC server using an IP address (localhost → 127.0.0.1).</p>
+<div class="codewrapper sourceCode" id="cb25">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb25-1"><a href="#cb25-1" tabindex="-1" aria-label="code-block-25-1"></a><span class="ex">$</span> open vnc://localhost:5901</span></code></pre>
+</div>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig8.png" alt="xterm window image" class="figure mx-auto d-block"><div class="figcaption">xterm window image</div>
+</figure><p>From this, you can verify that your listening for a connection on
+port 5901</p>
+<div class="codewrapper sourceCode" id="cb26">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb26-1"><a href="#cb26-1" tabindex="-1" aria-label="code-block-26-1"></a><span class="ex">$</span> lsof <span class="at">-i</span> :5901</span></code></pre>
+</div>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig9.png" alt="xterm window image" class="figure mx-auto d-block"><div class="figcaption">xterm window image</div>
+</figure><p>Upon launching <code>open vnc://localhost:5901</code>, you should
+receive a notification via a pop-up window on your personal
+computer:</p>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig10.png" alt="Mac popup window image" class="figure mx-auto d-block"><div class="figcaption">Mac popup window image</div>
+</figure><p>This is the 8 character password you set on the dunegpvm via the
+vncpasswd command.</p>
+<p>On Mac, under settings, General, Screen Sharing and Remote Management
+should be on. These look like:</p>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig11.png" alt="Mac window image" class="figure mx-auto d-block"><div class="figcaption">Mac window image</div>
+</figure><p>On mac, open 🍎&gt;System Settings, Remote Management, set On, Anyone
+may request permission to control screen On, VNC viewers may control
+screen with password On, Always show Remote Management status in menu
+bar On. Here also, you want to set the Password to the one you set on
+the dunegpvm via the vncpasswd. Screen Sharing was first turned on but
+control was delegated to Remote Management that was updated. See image
+below.</p>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig12.png" alt="Mac configuration window image" class="figure mx-auto d-block"><div class="figcaption">Mac configuration window image</div>
+</figure><figure><img src="../fig/dune-vnc-figs/dune-vnc-fig13.png" alt="Mac warning window image" class="figure mx-auto d-block"><div class="figcaption">Mac warning window image</div>
+</figure><p>Ultimately, the iceWM session window opens on your local
+computer.</p>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig14.png" alt="Remote VNC session window image" class="figure mx-auto d-block"><div class="figcaption">Remote VNC session window image</div>
+</figure><p>Try running a root session: <a href="https://dune.github.io/computing-basics/setup#sl7-version" class="external-link uri">https://dune.github.io/computing-basics/setup#sl7-version</a></p>
+<figure><img src="../fig/dune-vnc-figs/dune-vnc-fig15.png" alt="VNC window image" class="figure mx-auto d-block"><div class="figcaption">VNC window image</div>
+</figure><figure><img src="../fig/dune-vnc-figs/dune-vnc-fig16.png" alt="VNC window image" class="figure mx-auto d-block"><div class="figcaption">VNC window image</div>
+</figure><p>Once configured, future accesses are nearly seamless, for me these
+look like:</p>
+<div class="codewrapper sourceCode" id="cb27">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb27-1"><a href="#cb27-1" tabindex="-1" aria-label="code-block-27-1"></a><span class="ex">mymac</span><span class="op">&gt;</span> $ kinit username@FNAL.GOV</span>
+<span id="cb27-2"><a href="#cb27-2" tabindex="-1" aria-label="code-block-27-2"></a><span class="ex">mymac</span><span class="op">&gt;</span> $ ssh <span class="at">-F</span> ~/.ssh/config-dunegpvmXX dunegpvm14</span>
+<span id="cb27-3"><a href="#cb27-3" tabindex="-1" aria-label="code-block-27-3"></a><span class="ex">gpvm#</span><span class="op">&gt;</span> $ source /nashome/d/dbrailsf/setupVNCNew.sh</span>
+<span id="cb27-4"><a href="#cb27-4" tabindex="-1" aria-label="code-block-27-4"></a><span class="ex">mymac</span><span class="op">&gt;</span> $ open vnc://localhost:5901</span>
+<span id="cb27-5"><a href="#cb27-5" tabindex="-1" aria-label="code-block-27-5"></a><span class="ex">mymac</span><span class="op">&gt;</span> $ lsof <span class="at">-i</span> :5901</span>
+<span id="cb27-6"><a href="#cb27-6" tabindex="-1" aria-label="code-block-27-6"></a><span class="ex">mymac</span><span class="op">&gt;</span> Enter vnc pwd in pop-up when iceVM session window appears</span>
+<span id="cb27-7"><a href="#cb27-7" tabindex="-1" aria-label="code-block-27-7"></a><span class="ex">gpvm#</span><span class="op">&gt;</span> Utilize resources provided through the iceWM interface</span>
+<span id="cb27-8"><a href="#cb27-8" tabindex="-1" aria-label="code-block-27-8"></a><span class="ex">mymac</span><span class="op">&gt;</span> When completed, use corner red window button to close</span>
+<span id="cb27-9"><a href="#cb27-9" tabindex="-1" aria-label="code-block-27-9"></a><span class="ex">gpvm#</span><span class="op">&gt;</span> ps aux <span class="kw">|</span> <span class="fu">grep</span> vnc <span class="kw">|</span> <span class="fu">grep</span> 5664</span>
+<span id="cb27-10"><a href="#cb27-10" tabindex="-1" aria-label="code-block-27-10"></a><span class="ex">gpvm#</span><span class="op">&gt;</span> kill PID →if you own the process<span class="kw">;</span> <span class="ex">PID</span> is a 4-6 digit <span class="co">#</span></span></code></pre>
+</div>
+<p>Alternative scheme using ssh Tunneling:</p>
+<div class="codewrapper sourceCode" id="cb28">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb28-1"><a href="#cb28-1" tabindex="-1" aria-label="code-block-28-1"></a><span class="ex">$</span> ssh <span class="at">-L</span> 5901:localhost:17369 dunepgvm14.fnal.gov</span></code></pre>
+</div>
+<figure><img src="https://raw.githubusercontent.com/carpentries/logo/master/Badge_Carpentries.svg" alt="Blue Carpentries hex person logo with no text." class="figure mx-auto d-block"><div class="figcaption">The Carpentries Workbench Rocks!</div>
 </figure></section></section>
 </div>
     </main>
