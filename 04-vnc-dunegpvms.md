@@ -171,7 +171,7 @@ Knife the # to uncomment the geometry line if desired.  Save and more it (or les
 $ more .config/tigervnc/config
 ```
 
-Three more files to build on the dunegpvm:
+Another three files to build on the dunegpvm:
 
 ```bash
 $ cd $HOME
@@ -252,7 +252,11 @@ $ more .config/akonadi/akonadiserverrc
 ```
 
 Add an 8 character vnc password for security, from the command line on the dunegpvm type
-$ vncpasswd 
+
+```bash
+$ vncpasswd
+```
+
 The vnc password you set will be entered in a window prompt on your personal computer.
 
 Okay, now to log off of the gpvm
@@ -310,7 +314,7 @@ Ultimately, the iceWM session window opens on your local computer.
 
 ![Remote VNC session window image showing a launched terminal window](fig/dune-vnc-figs/dune-vnc-fig14.png)
 
-Try running a root session:
+Try running a ROOT session in the terminal window VNC, see:
 https://dune.github.io/computing-basics/setup#sl7-version
 
 
