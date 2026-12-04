@@ -25,7 +25,7 @@ For some, command line control of a personal computer and navigation of the file
 
 As the High Performance Computing (HPC) environment is key for both interactive and batch processing of large cloud datasets, it only makes sense to utilize a windowing system, for example when developing analysis code, verification of data via CERN’s root software framework with analysis and histograms remotely displayed, knowing that ample horse power resides on the HPCs at Fermilab, and while you are instead comfortably home.
 
-Virtual Network Computing (VNC) is a graphical desktop-sharing system that allows you to remotely control one computer (the server) from another device (the client/viewer) over a network. It transmits mouse and keyboard events from the client to the server and sends screen updates back, enabling full remote control. [Reference]
+Virtual Network Computing (VNC) is a graphical desktop-sharing system that allows you to remotely control one computer (the server) from another device (the client/viewer) over a network. It transmits mouse and keyboard events from the client to the server and sends screen updates back, enabling full remote control. [[Reference]](https://discover.realvnc.com/what-is-vnc-remote-access-technology).
 
 To pipe an entire windowing pane from a general purpose virtual machine (gvpm), for example dunegpvm14.fnal.gov, some hand shaking and configuration is needed. Here we outline the steps to configure and set up for remote analysis sessions. SSH Tunneling also could work.
 
@@ -43,6 +43,37 @@ macprompt$ emacs -nw config-dunegpvmHH
 ```
 
 ![Seen above on an xterm window image](fig/dune-vnc-figs/dune-vnc-fig1.png)
+
+Create the file `config-dunegpvmHH` with the following content (but for your User)
+
+```bash
+Host dunegpvm??
+  HostName %h.fnal.gov
+  User demuth
+  ForwardAgent yes
+  ForwardX11 yes
+  ForwardX11Trusted yes
+  GSSAPIAuthentication yes
+  GSSAPIDelegateCredentials yes
+```
+
+![Seen above on an xterm window image](fig/dune-vnc-figs/dune-vnc-fig2.png)
+
+Having this, connect to `dunegpvm14` using your version of the `config-dunegpvmHH`:
+
+```bash
+$ ssh -F ~/.ssh/config-dunegpvmHH dunegpvm14
+```
+
+![Seen above on an xterm window image](fig/dune-vnc-figs/dune-vnc-fig3.png)
+
+
+Here is my session window when I source Dom’s `setupVNCNew.sh` to start the VNC.
+
+![Seen above on an xterm window image](fig/dune-vnc-figs/dune-vnc-fig4.png)
+
+Testing 
+
 
 
 
