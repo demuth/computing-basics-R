@@ -277,6 +277,18 @@
 </div>
 <!--/div.accordion-flush-->
 
+<div class="accordion accordion-flush" id="accordionFlush5">
+  <div class="accordion-item">
+    <div class="accordion-header" id="flush-heading5">
+        <a href="04-vnc-dunegpvms.html">4. Accessing DUNE gpvms with VNC</a>
+    </div>
+<!--/div.accordion-header-->
+
+  </div>
+<!--/div.accordion-item-->
+</div>
+<!--/div.accordion-flush-->
+
                 </div>
               </div>
             </div>
@@ -353,7 +365,7 @@
         
 <section id="aio-01-introduction"><p>Content from <a href="01-introduction.html">Online Tutorial Welcome and Introduction</a></p>
 <hr>
-<p>Last updated on 2026-12-01 |
+<p>Last updated on 2026-12-04 |
 
         <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/01-introduction.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 5 minutes</p>
@@ -498,7 +510,7 @@ on extras to get a pulldown menu of useful items.</p>
 -->
 </section></section><section id="aio-02-storage-spaces"><p>Content from <a href="02-storage-spaces.html">Storage Spaces (2026)</a></p>
 <hr>
-<p>Last updated on 2026-12-01 |
+<p>Last updated on 2026-12-04 |
 
         <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/02-storage-spaces.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 45 minutes</p>
@@ -1167,7 +1179,7 @@ storage volumes (redmine)</a>
 <p>{%include links.md%}</p>
 </section></section><section id="aio-03-data-management"><p>Content from <a href="03-data-management.html">Data Management (2025 updated for metacat/justIN/rucio)</a></p>
 <hr>
-<p>Last updated on 2026-12-01 |
+<p>Last updated on 2026-12-04 |
 
         <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/03-data-management.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 45 minutes</p>
@@ -1857,6 +1869,94 @@ files in CVMFS</a>
 </li>
 </ul>
 <p>{%include links.md%}</p>
+</section></section><section id="aio-04-vnc-dunegpvms"><p>Content from <a href="04-vnc-dunegpvms.html">Accessing DUNE gpvms with VNC</a></p>
+<hr>
+<p>Last updated on 2026-12-04 |
+
+        <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/04-vnc-dunegpvms.Rmd" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
+<p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 22 minutes</p>
+<div class="text-end">
+          <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
+        </div>
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul>
+<li>How do I set up a secure and remote VNC session on the
+dunegpvms?</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul>
+<li>Understand virtual network computing techniques</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section><h2 class="section-heading" id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a>
+</h2>
+<hr class="half-width">
+<p>VNC (Virtual Network Computing) is a graphical desktop-sharing system
+that uses the Remote Frame Buffer protocol to remotely control another
+computer. See <a href="https://en.wikipedia.org/wiki/VNC" class="external-link">Wikipedia
+VNC</a>. This document uses <a href="https://wiki.dunescience.org/wiki/DUNE_Computing/Using_VNC_Connections_on_the_dunegpvms" class="external-link">Ken
+Herner’s work</a>.</p>
+<p>For some, command line control of a personal computer and navigation
+of the file structure via a terminal emulator is natural, while others
+find it to be cumbersome. For those who use modern windowing
+environments, say MacOS 26 (Tahoe), Windows 11, or the latest LTS
+version on Ubuntu, might prefer the WYSIWYG environments with mouse
+clicked drop-down menus and the like for their DUNE data analysis
+workflows.</p>
+<p>As the High Performance Computing (HPC) environment is key for both
+interactive and batch processing of large cloud datasets, it only makes
+sense to utilize a windowing system, for example when developing
+analysis code, verification of data via CERN’s root software framework
+with analysis and histograms remotely displayed, knowing that ample
+horse power resides on the HPCs at Fermilab, and while you are instead
+comfortably home.</p>
+<p>Virtual Network Computing (VNC) is a graphical desktop-sharing system
+that allows you to remotely control one computer (the server) from
+another device (the client/viewer) over a network. It transmits mouse
+and keyboard events from the client to the server and sends screen
+updates back, enabling full remote control. [Reference]</p>
+<p>To pipe an entire windowing pane from a general purpose virtual
+machine (gvpm), for example dunegpvm14.fnal.gov, some hand shaking and
+configuration is needed. Here we outline the steps to configure and set
+up for remote analysis sessions. SSH Tunneling also could work.</p>
+<p>The goal is to securely pipe an analysis session while on and using
+the HPC infrastructure at FNAL to your personal computer at home, for
+example. Running root for analysis of ntuple data is a good first test,
+where when logged on to a gpvm we broadcast homewards histogram
+plots.</p>
+<p>GNOME is a standard core graphical interface layer that manages
+windows, application launching, and notifications native to Linux
+operating systems. It is novel to control the gvpm globally
+interconnected system while sitting at your remote workspace, but
+managing the entire interface layer has proved overkill, and we suggest
+using the lighter weight system, <a href="https://en.wikipedia.org/wiki/IceWM" class="external-link">iceWM</a>.</p>
+<p>The iceWM is launched from the dunegpvm, and securely piped to your
+remote computer. There is no need to install iceWM on your personal
+computer, instead we extend it from the HPC and enjoy that FNAL manages
+the software; below, install notes seeded on <a href="https://wiki.dunescience.org/wiki/DUNE_Computing/Using_VNC_Connections_on_the_dunegpvms" class="external-link">Ken
+Herner’s document</a>.</p>
+<p>Starting from your personal computer, we build a dunegpvm connector
+script in your .ssh directory located in your home directory. If needed,
+from your computer’s terminal:</p>
+<p>macprompt$ mkdir .ssh macprompt$ cd .ssh macprompt$ emacs -nw
+config-dunegpvmHH</p>
+<p>Seen below on an xterm window image:</p>
 </section></section>
 </div>
     </main>
@@ -1907,8 +2007,8 @@ files in CVMFS</a>
   "url": "https://demuth.github.io/computing-basics-R/instructor/aio.html",
   "identifier": "https://demuth.github.io/computing-basics-R/instructor/aio.html",
   "dateCreated": "2026-11-29",
-  "dateModified": "2026-12-03",
-  "datePublished": "2026-12-03"
+  "dateModified": "2026-12-04",
+  "datePublished": "2026-12-04"
 }
 
   </script><script>
