@@ -308,15 +308,15 @@ On mac, open 🍎>System Settings, Remote Management, set On, Anyone may request
 
 Ultimately, the iceWM session window opens on your local computer.
 
-![Remote VNC session window image](fig/dune-vnc-figs/dune-vnc-fig14.png)
+![Remote VNC session window image showing a launched terminal window](fig/dune-vnc-figs/dune-vnc-fig14.png)
 
 Try running a root session:
 https://dune.github.io/computing-basics/setup#sl7-version
 
 
-![VNC window image](fig/dune-vnc-figs/dune-vnc-fig15.png)
+![VNC ROOT setup and run window image](fig/dune-vnc-figs/dune-vnc-fig15.png)
 
-![VNC window image](fig/dune-vnc-figs/dune-vnc-fig16.png)
+![VNC ROOT session window image](fig/dune-vnc-figs/dune-vnc-fig16.png)
 
 Once configured, future accesses are nearly seamless, for me these look like:
 ```bash
