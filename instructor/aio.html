@@ -2093,7 +2093,7 @@ it (or less it) to verify:</p>
 </h3>
 <pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" tabindex="-1" aria-label="code-block-12-1"></a><span class="ex">$</span> more .config/tigervnc/config</span></code></pre>
 </div>
-<p>Three more files to build on the dunegpvm:</p>
+<p>Another three files to build on the dunegpvm:</p>
 <div class="codewrapper sourceCode" id="cb13">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
@@ -2180,39 +2180,45 @@ StartServer=false is there).</p>
 <pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb22-1"><a href="#cb22-1" tabindex="-1" aria-label="code-block-22-1"></a><span class="ex">$</span> more .config/akonadi/akonadiserverrc</span></code></pre>
 </div>
 <p>Add an 8 character vnc password for security, from the command line
-on the dunegpvm type $ vncpasswd The vnc password you set will be
-entered in a window prompt on your personal computer.</p>
-<p>Okay, now to log off of the gpvm</p>
+on the dunegpvm type</p>
 <div class="codewrapper sourceCode" id="cb23">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb23-1"><a href="#cb23-1" tabindex="-1" aria-label="code-block-23-1"></a><span class="ex">$</span> exit</span></code></pre>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb23-1"><a href="#cb23-1" tabindex="-1" aria-label="code-block-23-1"></a><span class="ex">$</span> vncpasswd</span></code></pre>
 </div>
-<p>You might open a fresh terminal window on your personal computer, and
-reconnect to your favorite DUNE gpvm, I type:</p>
+<p>The vnc password you set will be entered in a window prompt on your
+personal computer.</p>
+<p>Okay, now to log off of the gpvm</p>
 <div class="codewrapper sourceCode" id="cb24">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb24-1"><a href="#cb24-1" tabindex="-1" aria-label="code-block-24-1"></a><span class="ex">$</span> pwd</span>
-<span id="cb24-2"><a href="#cb24-2" tabindex="-1" aria-label="code-block-24-2"></a><span class="ex">$</span> kinit demuth@FNAL.GOV</span>
-<span id="cb24-3"><a href="#cb24-3" tabindex="-1" aria-label="code-block-24-3"></a><span class="ex">$</span> ssh <span class="at">-F</span> ~./ssh/config-dunegpvmHH dunegpvm14</span></code></pre>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb24-1"><a href="#cb24-1" tabindex="-1" aria-label="code-block-24-1"></a><span class="ex">$</span> exit</span></code></pre>
+</div>
+<p>You might open a fresh terminal window on your personal computer, and
+reconnect to your favorite DUNE gpvm, I type:</p>
+<div class="codewrapper sourceCode" id="cb25">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb25-1"><a href="#cb25-1" tabindex="-1" aria-label="code-block-25-1"></a><span class="ex">$</span> pwd</span>
+<span id="cb25-2"><a href="#cb25-2" tabindex="-1" aria-label="code-block-25-2"></a><span class="ex">$</span> kinit demuth@FNAL.GOV</span>
+<span id="cb25-3"><a href="#cb25-3" tabindex="-1" aria-label="code-block-25-3"></a><span class="ex">$</span> ssh <span class="at">-F</span> ~./ssh/config-dunegpvmHH dunegpvm14</span></code></pre>
 </div>
 <p>Verify your login was successful, and return to your personal
 computer opening an xterm window.</p>
 <p>macOS includes a native Screen Sharing app that can connect to any
 standard VNC server using an IP address (localhost → 127.0.0.1).</p>
-<div class="codewrapper sourceCode" id="cb25">
+<div class="codewrapper sourceCode" id="cb26">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb25-1"><a href="#cb25-1" tabindex="-1" aria-label="code-block-25-1"></a><span class="ex">$</span> open vnc://localhost:5901</span></code></pre>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb26-1"><a href="#cb26-1" tabindex="-1" aria-label="code-block-26-1"></a><span class="ex">$</span> open vnc://localhost:5901</span></code></pre>
 </div>
 <figure><img src="../fig/dune-vnc-figs/dune-vnc-fig8.png" alt="xterm window image" class="figure mx-auto d-block"><div class="figcaption">xterm window image</div>
 </figure><p>From this, you can verify that your listening for a connection on
 port 5901</p>
-<div class="codewrapper sourceCode" id="cb26">
+<div class="codewrapper sourceCode" id="cb27">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb26-1"><a href="#cb26-1" tabindex="-1" aria-label="code-block-26-1"></a><span class="ex">$</span> lsof <span class="at">-i</span> :5901</span></code></pre>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb27-1"><a href="#cb27-1" tabindex="-1" aria-label="code-block-27-1"></a><span class="ex">$</span> lsof <span class="at">-i</span> :5901</span></code></pre>
 </div>
 <figure><img src="../fig/dune-vnc-figs/dune-vnc-fig9.png" alt="xterm window image" class="figure mx-auto d-block"><div class="figcaption">xterm window image</div>
 </figure><p>Upon launching <code>open vnc://localhost:5901</code>, you should
@@ -2237,30 +2243,30 @@ below.</p>
 computer.</p>
 <figure><img src="../fig/dune-vnc-figs/dune-vnc-fig14.png" alt="Remote VNC session window image showing a launched terminal window" class="figure mx-auto d-block"><div class="figcaption">Remote VNC session window image showing a
 launched terminal window</div>
-</figure><p>Try running a root session: <a href="https://dune.github.io/computing-basics/setup#sl7-version" class="external-link uri">https://dune.github.io/computing-basics/setup#sl7-version</a></p>
+</figure><p>Try running a ROOT session in the terminal window VNC, see: <a href="https://dune.github.io/computing-basics/setup#sl7-version" class="external-link uri">https://dune.github.io/computing-basics/setup#sl7-version</a></p>
 <figure><img src="../fig/dune-vnc-figs/dune-vnc-fig15.png" alt="VNC ROOT setup and run window image" class="figure mx-auto d-block"><div class="figcaption">VNC ROOT setup and run window image</div>
 </figure><figure><img src="../fig/dune-vnc-figs/dune-vnc-fig16.png" alt="VNC ROOT session window image" class="figure mx-auto d-block"><div class="figcaption">VNC ROOT session window image</div>
 </figure><p>Once configured, future accesses are nearly seamless, for me these
 look like:</p>
-<div class="codewrapper sourceCode" id="cb27">
-<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
-</h3>
-<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb27-1"><a href="#cb27-1" tabindex="-1" aria-label="code-block-27-1"></a><span class="ex">mymac</span><span class="op">&gt;</span> $ kinit username@FNAL.GOV</span>
-<span id="cb27-2"><a href="#cb27-2" tabindex="-1" aria-label="code-block-27-2"></a><span class="ex">mymac</span><span class="op">&gt;</span> $ ssh <span class="at">-F</span> ~/.ssh/config-dunegpvmXX dunegpvm14</span>
-<span id="cb27-3"><a href="#cb27-3" tabindex="-1" aria-label="code-block-27-3"></a><span class="ex">gpvm#</span><span class="op">&gt;</span> $ source /nashome/d/dbrailsf/setupVNCNew.sh</span>
-<span id="cb27-4"><a href="#cb27-4" tabindex="-1" aria-label="code-block-27-4"></a><span class="ex">mymac</span><span class="op">&gt;</span> $ open vnc://localhost:5901</span>
-<span id="cb27-5"><a href="#cb27-5" tabindex="-1" aria-label="code-block-27-5"></a><span class="ex">mymac</span><span class="op">&gt;</span> $ lsof <span class="at">-i</span> :5901</span>
-<span id="cb27-6"><a href="#cb27-6" tabindex="-1" aria-label="code-block-27-6"></a><span class="ex">mymac</span><span class="op">&gt;</span> Enter vnc pwd in pop-up when iceVM session window appears</span>
-<span id="cb27-7"><a href="#cb27-7" tabindex="-1" aria-label="code-block-27-7"></a><span class="ex">gpvm#</span><span class="op">&gt;</span> Utilize resources provided through the iceWM interface</span>
-<span id="cb27-8"><a href="#cb27-8" tabindex="-1" aria-label="code-block-27-8"></a><span class="ex">mymac</span><span class="op">&gt;</span> When completed, use corner red window button to close</span>
-<span id="cb27-9"><a href="#cb27-9" tabindex="-1" aria-label="code-block-27-9"></a><span class="ex">gpvm#</span><span class="op">&gt;</span> ps aux <span class="kw">|</span> <span class="fu">grep</span> vnc <span class="kw">|</span> <span class="fu">grep</span> 5664</span>
-<span id="cb27-10"><a href="#cb27-10" tabindex="-1" aria-label="code-block-27-10"></a><span class="ex">gpvm#</span><span class="op">&gt;</span> kill PID →if you own the process<span class="kw">;</span> <span class="ex">PID</span> is a 4-6 digit <span class="co">#</span></span></code></pre>
-</div>
-<p>Alternative scheme using ssh Tunneling:</p>
 <div class="codewrapper sourceCode" id="cb28">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb28-1"><a href="#cb28-1" tabindex="-1" aria-label="code-block-28-1"></a><span class="ex">$</span> ssh <span class="at">-L</span> 5901:localhost:17369 dunepgvm14.fnal.gov</span></code></pre>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb28-1"><a href="#cb28-1" tabindex="-1" aria-label="code-block-28-1"></a><span class="ex">mymac</span><span class="op">&gt;</span> $ kinit username@FNAL.GOV</span>
+<span id="cb28-2"><a href="#cb28-2" tabindex="-1" aria-label="code-block-28-2"></a><span class="ex">mymac</span><span class="op">&gt;</span> $ ssh <span class="at">-F</span> ~/.ssh/config-dunegpvmXX dunegpvm14</span>
+<span id="cb28-3"><a href="#cb28-3" tabindex="-1" aria-label="code-block-28-3"></a><span class="ex">gpvm#</span><span class="op">&gt;</span> $ source /nashome/d/dbrailsf/setupVNCNew.sh</span>
+<span id="cb28-4"><a href="#cb28-4" tabindex="-1" aria-label="code-block-28-4"></a><span class="ex">mymac</span><span class="op">&gt;</span> $ open vnc://localhost:5901</span>
+<span id="cb28-5"><a href="#cb28-5" tabindex="-1" aria-label="code-block-28-5"></a><span class="ex">mymac</span><span class="op">&gt;</span> $ lsof <span class="at">-i</span> :5901</span>
+<span id="cb28-6"><a href="#cb28-6" tabindex="-1" aria-label="code-block-28-6"></a><span class="ex">mymac</span><span class="op">&gt;</span> Enter vnc pwd in pop-up when iceVM session window appears</span>
+<span id="cb28-7"><a href="#cb28-7" tabindex="-1" aria-label="code-block-28-7"></a><span class="ex">gpvm#</span><span class="op">&gt;</span> Utilize resources provided through the iceWM interface</span>
+<span id="cb28-8"><a href="#cb28-8" tabindex="-1" aria-label="code-block-28-8"></a><span class="ex">mymac</span><span class="op">&gt;</span> When completed, use corner red window button to close</span>
+<span id="cb28-9"><a href="#cb28-9" tabindex="-1" aria-label="code-block-28-9"></a><span class="ex">gpvm#</span><span class="op">&gt;</span> ps aux <span class="kw">|</span> <span class="fu">grep</span> vnc <span class="kw">|</span> <span class="fu">grep</span> 5664</span>
+<span id="cb28-10"><a href="#cb28-10" tabindex="-1" aria-label="code-block-28-10"></a><span class="ex">gpvm#</span><span class="op">&gt;</span> kill PID →if you own the process<span class="kw">;</span> <span class="ex">PID</span> is a 4-6 digit <span class="co">#</span></span></code></pre>
+</div>
+<p>Alternative scheme using ssh Tunneling:</p>
+<div class="codewrapper sourceCode" id="cb29">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb29-1"><a href="#cb29-1" tabindex="-1" aria-label="code-block-29-1"></a><span class="ex">$</span> ssh <span class="at">-L</span> 5901:localhost:17369 dunepgvm14.fnal.gov</span></code></pre>
 </div>
 <figure><img src="https://raw.githubusercontent.com/carpentries/logo/master/Badge_Carpentries.svg" alt="Blue Carpentries hex person logo with no text." class="figure mx-auto d-block"><div class="figcaption">The Carpentries Workbench Rocks!</div>
 </figure></section></section>
