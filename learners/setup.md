@@ -18,7 +18,7 @@ keypoints:
 ---
 ## Objectives
 
-- Get ready to do the tutorial
+- Get ready to do the upcoming DUNE Computing Basics tutorial
 - Understand the authentication procedures
 - Set up your environment for DUNE
 - Do an exercise to help us check if all is good
@@ -33,15 +33,20 @@ keypoints:
 
 ## Requirements
 
-
 You must be on the DUNE Collaboration member list and have a valid FNAL or CERN account. <!-- See the old [Indico Requirement page][indico-event-requirements] for more information.-->
 
 You should join the [DUNE Slack instance](https://dunescience.slack.com) and look in #computing-training-basics (see Mission Setup below)  for help with this tutorial.  To join, email dune-slack@fnal.gov
 
-Windows users are invited to review the [Windows Setup page]({{ site.baseurl }}/Windows.html).
+Windows users are invited to review the <!--[Windows Setup page]({{ site.baseurl }}/Windows.html).-->
+[Windows Setup page 1](..learners/Windows.md)
+
+[Windows Setup page 2](Windows.md)
+
+[Windows Setup page 3](Windows.html)
+
 
 ## Step 1: DUNE membership
-sand
+
 To follow most of this training, you must be on the DUNE Collaboration member list. If you are not, talk to your supervisor or Institutional Board representative to get on it.
 
 >### Note: Other experiments may find the setup and first few modules useful.
