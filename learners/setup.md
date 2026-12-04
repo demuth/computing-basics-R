@@ -38,12 +38,7 @@ You must be on the DUNE Collaboration member list and have a valid FNAL or CERN 
 You should join the [DUNE Slack instance](https://dunescience.slack.com) and look in #computing-training-basics (see Mission Setup below)  for help with this tutorial.  To join, email dune-slack@fnal.gov
 
 Windows users are invited to review the <!--[Windows Setup page]({{ site.baseurl }}/Windows.html).-->
-[Windows Setup page 1](..learners/Windows.md)
-
-[Windows Setup page 2](Windows.md)
-
-[Windows Setup page 3](Windows.html)
-
+[Windows Setup](Windows.md)
 
 ## Step 1: DUNE membership
 

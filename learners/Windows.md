@@ -1,11 +1,24 @@
 ---
-title: Windows Setup
-output: html_document
+title: "Windows Setup"
+teaching: 40 #teaching time in minutes
+exercises: 2 #exercise time in minutes
 keypoints:
 - Setting up Kerberos
 - Getting a terminal and XWindows emulator
 ---
-#permalink: Windows.html
+
+:::::::::::::::::::::::::::: questions
+
+ - How do I set up Kerberos for secure connections from my laptop to the dunegpvms?
+
+:::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::: objectives
+
+ - Understand use of terminal windows and XWindows emulators
+
+::::::::::::::::::::::::::::::::::::::::
+
 
 ## Instructions for running remote terminal sessions on unix machines from Windows
 
