@@ -41,7 +41,7 @@ You should join the [DUNE Slack instance](https://dunescience.slack.com) and loo
 Windows users are invited to review the [Windows Setup page]({{ site.baseurl }}/Windows.html).
 
 ## Step 1: DUNE membership
-
+sand
 To follow most of this training, you must be on the DUNE Collaboration member list. If you are not, talk to your supervisor or Institutional Board representative to get on it.
 
 >### Note: Other experiments may find the setup and first few modules useful.
