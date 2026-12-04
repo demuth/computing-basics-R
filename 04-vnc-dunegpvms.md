@@ -42,7 +42,7 @@ macprompt$ cd .ssh
 macprompt$ emacs -nw config-dunegpvmHH
 ```
 
-![Seen above on an xterm window image](fig/dune-vnc-figs/dune-vnc-fig1.png)
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig1.png)
 
 Create the file `config-dunegpvmHH` with the following content (but for your User)
 
@@ -57,7 +57,7 @@ Host dunegpvm??
   GSSAPIDelegateCredentials yes
 ```
 
-![Seen above on an xterm window image](fig/dune-vnc-figs/dune-vnc-fig2.png)
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig2.png)
 
 Having this, connect to `dunegpvm14` using your version of the `config-dunegpvmHH`:
 
@@ -65,19 +65,281 @@ Having this, connect to `dunegpvm14` using your version of the `config-dunegpvmH
 $ ssh -F ~/.ssh/config-dunegpvmHH dunegpvm14
 ```
 
-![Seen above on an xterm window image](fig/dune-vnc-figs/dune-vnc-fig3.png)
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig3.png)
 
 
 Here is my session window when I source Dom’s `setupVNCNew.sh` to start the VNC.
 
-![Seen above on an xterm window image](fig/dune-vnc-figs/dune-vnc-fig4.png)
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig4.png)
 
-Testing 
+<!-- 
+<img src="fig/dune-vnc-figs/dune-vnc-fig4.png"
+     alt="Session window"
+     width="500">
+-->
+
+A localhost reference must still be added to your local `config-dunegpvmHH` file, to do so, and while on the dunegpvm of your choice, (run) source Dom’s shell script to start the server:
+```bash
+$ source /nashome/d/dbrailsf/setupVNCNew.sh
+```
+
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig5.png)
+
+Note the `LocalFoward/localhost` line now listed, which is to be appended to your local file config-dunegpvmHH located in your personal computer’s .ssh; add/save the last line that was generated on the HPC, here mine reads: `LocalForward 5901 localhost:11564`.
+
+Save your edits and verify that that your LocalForward/localhost was inserted in your config-dungpvmHH file (located in your .ssh directory on your personal computer):
+```bash
+$ more ~./ssh/config-dunegpvmHH dunegpvm14
+```
+
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig6.png)
+
+Now in a fresh terminal window, connect to one of the virtual machines, 01-14:
+
+```bash
+$ kinit demuth@FNAL.GOV
+$ ssh -F ~./ssh/config-dunegpvmHH dunegpvm14
+```
+
+<!--
+![Seen above on an xterm window image](fig/dune-vnc-figs/dune-vnc-fig7.png)
+-->
+
+<img src="fig/dune-vnc-figs/dune-vnc-fig7.png"
+     alt="Session window"
+     width="500">
+   
+     
+You need to do some configuration on the server side, let’s start with adding a `.vnc` directory in your `$HOME` on the dunepgvm:
+
+```bash
+$ mkdir .vnc
+$ cd .vnc
+$ touch xstartup
+$ emacs -nw xstartup
+```
+
+Create xstartup using the following content:
+
+```bash
+#!/bin/sh
+
+[ -r /etc/sysconfig/i18n ] && . /etc/sysconfig/i18n
+export LANG
+export SYSFONT
+
+unset SESSION_MANAGER
+unset DBUS_SESSION_BUS_ADDRESS
+
+. /etc/X11/xinit/xinitrc-common
+exec $CK_INIT_SESSION $SSH_AGENT icewm-session || \
+exec $CK_INIT_SESSION $SSH_AGENT icewm-session
+
+[ -r $HOME/.Xresources ] && xrdb $HOME/.Xresources
+xsetroot -solid grey
+xterm -geometry 80x24+10+10 -ls -title "$VNCDESKTOP Desktop" &
+icewm-session &
+```
+
+Note the `icewm-session references`, and save your edits. Change the xterm -geometry if you want. Alter file permissions as: 
+```bash
+$ chmod a+x xstartup
+```
+
+Create a config file for tigervnc:
+```bash
+$ cd $HOME
+$ mkdir .config
+$ mkdir .config/tigervnc
+$ touch .config/tigervnc/config
+$ emacs -nw .config/tigervnc/config
+```
+
+Edit the file adding the following:
+
+```bash
+session=icewm-session
+securitytypes=vncauth,tlsvnc
+# geometry=2000x1200
+localhost
+alwaysshared
+```
+
+Knife the # to uncomment the geometry line if desired.  Save and more it (or less it) to verify:
+
+```bash
+$ more .config/tigervnc/config
+```
+
+Three more files to build on the dunegpvm:
+
+```bash
+$ cd $HOME
+$ pwd
+$ touch .config/baloofilerc
+$ emacs -nw .config/baloofilerc
+```
+
+Contents of baloofilerc are:
+
+```bash
+[General]
+dbVersion=2
+first run=true
+[Basic Settings]
+Indexing-Enabled=false
+```
+
+Save edits and verify visually:
+```bash
+$ more .config/baloofilerc
+```
+
+Create a second config file:
+
+```bash
+$ touch .config/akonadi_indexing_agentrc
+$ emacs -nw .config/akonadi_indexing_agentrc
+```
+
+Contents of akonadi_indexing_agentrc:
+
+```bash
+[General]
+agentIndexingVersion=5
+dirtyCollections=
+initialIndexingDone=true
+```
+
+Save edits and verify visually:
+```bash
+$ more .config/akonadi_indexing_agentrc
+```
+
+Create a third config file:
+```bash
+$ touch .config/akonadi/akonadiserverrc
+$ emacs -nw .config/akonadi/akonadiserverrc
+```
+
+Contents of `akonadiserverrc`:
+
+```bash
+[Debug]
+Tracer=null
+
+[%General]
+Driver=QMYSQL
+
+[QMYSQL]
+Host=
+Name=akonadi
+Options="UNIX_SOCKET=/run/user/NNNNN/akonadi/mysql.socket"
+ServerPath=/usr/libexec/mysqld
+StartServer=false
+```
+
+Where the `UNIX_SOCKET NNNNN` must be determined for the individual by running at the `dunegpvm` command line prompt:
+
+```bash
+$ id -u
+```
+
+Save edits and verify visually (see that the last line StartServer=false is there).
+
+```bash
+$ more .config/akonadi/akonadiserverrc
+```
+
+Add an 8 character vnc password for security, from the command line on the dunegpvm type
+$ vncpasswd 
+The vnc password you set will be entered in a window prompt on your personal computer.
+
+Okay, now to log off of the gpvm
+
+```bash
+$ exit
+```
+
+You might open a fresh terminal window on your personal computer, and reconnect to your favorite DUNE gpvm, I type:
+
+```bash
+$ pwd
+$ kinit demuth@FNAL.GOV
+$ ssh -F ~./ssh/config-dunegpvmHH dunegpvm14
+```
+
+Verify your login was successful, and return to your personal computer opening an xterm window.
+
+macOS includes a native Screen Sharing app that can connect to any standard VNC server using an IP address (localhost → 127.0.0.1).
+
+```bash
+$ open vnc://localhost:5901
+```
+     
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig8.png)
+
+From this, you can verify that your listening for a connection on port 5901
+
+```bash
+$ lsof -i :5901
+```
 
 
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig9.png)
+
+Upon launching `open vnc://localhost:5901`, you should receive a notification via a pop-up window on your personal computer:
+
+![Mac popup window image](fig/dune-vnc-figs/dune-vnc-fig10.png)
+
+This is the 8 character password you set on the dunegpvm via the vncpasswd command.
+
+On Mac, under settings, General, Screen Sharing and Remote Management should be on. These look like:
+
+![Mac window image](fig/dune-vnc-figs/dune-vnc-fig11.png)
 
 
-![The Carpentries!](https://raw.githubusercontent.com/carpentries/logo/master/Badge_Carpentries.svg){alt='Blue Carpentries hex person logo with no text.'}
+On mac, open 🍎>System Settings, Remote Management, set On, Anyone may request permission to control screen On, VNC viewers may control screen with password On, Always show Remote Management status in menu bar On. Here also, you want to set the Password to the one you set on the dunegpvm via the vncpasswd. Screen Sharing was first turned on but control was delegated to Remote Management that was updated. See image below.
+
+
+![Mac configuration window image](fig/dune-vnc-figs/dune-vnc-fig12.png)
+
+![Mac warning window image](fig/dune-vnc-figs/dune-vnc-fig13.png)
+
+Ultimately, the iceWM session window opens on your local computer.
+
+![Remote VNC session window image](fig/dune-vnc-figs/dune-vnc-fig14.png)
+
+Try running a root session:
+https://dune.github.io/computing-basics/setup#sl7-version
+
+
+![VNC window image](fig/dune-vnc-figs/dune-vnc-fig15.png)
+
+![VNC window image](fig/dune-vnc-figs/dune-vnc-fig16.png)
+
+Once configured, future accesses are nearly seamless, for me these look like:
+```bash
+mymac> $ kinit username@FNAL.GOV
+mymac> $ ssh -F ~/.ssh/config-dunegpvmXX dunegpvm14
+gpvm#> $ source /nashome/d/dbrailsf/setupVNCNew.sh
+mymac> $ open vnc://localhost:5901
+mymac> $ lsof -i :5901
+mymac> Enter vnc pwd in pop-up when iceVM session window appears
+gpvm#> Utilize resources provided through the iceWM interface
+mymac> When completed, use corner red window button to close
+gpvm#> ps aux | grep vnc | grep 5664
+gpvm#> kill PID →if you own the process; PID is a 4-6 digit #
+```
+
+Alternative scheme using ssh Tunneling:
+
+```bash
+$ ssh -L 5901:localhost:17369 dunepgvm14.fnal.gov
+```
+
+
+![The Carpentries Workbench Rocks!](https://raw.githubusercontent.com/carpentries/logo/master/Badge_Carpentries.svg){alt='Blue Carpentries hex person logo with no text.'}
 
 [wikivnc]: https://en.wikipedia.org/wiki/VNC
 [kensvnc]: https://wiki.dunescience.org/wiki/DUNE_Computing/Using_VNC_Connections_on_the_dunegpvms
