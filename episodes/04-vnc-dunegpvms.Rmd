@@ -19,9 +19,15 @@ output: html_document
 
 ## Introduction
 
-VNC (Virtual Network Computing) is a graphical desktop-sharing system that uses the Remote Frame Buffer protocol to remotely control another computer. See [Wikipedia VNC][wikivnc]. This document uses [Ken Herner’s work][kensvnc].
+VNC (Virtual Network Computing) is a graphical desktop-sharing system that uses the Remote Frame Buffer protocol to remotely control another computer. See [Wikipedia VNC][wikivnc]. 
+This document uses [Ken Herner’s work][kensvnc].
 
-For some, command line control of a personal computer and navigation of the file structure via a terminal emulator is natural, while others find it to be cumbersome.  For those who use modern windowing environments, say MacOS 26 (Tahoe), Windows 11, or the latest LTS version on Ubuntu, might prefer the WYSIWYG environments with mouse clicked drop-down menus and the like for their DUNE data analysis workflows.
+For Widows users, see the 
+[Windows Setup instructions](Windows.md)
+
+From this file which is in episodes, reference learners/Windows.md as [Windows Setup](../learners/Windows.md)
+
+For some, command line control of a personal computer and navigation of the file structure via a terminal emulator is natural, while others find it to be cumbersome.  For those who use modern windowing environments, say MacOS 27 (Golden Gate), Windows 11, or the latest LTS version on Ubuntu, might prefer the WYSIWYG environments with mouse clicked drop-down menus and the like for their DUNE data analysis workflows.
 
 As the High Performance Computing (HPC) environment is key for both interactive and batch processing of large cloud datasets, it only makes sense to utilize a windowing system, for example when developing analysis code, verification of data via CERN’s root software framework with analysis and histograms remotely displayed, knowing that ample horse power resides on the HPCs at Fermilab, and while you are instead comfortably home.
 
