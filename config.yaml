@@ -84,7 +84,8 @@ instructors:
 
 # Learner Profiles
 profiles:
-- demuth.md
+- instructor.md
+- maintainer.md
 
 # Customisation ---------------------------------------------
 #
