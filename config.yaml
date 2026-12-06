@@ -76,6 +76,8 @@ episodes:
 learners:
 - reference.md
 - setup.md
+- Windows.md
+- Common-Error-Messages.md
 
 # Information for Instructors
 instructors:
