@@ -2,8 +2,8 @@
 title: "Accessing DUNE gpvms with VNC"
 teaching: 20 #teaching time in minutes
 exercises: 2 #exercise time in minutes
-output: html_document
 ---
+<!--output: html_document--><!--should go in preamble, not sure-->
 
 :::::::::::::::::::::::::::: questions
 
@@ -19,13 +19,26 @@ output: html_document
 
 ## Introduction
 
-VNC (Virtual Network Computing) is a graphical desktop-sharing system that uses the Remote Frame Buffer protocol to remotely control another computer. See [Wikipedia VNC][wikivnc]. 
-This document uses [Ken Herner’s work][kensvnc].
+```{r}
+print("hello world!")
+```
+
+```{r, echo=FALSE}
+format(Sys.time(), "%B %d, %Y at %H:%M:%S %Z")
+```
+Testing inline printing `r print("hello world!!")`
+
+This report was generated at `r format(Sys.time(), "%I:%M:%S %p")` local time.
+
+[R Markdown Cookbook](https://pkg.yihui.org/rmarkdown-cookbook/update-date)
 
 For Widows users, see the 
 [Windows Setup instructions](Windows.md)
 
 From this file which is in episodes, reference learners/Windows.md as [Windows Setup](../learners/Windows.md)
+
+VNC (Virtual Network Computing) is a graphical desktop-sharing system that uses the Remote Frame Buffer protocol to remotely control another computer. See [Wikipedia VNC][wikivnc]. 
+This document uses [Ken Herner’s work][kensvnc].
 
 For some, command line control of a personal computer and navigation of the file structure via a terminal emulator is natural, while others find it to be cumbersome.  For those who use modern windowing environments, say MacOS 27 (Golden Gate), Windows 11, or the latest LTS version on Ubuntu, might prefer the WYSIWYG environments with mouse clicked drop-down menus and the like for their DUNE data analysis workflows.
 
@@ -43,12 +56,13 @@ The iceWM is launched from the dunegpvm, and securely piped to your remote compu
 
 Starting from your personal computer, we build a dunegpvm connector script in your .ssh directory located in your home directory. If needed, from your computer’s terminal:
 ```bash
+macprompt$ cd
 macprompt$ mkdir .ssh 
 macprompt$ cd .ssh
 macprompt$ emacs -nw config-dunegpvmHH
 ```
 
-![xterm window image](fig/dune-vnc-figs/dune-vnc-fig1.png)
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig1.png){alt='xterm window displayed'}
 
 Create the file `config-dunegpvmHH` with the following content (but for your User)
 
@@ -63,7 +77,7 @@ Host dunegpvm??
   GSSAPIDelegateCredentials yes
 ```
 
-![xterm window image](fig/dune-vnc-figs/dune-vnc-fig2.png)
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig2.png){alt='xterm window displayed'}
 
 Having this, connect to `dunegpvm14` using your version of the `config-dunegpvmHH`:
 
@@ -71,12 +85,12 @@ Having this, connect to `dunegpvm14` using your version of the `config-dunegpvmH
 $ ssh -F ~/.ssh/config-dunegpvmHH dunegpvm14
 ```
 
-![xterm window image](fig/dune-vnc-figs/dune-vnc-fig3.png)
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig3.png){alt='xterm window displayed'}
 
 
 Here is my session window when I source Dom’s `setupVNCNew.sh` to start the VNC.
 
-![xterm window image](fig/dune-vnc-figs/dune-vnc-fig4.png)
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig4.png){alt='xterm window displayed'}
 
 <!-- 
 <img src="fig/dune-vnc-figs/dune-vnc-fig4.png"
@@ -89,7 +103,7 @@ A localhost reference must still be added to your local `config-dunegpvmHH` file
 $ source /nashome/d/dbrailsf/setupVNCNew.sh
 ```
 
-![xterm window image](fig/dune-vnc-figs/dune-vnc-fig5.png)
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig5.png){alt='xterm window displayed'}
 
 Note the `LocalFoward/localhost` line now listed, which is to be appended to your local file config-dunegpvmHH located in your personal computer’s .ssh; add/save the last line that was generated on the HPC, here mine reads: `LocalForward 5901 localhost:11564`.
 
@@ -98,7 +112,7 @@ Save your edits and verify that that your LocalForward/localhost was inserted in
 $ more ~./ssh/config-dunegpvmHH dunegpvm14
 ```
 
-![xterm window image](fig/dune-vnc-figs/dune-vnc-fig6.png)
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig6.png){alt='xterm window displayed'}
 
 Now in a fresh terminal window, connect to one of the virtual machines, 01-14:
 
@@ -287,7 +301,7 @@ macOS includes a native Screen Sharing app that can connect to any standard VNC 
 $ open vnc://localhost:5901
 ```
      
-![xterm window image](fig/dune-vnc-figs/dune-vnc-fig8.png)
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig8.png){alt='xterm window displayed'}
 
 From this, you can verify that your listening for a connection on port 5901
 
@@ -296,37 +310,37 @@ $ lsof -i :5901
 ```
 
 
-![xterm window image](fig/dune-vnc-figs/dune-vnc-fig9.png)
+![xterm window image](fig/dune-vnc-figs/dune-vnc-fig9.png){alt='xterm window displayed'}
 
 Upon launching `open vnc://localhost:5901`, you should receive a notification via a pop-up window on your personal computer:
 
-![Mac popup window image](fig/dune-vnc-figs/dune-vnc-fig10.png)
+![Mac popup window image](fig/dune-vnc-figs/dune-vnc-fig10.png){alt='popup window displayed'}
 
 This is the 8 character password you set on the dunegpvm via the vncpasswd command.
 
 On Mac, under settings, General, Screen Sharing and Remote Management should be on. These look like:
 
-![Mac window image](fig/dune-vnc-figs/dune-vnc-fig11.png)
+![Mac window image](fig/dune-vnc-figs/dune-vnc-fig11.png){alt='popup window displayed'}
 
 
 On mac, open 🍎>System Settings, Remote Management, set On, Anyone may request permission to control screen On, VNC viewers may control screen with password On, Always show Remote Management status in menu bar On. Here also, you want to set the Password to the one you set on the dunegpvm via the vncpasswd. Screen Sharing was first turned on but control was delegated to Remote Management that was updated. See image below.
 
 
-![Mac configuration window image](fig/dune-vnc-figs/dune-vnc-fig12.png)
+![Mac configuration window image](fig/dune-vnc-figs/dune-vnc-fig12.png){alt='popup window displayed'}
 
-![Mac warning window image](fig/dune-vnc-figs/dune-vnc-fig13.png)
+![Mac warning window image](fig/dune-vnc-figs/dune-vnc-fig13.png){alt='popup window displayed'}
 
 Ultimately, the iceWM session window opens on your local computer.
 
-![Remote VNC session window image showing a launched terminal window](fig/dune-vnc-figs/dune-vnc-fig14.png)
+![Remote VNC session window image showing a launched terminal window](fig/dune-vnc-figs/dune-vnc-fig14.png){alt='session window displayed'}
 
 Try running a ROOT session in the terminal window VNC, see:
 https://dune.github.io/computing-basics/setup#sl7-version
 
 
-![VNC ROOT setup and run window image](fig/dune-vnc-figs/dune-vnc-fig15.png)
+![VNC ROOT setup and run window image](fig/dune-vnc-figs/dune-vnc-fig15.png){alt='session window displayed'}
 
-![VNC ROOT session window image](fig/dune-vnc-figs/dune-vnc-fig16.png)
+![VNC ROOT session window image](fig/dune-vnc-figs/dune-vnc-fig16.png){alt='session window displayed'}
 
 Once configured, future accesses are nearly seamless, for me these look like:
 ```bash

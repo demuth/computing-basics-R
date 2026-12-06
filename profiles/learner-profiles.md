@@ -1,5 +1,7 @@
 ---
-title: FIXME
+title: Learner Profiles
 ---
 
-This is a placeholder file. Please add content here. 
+# Introduction
+
+Here we provide some insight what motivates our instructors to participate in training and documentation efforts.

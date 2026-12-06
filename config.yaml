@@ -79,9 +79,12 @@ learners:
 
 # Information for Instructors
 instructors:
+- instructor-notes.md
+- instructor-tips.md
 
 # Learner Profiles
 profiles:
+- demuth.md
 
 # Customisation ---------------------------------------------
 #
