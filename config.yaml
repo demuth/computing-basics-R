@@ -81,6 +81,7 @@ learners:
 instructors:
 - instructor-notes.md
 - instructor-tips.md
+- glossary.md
 
 # Learner Profiles
 profiles:
