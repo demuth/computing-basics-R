@@ -30,11 +30,11 @@ print("hello world!")
 
 
 ``` output
-[1] "December 06, 2026 at 03:11:12 UTC"
+[1] "December 06, 2026 at 14:14:07 UTC"
 ```
 Testing inline printing 
 
-This report was generated at 03:11:12 AM local time.
+This report was generated at 02:14:07 PM local time.
 
 [R Markdown Cookbook](https://pkg.yihui.org/rmarkdown-cookbook/update-date)
 

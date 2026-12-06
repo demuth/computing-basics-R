@@ -73,7 +73,7 @@ Archive: earlier version:  [DUNE Computing Tutorial Dec 2024 Introduction](https
 
 ## Basic setup reminder
 
-You should have gone through the [setup sequence]({{ site.baseurl }}/setup)
+You should have gone through the [setup sequence](setup.md)
 
 As a reminder you need to choose between running on sl7 in a container or al9.  You do NOT want to mix them.
 
@@ -81,21 +81,18 @@ You also need to be starting in a clean terminal session.  We recommend not havi
 
 If you did the setup you made one of these in your home area.
 
-~~~ 
+```bash
 source dune_presetup_2026_al9.sh 
 # We just renamed these so you may still have dune_presetup_2025_al9.sh
-~~~
-{: .language-bash}
-
+```
 
 Here are some example scripts that do most of the setups explained in this tutorial.  You need to store these in your home area, source them every time you log in, and possibly update them as code versions evolve. 
 
+- [SL7 setup](sl7_setup.md) 
 
-- [SL7 setup]({{ site.baseurl }}/sl7_setup) 
+- [AL9 setup](al9_setup) RECOMMENDED
 
-- [AL9 setup]({{ site.baseurl }}/al9_setup) RECOMMENDED
-
-> ## If you run into problems, check out the [Common Error Messages]({{ site.baseurl }}/ErrorMessages) page and the [FAQ page](https://github.com/orgs/DUNE/projects/19/)
+> ## If you run into problems, check out the [Common Error Messages](ErrorMessages) page and the [FAQ page](https://github.com/orgs/DUNE/projects/19/)
 > if that doesn't help, use Slack to ask us about the problem - there is always a new one cropping up.
 {: .challenge} 
 
