@@ -206,11 +206,11 @@
 
     <div id="flush-collapsecurrent" class="accordion-collapse collapse show" data-bs-parent="#accordionFlushcurrent">
       <div class="accordion-body">
-        <ul><li><a href="#objectives">Objectives</a></li>
-<li><a href="#requirements">Requirements</a></li>
+        <ul><li><a href="#requirements">Requirements</a></li>
 <li><a href="#step-1-dune-membership">Step 1: DUNE membership</a></li>
 <li><a href="#step-2-getting-accounts">Step 2: Getting accounts</a></li>
 <li><a href="#step-3-mission-setup">Step 3: Mission setup</a></li>
+<li><a href="#challenge-1-can-you-do-it">Challenge 1: Can you do it?</a></li>
 <li><a href="#step-4.-software-setup">Step 4. Software setup</a></li>
 <li><a href="#step-5.-exercises">Step 5. Exercises</a></li>
 <li><a href="#step-6.-getting-authentication-for-streaming-and-grid-access">Step 6. Getting authentication for streaming and grid access</a></li>
@@ -325,13 +325,50 @@
 <p>This is a new lesson built with <a href="https://carpentries.github.io/sandpaper-docs" class="external-link">The Carpentries
 Workbench</a>.</p>
 
-      <section id="setup"><section><h2 class="section-heading" id="objectives">Objectives<a class="anchor" aria-label="anchor" href="#objectives"></a></h2>
-<hr class="half-width"><ul><li>Get ready to do the upcoming DUNE Computing Basics tutorial</li>
-<li>Understand the authentication procedures</li>
-<li>Set up your environment for DUNE</li>
+      <section id="setup"><div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul><li>How do I prepare for the DUNE computing tutorial?</li>
+</ul></div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul><li>Get ready to do the tutorial</li>
+<li>Understand the authentication process</li>
+<li>Set up your computing environment for DUNE</li>
+<li>Set up grid access and job submission</li>
 <li>Do an exercise to help us check if all is good</li>
 <li>Get streaming and grid access</li>
-</ul><blockquote>
+</ul></div>
+</div>
+</div>
+</div>
+</div>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul><li>Kerberos is FNAL’s method for ensuring strong authentication to its
+computing resources</li>
+<li>Computing resources at FNAL are accessed using the Secure SHell
+protocol</li>
+<li>Specific computer nodes are accessed by DUNE users</li>
+<li>Access is streamlined using configuration files</li>
+<li>CERN users configure and access CERN resources instead</li>
+</ul></div>
+</div>
+</div>
+<blockquote>
 <h2 id="if-you-run-into-problems-now-or-later-check-out-the-common-error-messages-page-and-the-faq-page">If
 you run into problems now or later, check out the <a href="%7B%7B%20site.baseurl%20%7D%7D/ErrorMessages">Common Error
 Messages</a> page and the <a href="https://github.com/orgs/DUNE/projects/19/" class="external-link">FAQ page</a>
@@ -340,8 +377,8 @@ Messages</a> page and the <a href="https://github.com/orgs/DUNE/projects/19/" cl
 channel <code>#computing-training-basics</code> to ask us about the
 problem - there is always a new one cropping up. {: .challenge}</p>
 </blockquote>
-<p>{%include setup.toc.md%}</p>
-</section><section><h2 class="section-heading" id="requirements">Requirements<a class="anchor" aria-label="anchor" href="#requirements"></a></h2>
+<p>Fixme&gt; setup.toc.md link <!--{%include setup.toc.md%}--></p>
+<section><h2 class="section-heading" id="requirements">Requirements<a class="anchor" aria-label="anchor" href="#requirements"></a></h2>
 <hr class="half-width"><p>You must be on the DUNE Collaboration member list and have a valid
 FNAL or CERN account.
 <!-- See the old [Indico Requirement page][indico-event-requirements] for more information.--></p>
@@ -349,11 +386,15 @@ FNAL or CERN account.
 Slack instance</a> and look in #computing-training-basics (see Mission
 Setup below) for help with this tutorial. To join, email <a href="mailto:dune-slack@fnal.gov" class="email">dune-slack@fnal.gov</a></p>
 <p>Windows users are invited to review the
-<!--[Windows Setup page]({{ site.baseurl }}/Windows.html).--> <a href="Windows.html">Windows Setup</a></p>
+<!--[Windows Setup page]({{ site.baseurl }}/Windows.html).--></p>
+<p>FIXME&gt; Windows setup link</p>
+<p><a href="Windows.html">Windows Setup</a></p>
+<p><a href="Windows.html">Windows Setup try again</a></p>
 </section><section><h2 class="section-heading" id="step-1-dune-membership">Step 1: DUNE membership<a class="anchor" aria-label="anchor" href="#step-1-dune-membership"></a></h2>
 <hr class="half-width"><p>To follow most of this training, you must be on the DUNE
 Collaboration member list. If you are not, talk to your supervisor or
 Institutional Board representative to get on it.</p>
+<p>FIXME&gt; callout block repair</p>
 <blockquote>
 <h3 id="note-other-experiments-may-find-the-setup-and-first-few-modules-useful.">Note:
 Other experiments may find the setup and first few modules useful.</h3>
@@ -409,10 +450,11 @@ are already in DUNE Slack.</p>
 FAQ</a> for help with connection and account issues.</p>
 <div class="section level3">
 <h3 id="basic-setup-on-your-computer">Basic setup on your computer<a class="anchor" aria-label="anchor" href="#basic-setup-on-your-computer"></a></h3>
+<p>FIXME&gt; ComputerSetup link</p>
 <p><a href="%7B%7B%20site.baseurl%20%7D%7D/ComputerSetup">Computer
-Setup</a> goes through how to find a terminal and set up xwindows on
-MacOS and Windows. You can skip this if already familiar with doing
-that.</p>
+Setup</a></p>
+<p>goes through how to find a terminal and set up xwindows on MacOS and
+Windows. You can skip this if already familiar with doing that.</p>
 <blockquote>
 <h2 id="note">Note</h2>
 <p>The instructions directly below are for FNAL accounts. If you do not
@@ -420,6 +462,21 @@ have a valid FNAL account but a CERN one, go at the bottom of this page
 to the <a href="#Setup">Setup on CERN machines</a> section. {:
 .challenge}</p>
 </blockquote>
+<p>FIXME&gt; challenge question</p>
+</div>
+</section><section><h2 class="section-heading" id="challenge-1-can-you-do-it">Challenge 1: Can you do it?<a class="anchor" aria-label="anchor" href="#challenge-1-can-you-do-it"></a></h2>
+<hr class="half-width"><p>What color is the sky?</p>
+<div id="accordionSolution1" class="accordion challenge-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
+  <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
+</button>
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div class="accordion-body">
+<p>The sky is blue.</p>
+</div>
+</div>
+</div>
 </div>
 <div class="section level3">
 <h3 id="kerberos-business">Kerberos business<a class="anchor" aria-label="anchor" href="#kerberos-business"></a></h3>
@@ -448,8 +505,11 @@ The kinit command reads the password, encrypts it and sends it to the
 Key Distribution Centre (KDC) at FNAL. The Kerberos configuration file,
 which lists the KDCs, is stored in a file named krb5.conf. On Linux and
 Mac, it is located here:</p>
-<pre><code>/etc/krb5.conf</code></pre>
-<p>{: .source}</p>
+<div class="codewrapper sourceCode" id="cb1">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" tabindex="-1" aria-label="code-block-1-1"></a><span class="ex">/etc/krb5.conf</span></span></code></pre>
+</div>
 <p>If you do not have it, create it. A FNAL template is available <a href="https://authentication.fnal.gov/krb5conf/" class="external-link">here</a> for each OS
 (Linux, Mac, Windows). More explanations on this config file are
 available <a href="https://fermi.servicenowservices.com/kb_view.do?sysparm_article=KB0011315" class="external-link">here</a>
@@ -457,56 +517,83 @@ if you’re curious.</p>
 <p>To log in to a machine, you need to have a valid kerberos ticket. You
 don’t need to do this every time you login, only when your ticket is
 expired. Kerberos tickets last for 26 hours. To create your ticket:</p>
-<pre><code>kinit -f username@FNAL.GOV</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb2">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" tabindex="-1" aria-label="code-block-2-1"></a><span class="ex">kinit</span> <span class="at">-f</span> username@FNAL.GOV</span></code></pre>
+</div>
 <p>The -f option means your ticket is forwardable. A forwardable ticket
 is one that originated on computer A, but can be forwarded to computer B
 and will remain valid on computer B. Careful: you need to write FNAL.GOV
 in uppercase.</p>
 <p>To know if you have a valid ticket, type:</p>
-<pre><code><span><span class="va">klist</span></span></code></pre>
-<p>{: .source}</p>
+<div class="codewrapper sourceCode" id="cb3">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" tabindex="-1" aria-label="code-block-3-1"></a><span class="ex">klist</span></span></code></pre>
+</div>
 <p>Typical output of klist on macOS looks like this:</p>
-<pre><code>Mac-124243:~ trj$ klist
-Ticket cache: FILE:/tmp/krb5cc_10143_xSCwboGiuY
-Default principal: trj@FNAL.GOV
-
-Valid starting     Expires            Service principal
-05/18/23 12:43:23  05/19/23 11:41:42  krbtgt/FNAL.GOV@FNAL.GOV
-	renew until 05/25/23 12:41:42
-05/18/23 15:13:22  05/19/23 11:41:42  nfs/homesrv01.fnal.gov@FNAL.GOV</code></pre>
-<p>{: .output}</p>
+<div class="codewrapper sourceCode" id="cb4">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" tabindex="-1" aria-label="code-block-4-1"></a><span class="ex">Mac-124243:~</span> trj$ klist</span>
+<span id="cb4-2"><a href="#cb4-2" tabindex="-1" aria-label="code-block-4-2"></a><span class="ex">Ticket</span> cache: FILE:/tmp/krb5cc_10143_xSCwboGiuY</span>
+<span id="cb4-3"><a href="#cb4-3" tabindex="-1" aria-label="code-block-4-3"></a><span class="ex">Default</span> principal: trj@FNAL.GOV</span>
+<span id="cb4-4"><a href="#cb4-4" tabindex="-1" aria-label="code-block-4-4"></a></span>
+<span id="cb4-5"><a href="#cb4-5" tabindex="-1" aria-label="code-block-4-5"></a><span class="ex">Valid</span> starting     Expires            Service principal</span>
+<span id="cb4-6"><a href="#cb4-6" tabindex="-1" aria-label="code-block-4-6"></a><span class="ex">05/18/23</span> 12:43:23  05/19/23 11:41:42  krbtgt/FNAL.GOV@FNAL.GOV</span>
+<span id="cb4-7"><a href="#cb4-7" tabindex="-1" aria-label="code-block-4-7"></a>	<span class="ex">renew</span> until 05/25/23 12:41:42</span>
+<span id="cb4-8"><a href="#cb4-8" tabindex="-1" aria-label="code-block-4-8"></a><span class="ex">05/18/23</span> 15:13:22  05/19/23 11:41:42  nfs/homesrv01.fnal.gov@FNAL.GOV</span></code></pre>
+</div>
 <p>Tickets are stored in /tmp and have file permissions so that only you
 can read and write them. If your ticket has not expired yet but will
 soon, you can refresh it for another 26 hours by typing:</p>
-<pre><code><span><span class="va">kinit</span> <span class="op">-</span><span class="va">R</span></span></code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb5">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" tabindex="-1" aria-label="code-block-5-1"></a><span class="ex">kinit</span> <span class="at">-R</span></span></code></pre>
+</div>
 <p>Refreshing a ticket can be done for up to one week after it was
 initially issued.</p>
 <p>Running into issues? Users logging in from outside the Fermilab
 network may be behind Network Address Translation (NAT) routers. If so,
 you may need an “addressless” ticket. For this, add the option -A:</p>
-<pre><code>kinit -A -f username@FNAL.GOV</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb6">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" tabindex="-1" aria-label="code-block-6-1"></a><span class="ex">kinit</span> <span class="at">-A</span> <span class="at">-f</span> username@FNAL.GOV</span></code></pre>
+</div>
 <p>Some users have reported problems with the Kerberos utilities
 provided by Macports and Anaconda. Macintosh users should use the
 system-provided Kerberos utilities – such as /usr/bin/kinit. Use the
 command</p>
-<pre><code>which kinit</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb7">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" tabindex="-1" aria-label="code-block-7-1"></a><span class="fu">which</span> kinit</span></code></pre>
+</div>
 <p>to report the path of the kinit that’s first in your $PATH search
 list. If you have another, non-working one, a suggestion is to make an
 alias like this one:</p>
-<pre><code>alias mykinit="/usr/bin/kinit -A -f myusername@FNAL.GOV"</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb8">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" tabindex="-1" aria-label="code-block-8-1"></a><span class="bu">alias</span> mykinit=<span class="st">"/usr/bin/kinit -A -f myusername@FNAL.GOV"</span></span></code></pre>
+</div>
 <p>Then you can simply use:</p>
-<pre><code><span><span class="va">mykinit</span></span></code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb9">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" tabindex="-1" aria-label="code-block-9-1"></a><span class="ex">mykinit</span></span></code></pre>
+</div>
 <p>If you need to remove a ticket (for example, you are logged in at
 CERN with one Kerberos account but want to log in to a Fermilab machine
 with your Fermilab account), you can use the command</p>
-<pre><code><span><span class="va">kdestroy</span></span></code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb10">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" tabindex="-1" aria-label="code-block-10-1"></a><span class="ex">kdestroy</span></span></code></pre>
+</div>
 <p>After executing this command, you will have to use kinit again to get
 a new ticket. If you have tickets from a non-working kinit, be sure to
 use the corresponding kdestroy to remove them. klist should return an
@@ -526,10 +613,14 @@ FAQ</a></p>
 encrypted protocol used for connecting to remote machines and it works
 with Kerberos tickets when configured to do so. The configuration is
 done in your local file in your home directory:</p>
-<pre><code>cat ~/.ssh/config</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb11">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" tabindex="-1" aria-label="code-block-11-1"></a><span class="fu">cat</span> ~/.ssh/config</span></code></pre>
+</div>
 <p>If it does not exist, create it. A minimum working example to connect
 to FNAL machines is as follows:</p>
+<p>FIXME&gt; .output call</p>
 <pre><code>Host *.fnal.gov
 ForwardAgent yes
 ForwardX11 yes
@@ -537,6 +628,7 @@ ForwardX11Trusted yes
 GSSAPIAuthentication yes
 GSSAPIDelegateCredentials yes</code></pre>
 <p>{: .output}</p>
+<p>FIXME&gt; .callout</p>
 <blockquote>
 <h2 id="note-your-ssh_config-may-get-replaced-when-you-do-operating-system-upgrades.">Note:
 Your ssh_config may get replaced when you do operating system
@@ -557,8 +649,11 @@ option turns on the xwindow protocol so that you can have graphical
 display and keyboard/mouse handling (quite useful). But if you have the
 line “ForwardX11Trusted yes” in your ssh config file, this will do the
 -Y option. For connecting to e.g. dunegpvm07, the command is:</p>
-<pre><code>ssh -Y username@dunegpvmXX.fnal.gov</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb13">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" tabindex="-1" aria-label="code-block-13-1"></a><span class="fu">ssh</span> <span class="at">-Y</span> username@dunegpvmXX.fnal.gov</span></code></pre>
+</div>
 <p>where XX is a number from 01 to 15. If you experience long delays in
 loading programs or graphical output, you can try connecting with VNC.
 More info: <a href="https://wiki.dunescience.org/wiki/DUNE_Computing/Using_VNC_Connections_on_the_dunegpvms" class="external-link">Using
@@ -572,17 +667,26 @@ zombies.</p>
 area on the gpvms requires that you have a valid ticket forwarded to
 that machine.</p>
 <p>Try the following:</p>
-<pre><code>touch ~/test.txt</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb14">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" tabindex="-1" aria-label="code-block-14-1"></a><span class="fu">touch</span> ~/test.txt</span></code></pre>
+</div>
 <p>If it works, you are fine. If not:</p>
 <p>You may see errors like</p>
-<pre><code>Could not chdir to home directory /nashome/x/xenon: Permission denied</code></pre>
-<p>{: .output}</p>
+<div class="codewrapper sourceCode" id="cb15">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb15-1"><a href="#cb15-1" tabindex="-1" aria-label="code-block-15-1"></a><span class="ex">Could</span> not chdir to home directory /nashome/x/xenon: Permission denied</span></code></pre>
+</div>
 <p>or it may complain about <code>.Xauthority</code> or other home area
 features.</p>
 <p>First check that you in fact did try to forward a ticket.</p>
-<pre><code>kinit -f -A username@FNAL.GOV</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb16">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" tabindex="-1" aria-label="code-block-16-1"></a><span class="ex">kinit</span> <span class="at">-f</span> <span class="at">-A</span> username@FNAL.GOV</span></code></pre>
+</div>
 <p>and that your <code>~/.ssh/config</code> on the originating machine
 actually contains the lines listed above, as an operating system upgrade
 may have changed them.</p>
@@ -599,28 +703,32 @@ Theses may conflict with the DUNE environment ones.</p>
 <p><strong>Cleanup option 1:</strong> Manual check and cleanup of your
 custom environment variables To list all of your environment
 variables:</p>
-<pre><code><span><span class="va">env</span></span></code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb17">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb17-1"><a href="#cb17-1" tabindex="-1" aria-label="code-block-17-1"></a><span class="fu">env</span></span></code></pre>
+</div>
 <p>The list may be long. If you want to know what is already setup
 (potentially conflicting later with DUNE), you can grep the environment
 variables for a specific experiment (here the -i option is ‘case
 insensitive’). Here is an example to list all NOvA-specific
 variables:</p>
-<pre><code>env | grep -i nova </code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb18">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb18-1"><a href="#cb18-1" tabindex="-1" aria-label="code-block-18-1"></a><span class="fu">env</span> <span class="kw">|</span> <span class="fu">grep</span> <span class="at">-i</span> nova </span></code></pre>
+</div>
 <!-- Another useful command that will detect UPS products that have been set up is
 
-~~~
+```bash
 ups active
-~~~
-{: .language-bash}
+```
 
 A "clean" response to the above command is:
 
-~~~
+```bash
 bash: ups: command not found...
-~~~
-{: .output}
+```
 
 and if your environment has UPS products set up, the above command will list the ones you have. -->
 <p>Once you identify environment variables that might conflict with your
@@ -654,9 +762,11 @@ for people to help you debug your setup. {: .callout}</p>
 </section><section><h2 class="section-heading" id="step-4--software-setup">Step 4. Software setup<a class="anchor" aria-label="anchor" href="#step-4--software-setup"></a></h2>
 <hr class="half-width"><div class="section level3">
 <h3 id="sl7-version">SL7 version<a class="anchor" aria-label="anchor" href="#sl7-version"></a></h3>
+<p>FIXME&gt; SL7 to Alma 9 link</p>
 <!-- See [SL7_to_Alma9][SL7_to_Alma9] for more information  -->
 <p>To set up your environment in SL7, the commands are:</p>
 <p>Log into a DUNE machine running Alma9</p>
+<p>FIXME&gt; challenge solution repair</p>
 <blockquote>
 <h4 id="launch-an-sl7-container">Launch an SL7 container</h4>
 <blockquote>
@@ -668,17 +778,23 @@ include apptainer_cern.md %} <sub></sub>~ {: .language-bash} {:
 </blockquote>
 </blockquote>
 <p>You will then be in a container which looks like:</p>
+<p>FIXME&gt; output repair</p>
 <pre><code>Apptainer&gt;</code></pre>
 <p>{: .output}</p>
 <p>You can then set up DUNE’s code</p>
-<pre><code><span><span class="va">source</span> <span class="op">/</span><span class="va">cvmfs</span><span class="op">/</span><span class="va">dune.opensciencegrid.org</span><span class="op">/</span><span class="va">products</span><span class="op">/</span><span class="va">dune</span><span class="op">/</span><span class="va">setup_dune.sh</span></span></code></pre>
-<p>{: .language-bash}</p>
-<p>You should see in your terminal the following output: <sub></sub>~
-Setting up larsoft UPS area…
-/cvmfs/larsoft.opensciencegrid.org/products/ Setting up DUNE UPS area…
-/cvmfs/dune.opensciencegrid.org/products/dune/ <sub></sub>~ {:
-.output}</p>
-<p>{% include sl7_setup_2025.md %}</p>
+<div class="codewrapper sourceCode" id="cb21">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb21-1"><a href="#cb21-1" tabindex="-1" aria-label="code-block-21-1"></a><span class="bu">source</span> /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh</span></code></pre>
+</div>
+<p>You should see in your terminal the following output:</p>
+<p>FIXME&gt; output block</p>
+<pre><code>Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org/products/
+Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/</code></pre>
+<p>{: .output}</p>
+<p>FIXME&gt; sl7_setup_2025.md include
+<!--{% include sl7_setup_2025.md %}--></p>
+<p>FIXME&gt; nested challenge solution</p>
 <blockquote>
 <h4 id="see-if-root-works">See if ROOT works</h4>
 <blockquote>
@@ -695,6 +811,7 @@ terminates. You may need to <code>export DISPLAY=0:0</code>. {:
 <div class="section level3">
 <h3 id="sl7-caveats-for-batch-submission">SL7 Caveats for batch submission<a class="anchor" aria-label="anchor" href="#sl7-caveats-for-batch-submission"></a></h3>
 <p>We haven’t covered batch submission yet but ….</p>
+<p>FIXME&gt; callout</p>
 <blockquote>
 <h2 id="note-you-cannot-submit-basic-grid-jobs-from-the-container">Note:
 You cannot submit basic grid jobs from the Container</h2>
@@ -710,14 +827,13 @@ do so if your submission is done from a script running on SL7. {:
 <h3 id="alma9-version">Alma9 version<a class="anchor" aria-label="anchor" href="#alma9-version"></a></h3>
 <!-- Try testing ROOT to make certain things are working
 
-~~~
+```bash
 setup root -v v6_28_12 -q e26:p3915:prof # sets up root for you
 
 #  right now setup seems to spew out 1000's of lines of verbose output just doing its job.
 
 root -l -q $ROOTSYS/tutorials/dataframe/df013_InspectAnalysis.C
-~~~
-{: .language-bash}
+```
 
 You should see a plot that updates and then terminates.   You may need to `export DISPLAY=0:0` .
 
@@ -739,7 +855,8 @@ access to code.</p>
 <ol style="list-style-type: decimal"><li><p>login into a unix machine at FNAL (dunegpvmXX) or CERN
 (lxplus)</p></li>
 <li><p>run this setup</p></li>
-</ol><p>{% include al9_setup_2025a.md %}</p>
+</ol><p>FIXME&gt; al9_setup_2025a.md include
+<!--{% include al9_setup_2025a.md %}--></p>
 <!--
 
 > > ## You may see a rucio config error message that looks like this
@@ -752,6 +869,7 @@ access to code.</p>
 {: .callout}
 
  -->
+<p>FIXME&gt; callout solution block repair</p>
 <blockquote>
 <h3 id="optional">Optional</h3>
 <blockquote>
@@ -778,10 +896,12 @@ This exercise will help organizers see if you reached this step or need help.
 
 1) Start in your home area `cd ~` on the DUNE machine (normally CERN or FNAL) and create the file ```dune_presetup_2026_sl7.sh```.
 
-
 Launch the *Apptainer* as described above in the [SL7 version](#sl7-version)
 
 Write in it the following:
+
+FIXME: source block
+
 ~~~
 export DUNELAR_VERSION=v10_22_00d01
 export DUNELAR_QUALIFIER=e26:prof
@@ -790,32 +910,31 @@ export UPS_OVERRIDE="-H Linux64bit+3.10-2.17"
 alias dune_setup7='source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh'
 ~~~
 {: .source}
+
 When you start the training, you will have to source this file:
-~~~
+```bash
 source ~/dune_presetup_2026_sl7.sh
-~~~
-{: .language-bash}
+```
+
 Then, to setup DUNE, use the created alias:
-~~~
+```bash
 dune_setup7
 setup dunesw $DUNELAR_VERSION -q $DUNELAR_QUALIFIER
-~~~
-{: .language-bash}
+```
 
 2) Create working directories in the `/exp/dune/app`, `/exp/dune/data` and `/pnfs/dune` areas (these will be explained later in the training):
-~~~
+```bash
 mkdir -p /exp/dune/app/users/${USER}
 mkdir -p /exp/dune/data/users/${USER}
 mkdir -p /pnfs/dune/scratch/users/${USER}
 mkdir -p /pnfs/dune/persistent/users/${USER}
-~~~
-{: .language-bash}
+```
 
 3) Print the date and add the output to a file named `my_first_login.txt`:
-~~~
+```bash
 date >& /exp/dune/app/users/${USER}/my_first_login.txt
-~~~
-{: .language-bash}
+```
+
 4) With the above, we will check if you reach this point. However we want to tailor this tutorial to your preferences as much as possible. We will let you decide which animals you would like to see in future material, between: "puppy", "cat", "squirrel", "sloth", "unicorn pegasus llama" (or "prefer not to say" of course). Write your desired option on the second line of the file you just created above. --><div class="section level3">
 <h3 id="exercise-al9-version">Exercise AL9 version<a class="anchor" aria-label="anchor" href="#exercise-al9-version"></a></h3>
 <p>This exercise will help organizers see if you reached this step or
@@ -824,28 +943,39 @@ need help.</p>
 (normally CERN or FNAL) and create the file
 <code>dune_presetup_2025_al9.sh</code>.</li>
 </ol><p>And copy this into it:</p>
-<p>{% include al9_setup_2025a.md %}</p>
-<p>When you start the training, you will have to source this file:
-<sub></sub>~ source ~/dune_presetup_2025_al9.sh <sub></sub>~ {:
-.language-bash}</p>
+<p>FIXME&gt; al9_setup_2025a.md include repair</p>
+<!--{% include al9_setup_2025a.md %}-->
+<p>When you start the training, you will have to source this file:</p>
+<div class="codewrapper sourceCode" id="cb25">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb25-1"><a href="#cb25-1" tabindex="-1" aria-label="code-block-25-1"></a><span class="bu">source</span> ~/dune_presetup_2025_al9.sh</span></code></pre>
+</div>
 <ol start="2" style="list-style-type: decimal"><li>Create working directories in the <code>/exp/dune/app</code> and
 <code>/pnfs/dune</code> areas (these will be explained later in the
 training):</li>
-</ol><pre><code>mkdir -p /exp/dune/app/users/${USER}
-mkdir -p /exp/dune/data/users/${USER}
-mkdir -p /pnfs/dune/scratch/users/${USER}
-mkdir -p /pnfs/dune/persistent/users/${USER}</code></pre>
-<p>{: .language-bash}</p>
+</ol><div class="codewrapper sourceCode" id="cb26">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb26-1"><a href="#cb26-1" tabindex="-1" aria-label="code-block-26-1"></a><span class="fu">mkdir</span> <span class="at">-p</span> /exp/dune/app/users/<span class="va">${USER}</span></span>
+<span id="cb26-2"><a href="#cb26-2" tabindex="-1" aria-label="code-block-26-2"></a><span class="fu">mkdir</span> <span class="at">-p</span> /exp/dune/data/users/<span class="va">${USER}</span></span>
+<span id="cb26-3"><a href="#cb26-3" tabindex="-1" aria-label="code-block-26-3"></a><span class="fu">mkdir</span> <span class="at">-p</span> /pnfs/dune/scratch/users/<span class="va">${USER}</span></span>
+<span id="cb26-4"><a href="#cb26-4" tabindex="-1" aria-label="code-block-26-4"></a><span class="fu">mkdir</span> <span class="at">-p</span> /pnfs/dune/persistent/users/<span class="va">${USER}</span></span></code></pre>
+</div>
 <ol start="3" style="list-style-type: decimal"><li>Print the date and add the output to a file named
 <code>my_first_login.txt</code>:</li>
-</ol><pre><code>date &gt;&amp; /exp/dune/app/users/${USER}/my_first_login.txt</code></pre>
-<p>{: .language-bash} 4) With the above, we will check if you reach this
-point. However we want to tailor this tutorial to your preferences as
-much as possible. We will let you decide which animals you would like to
-see in future material, between: “puppy”, “cat”, “squirrel”, “sloth”,
-“unicorn pegasus llama” (or “prefer not to say” of course). Write your
-desired option on the second line of the file you just created
-above.</p>
+</ol><div class="codewrapper sourceCode" id="cb27">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb27-1"><a href="#cb27-1" tabindex="-1" aria-label="code-block-27-1"></a><span class="fu">date</span> <span class="op">&gt;&amp;</span> /exp/dune/app/users/<span class="va">${USER}</span>/my_first_login.txt</span></code></pre>
+</div>
+<ol start="4" style="list-style-type: decimal"><li>With the above, we will check if you reach this point. However we
+want to tailor this tutorial to your preferences as much as possible. We
+will let you decide which animals you would like to see in future
+material, between: “puppy”, “cat”, “squirrel”, “sloth”, “unicorn pegasus
+llama” (or “prefer not to say” of course). Write your desired option on
+the second line of the file you just created above.</li>
+</ol><p>FIXME&gt; Challege block repair</p>
 <blockquote>
 <h2 id="note-1">Note</h2>
 <p>If you experience difficulties, please ask for help in the Slack
@@ -861,10 +991,12 @@ necessary in particular to stream data and submit jobs to the grid. If
 you are on the DUNE collaboration list and have a Fermilab ID you should
 have been added automatically to the DUNE VO.</p>
 <!-- To check if you are on the VO, two commands. The kx509 gets a certificate from your kerberos ticket. On a DUNE machine, type:
-~~~
+
+```bash
 kx509
-~~~
-{: .language-bash}
+```
+
+FIXME> output block repair
 
 ~~~
 Authorizing ...... authorized
@@ -879,20 +1011,20 @@ Your certificate is valid until: Wed Jan 27 18:03:55 2021
 
 On Alma9 you may need to do this first
 
-~~~
+```bash
 spack load kx509
-~~~
-{: .language-bash}
+```
 
 Requesting a proxy needs to be done once every 24 hours per login machine you’re using to identify yourself:
 
-~~~
+```bash
 kx509
 export ROLE=Analysis
 export X509_USER_PROXY=/tmp/x509up_dune_Analysis_`id -u`
 voms-proxy-init -rfc -noregen -voms=dune:/dune/Role=$ROLE -valid 120:00
-~~~
-{: .language-bash}
+```
+
+FIXME> output block and solution callout repair
 
 ~~~
 Your identity: /DC=org/DC=cilogon/C=US/O=Fermi National Accelerator Laboratory/ OU=People/CN=Claire David/CN=UID:cdavid
@@ -909,10 +1041,9 @@ You should be able to access files now
 {: .callout}
 
 Report this by appending the output of `voms-proxy-info` to your first login file:
-~~~
+```bash
 voms-proxy-info >> /exp/dune/app/users/${USER}/my_first_login.txt
-~~~
-{: .language-bash}
+```
 
 With this done, you should be able to submit jobs and access remote DUNE storage systems via xroot.
 
@@ -923,19 +1054,21 @@ With this done, you should be able to submit jobs and access remote DUNE storage
 2025.</p>
 <div class="section level4">
 <h4 id="get-and-store-your-token">Get and store your token<a class="anchor" aria-label="anchor" href="#get-and-store-your-token"></a></h4>
+<p>FIXME&gt; site baseurl link to sl7-tokens and ALma 9</p>
 <p><a href="%7B%7B%20site.baseurl%20%7D%7D/Tokens/index.html#sl7-tokens-">Scientific
 Linux 7</a></p>
 <p><a href="%7B%7B%20site.baseurl%20%7D%7D/Tokens/index.html#al9-tokens-">Alma
 9</a></p>
 <!--
 
-~~~
+```bash
 htgettoken -i dune --vaultserver htvaultprod.fnal.gov
 export BEARER_TOKEN_FILE=/run/user/`id -u`/bt_u`id -u`
-~~~
-{: .language-bash}
+```
 
 the first time you do this (and once a month thereafter), it will ask you to open a web browser and
+
+FIXME> output block repair
 
 ~~~
 Attempting OIDC authentication with https://htvaultprod.fnal.gov:8200
@@ -949,6 +1082,7 @@ Waiting for response in web browser
 
 You will need to follow the instructions and copy and paste that link into your browser (can be any browser). There is a time limit on it so its best to do it right away. Choose Fermilab as the identity provider in the menu, even if your home institution is listed. After you hit log on with your service credentials, you'll get a message saying you approved the access request, and then after a short delay (may be several seconds) in the terminal you will see.
 
+FIXME> output block repair
 
 ~~~
 Saving credkey to /nashome/u/username/.config/htgettoken/credkey-dune-default
@@ -964,15 +1098,15 @@ you should only have to do the web thing once/month
     #### 2. Tell the system where your token is
 
 
-~~~
+```bash
 export BEARER_TOKEN_FILE=/run/user/`id -u`/bt_u`id -u`
-~~~
-{: .language-bash}
+```
 
 the `id -u` just returns your numerical user ID
 
 With this done, you should be able to submit jobs and access remote DUNE storage systems via xroot.
  -->
+<p>FIXME&gt; challenge block repair</p>
 <blockquote>
 <h2 id="issues">Issues</h2>
 <p>If you have issues here, please ask <a href="https://dunescience.slack.com/archives/C02TJDHUQPR" class="external-link">#computing-training-basics</a>
@@ -1007,16 +1141,23 @@ environment for this tutorial as follow:</p>
 <p>fire up the Apptainer as explained in <a href="#sl7-version">SL7
 Setup</a> but with a slightly different version as mounts are
 different.</p>
-<pre><code>{% include apptainer_cern.md %}</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb28">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb28-1"><a href="#cb28-1" tabindex="-1" aria-label="code-block-28-1"></a><span class="ex">{%</span> include apptainer_cern.md %}</span></code></pre>
+</div>
 <p>You may have to add some mounts - here I added <code>/afs/</code> but
 removed <code>/nashome/</code>, <code>/exp/</code>,
 <code>/etc/krb5.conf</code> and <code>/pnfs/</code>.</p>
 <p>You should then be able to proceed with much of the tutorial thanks
 to the wonder that is <a href="%7B%7B%20site.baseurl%20%7D%7D/02.3-cvmfs"><code>/cvmfs/</code></a>.</p>
 <p>Set up the DUNE software</p>
-<pre><code><span><span class="va">source</span> <span class="op">/</span><span class="va">cvmfs</span><span class="op">/</span><span class="va">dune.opensciencegrid.org</span><span class="op">/</span><span class="va">products</span><span class="op">/</span><span class="va">dune</span><span class="op">/</span><span class="va">setup_dune.sh</span></span></code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb29">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb29-1"><a href="#cb29-1" tabindex="-1" aria-label="code-block-29-1"></a><span class="bu">source</span> /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh</span></code></pre>
+</div>
+<p>FIXME&gt; output block repair</p>
 <pre><code>Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org/products/
 Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/</code></pre>
 <p>{: .output}</p>
@@ -1032,12 +1173,16 @@ Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/</code
 <p>Normally, the datasets are accessible through the grid resources. But
 with your CERN account, you may not be part of the DUNE VO yet (more on
 this during the tutorial). We found a workaround: some datasets have
-been copied locally for you. You can check them here: <sub></sub>~ ls
-/afs/cern.ch/work/t/tjunk/public/may2023tutorialfiles/ <sub></sub>~ {:
-.language-bash} <sub></sub>~
-np04_raw_run005387_0019_dl5_reco_12900894_0_20181102T023521.root
-PDSPProd4_protoDUNE_sp_reco_stage1_p1GeV_35ms_sce_datadriven_41094796_0_20210121T214555Z.root
-<sub></sub>~ {: .output}</p>
+been copied locally for you. You can check them here:</p>
+<div class="codewrapper sourceCode" id="cb31">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb31-1"><a href="#cb31-1" tabindex="-1" aria-label="code-block-31-1"></a><span class="fu">ls</span> /afs/cern.ch/work/t/tjunk/public/may2023tutorialfiles/</span></code></pre>
+</div>
+<p>FIXME&gt; output block repair</p>
+<pre><code><span><span class="va">np04_raw_run005387_0019_dl5_reco_12900894_0_20181102T023521.root</span></span>
+<span><span class="va">PDSPProd4_protoDUNE_sp_reco_stage1_p1GeV_35ms_sce_datadriven_41094796_0_20210121T214555Z.root</span></span></code></pre>
+<p>{: .output}</p>
 </div>
 <div class="section level3">
 <h3 id="notify-us">Notify us<a class="anchor" aria-label="anchor" href="#notify-us"></a></h3>
@@ -1045,11 +1190,13 @@ PDSPProd4_protoDUNE_sp_reco_stage1_p1GeV_35ms_sce_datadriven_41094796_0_20210121
 contact us as soon as possible. Be sure to mention “Setup on CERN
 machines” if that is the case, and we will do our best to assist
 you.</p>
+<p>FIXME&gt; keypoints block</p>
 <blockquote>
 <h2 id="success">Success</h2>
 <p>If you can list the files above, you should be able to do most of the
 tutorial on LArSoft. {: .keypoints}</p>
 </blockquote>
+<p>FIXME&gt; checklist block repair</p>
 <blockquote>
 <h2 id="warning">Warning</h2>
 <p>Connecting to CERN machines will not give you the best experience to
@@ -1058,12 +1205,14 @@ account in the future, you can however do the training through the
 recorded videos that will be made available after the event. {:
 .checklist}</p>
 </blockquote>
+<p>FIXME&gt; discussion block repair</p>
 <blockquote>
 <h2 id="issues-1">Issues</h2>
 <p>If you have issues here, please go to the <a href="https://dunescience.slack.com/archives/C02TJDHUQPR" class="external-link">#computing-training-basics</a>
 Slack channel to get support. Please note that you are on a CERN machine
 in your message. Thanks! {: .discussion}</p>
 </blockquote>
+<p>FIXME&gt; discussion source callout repair</p>
 <blockquote>
 <h2 id="optional---make-an-alias">Optional - make an alias!</h2>
 <blockquote>
@@ -1096,6 +1245,7 @@ FAQ</a> on GitHub.</p>
 <p><a href="https://wiki.dunescience.org/wiki/DUNE_Computing/DUNE_Interactive_Computing_Resources" class="external-link">Wiki
 page</a> on DUNE’s interactive computing resources, including tips on
 using Kerberos and VNC.</p>
+<p>FIXME&gt; include links.md repair</p>
 <p>{% include links.md %}</p>
 </section></section></main><nav class="bottom-pagination mx-md-4" aria-label="Next Chapter"><!-- content for small screens --><div class="d-block d-sm-block d-md-none">
         <a class="chapter-link float-end" href="01-introduction.html" rel="next">Next<i aria-hidden="true" class="small-arrow" data-feather="arrow-right"></i></a>

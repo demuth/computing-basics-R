@@ -346,7 +346,54 @@ lxplus.cern.ch</a></li>
 
         
 
-<p>{% include 02-storage-spaces.toc.md %}</p>
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul><li>What are the types and roles of DUNE’s data volumes?</li>
+<li>What are the commands and tools to handle data?</li>
+</ul></div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul><li>Understanding the data volumes and their properties</li>
+<li>Displaying volume information (total size, available size, mount
+point, device location)</li>
+<li>Differentiating the commands to handle data between grid accessible
+and interactive volumes</li>
+</ul></div>
+</div>
+</div>
+</div>
+</div>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul><li>Home directories are centrally managed by Computing Division and
+meant to store setup scripts, do NOT store certificates here.</li>
+<li>Network attached storage (NAS) <code>/exp/dune/app</code> is
+primarily for code development.</li>
+<li>The NAS <code>/exp/dune/data</code> is for store ntuples and small
+datasets.</li>
+<li>dCache volumes (tape, resilient, scratch, persistent) offer large
+storage with various retention lifetime.</li>
+<li>The tool suites idfh and XRootD allow for accessing data with
+appropriate transfer method and in a scalable way.</li>
+</ul></div>
+</div>
+</div>
+<p>FIXME&gt; include 02-storage-spaces.toc.md repair
+<!--{% include 02-storage-spaces.toc.md %}--></p>
 <!--
 ## This is an updated version of the 2023 training
 
@@ -628,7 +675,7 @@ Long-term archive | /pnfs/dune/… | Yes |
 Centrally Managed by DUNE | Yes | Each file has retention policy |
 Official DUNE Data samples | use rucio/justIN to access| Yes |
 |————-+——————+———-+————-+—————-+————+————–+———–|</p>
-<p><img src="../fig/Storage2026.png" alt="Storage Picture" class="figure">{:
+<p><img src="../fig/Storage2026.png" alt="Storage diagram from 2026" class="figure">{:
 .image-with-shadow }</p>
 </section><section><h2 class="section-heading" id="monitoring-and-usage">Monitoring and Usage<a class="anchor" aria-label="anchor" href="#monitoring-and-usage"></a></h2>
 <hr class="half-width"><p>Remember that these volumes are not infinite, and monitoring your and

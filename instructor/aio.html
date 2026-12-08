@@ -380,7 +380,53 @@
 <div class="text-end">
           <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
         </div>
-<p>{% include 01-introduction.toc.md %} ## DUNE Computing Consortium</p>
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul>
+<li>What should I expect in participating in this Tutorial?</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul>
+<li>Introduce instructors and mentors.</li>
+<li>Provide overview of the modules.</li>
+<li>Spotlight helpful network provided by Slack channel.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul>
+<li>This tutorial is brought to you by the DUNE Computing
+Consortium.</li>
+<li>The goals are to give you the computing basis to work on DUNE.</li>
+</ul>
+</div>
+</div>
+</div>
+<p>FIXME&gt; include 01-introduction.toc.md
+<!--{% include 01-introduction.toc.md %}--></p>
+<section><h2 class="section-heading" id="dune-computing-consortium">DUNE Computing Consortium<a class="anchor" aria-label="anchor" href="#dune-computing-consortium"></a>
+</h2>
+<hr class="half-width">
 <p>The DUNE Computing Consortium works to establish a global computing
 network that will handle the massive data streams produced by
 distributing these across the computing grid. Selected consortia members
@@ -388,6 +434,11 @@ coordinate DUNE computing activities to new members to acquaint them
 with the specific and DUNE software and resources.</p>
 <p>DUNE Computing Consortium Coordinator: Michael Kirby (Brookhave
 National Laboratory)</p>
+<!--
+## Schedule
+
+The May 2023 DUNE computing training spanned two days: [Indico site](https://indico.fnal.gov/event/59762/timetable/#20230524).
+-->
 <p>This is a short 3 hour version of the basics which follows the agenda
 at <a href="https://indico.fnal.gov/event/75882/" class="external-link">Indico 75882</a>.</p>
 <p>We will be adding/offering additional tutorials. An important recent
@@ -422,7 +473,7 @@ Full Unicamp 2026 Video Playlist</a></p>
 <p>Archive: earlier version: <a href="https://youtu.be/Yfa5SQlc8yM" class="external-link">DUNE
 Computing Tutorial Dec 2024 Introduction</a></p>
 </div>
-<section><h2 class="section-heading" id="people-you-will-meet-in-the-version-of-the-training">People you will meet in the version of the training<a class="anchor" aria-label="anchor" href="#people-you-will-meet-in-the-version-of-the-training"></a>
+</section><section><h2 class="section-heading" id="people-you-will-meet-in-the-version-of-the-training">People you will meet in the version of the training<a class="anchor" aria-label="anchor" href="#people-you-will-meet-in-the-version-of-the-training"></a>
 </h2>
 <hr class="half-width">
 <ul>
@@ -441,6 +492,7 @@ on the Unicamp participant demographics</a></p>
 </section><section><h2 class="section-heading" id="basic-setup-reminder">Basic setup reminder<a class="anchor" aria-label="anchor" href="#basic-setup-reminder"></a>
 </h2>
 <hr class="half-width">
+<p>FIXME&gt; improve setup link</p>
 <p>You should have gone through the <a href="index.html#setup">setup
 sequence</a></p>
 <p>As a reminder you need to choose between running on sl7 in a
@@ -460,6 +512,7 @@ start using DUNE code.</p>
 this tutorial. You need to store these in your home area, source them
 every time you log in, and possibly update them as code versions
 evolve.</p>
+<p>FIXME&gt; SL7 SL9 Common Error Messages links</p>
 <ul>
 <li><p><a href="sl7_setup.html">SL7 setup</a></p></li>
 <li><p><a href="al9_setup">AL9 setup</a> RECOMMENDED</p></li>
@@ -497,8 +550,9 @@ There will be live documents linked from [Indico][indico-event-link] for each [Z
 --><p>You must be on the DUNE Collaboration member list and have a valid
 FNAL or CERN account. See the old [Indico Requirement
 page][indico-event-requirements] for more information. Windows users are
-invited to review the <a href="../%7B%7B%20site.baseurl%20%7D%7D/Windows.html">Windows Setup
-page</a>.</p>
+invited to review the (FIXME&gt; Windows Setup link)
+<!--[Windows Setup page]({{ site.baseurl }}/Windows.html).--> <a href="Window.html">Windows Setup page</a>.</p>
+<p><a href="Windows.html">Windows Setup try again for learners</a></p>
 <p>You should join the DUNE Slack instance and look in <a href="https://dunescience.slack.com/archives/C02TJDHUQPR" class="external-link">#computing-training-basics</a>
 for help with this tutorial</p>
 <p>go to <a href="https://atwork.dunescience.org/tools/" class="external-link">https://atwork.dunescience.org/tools/</a>
@@ -510,9 +564,9 @@ are already in DUNE Slack.</p>
 <hr class="half-width">
 <p>This lesson comes with extras - go to the top of the page and click
 on extras to get a pulldown menu of useful items.</p>
-<p><img src="../fig/extras.png" alt="Extras List" class="figure">{: .image-with-shadow
-}</p>
-<p>{%include links.md%}</p>
+<p><img src="../fig/extras-learners-fig.png" alt="Extras List" class="figure">{:
+.image-with-shadow }{alt} Fixme&gt; include links.md link
+<!--{%include links.md%} --></p>
 <!--[indico-event-link]: https://indico.fnal.gov/event/59762/
 [slack-join-link]: https://dunescience.slack.com/
 [zoom-link]: https://fnal.zoom.us/
@@ -527,7 +581,60 @@ on extras to get a pulldown menu of useful items.</p>
 <div class="text-end">
           <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
         </div>
-<p>{% include 02-storage-spaces.toc.md %}</p>
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul>
+<li>What are the types and roles of DUNE’s data volumes?</li>
+<li>What are the commands and tools to handle data?</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul>
+<li>Understanding the data volumes and their properties</li>
+<li>Displaying volume information (total size, available size, mount
+point, device location)</li>
+<li>Differentiating the commands to handle data between grid accessible
+and interactive volumes</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul>
+<li>Home directories are centrally managed by Computing Division and
+meant to store setup scripts, do NOT store certificates here.</li>
+<li>Network attached storage (NAS) <code>/exp/dune/app</code> is
+primarily for code development.</li>
+<li>The NAS <code>/exp/dune/data</code> is for store ntuples and small
+datasets.</li>
+<li>dCache volumes (tape, resilient, scratch, persistent) offer large
+storage with various retention lifetime.</li>
+<li>The tool suites idfh and XRootD allow for accessing data with
+appropriate transfer method and in a scalable way.</li>
+</ul>
+</div>
+</div>
+</div>
+<p>FIXME&gt; include 02-storage-spaces.toc.md repair
+<!--{% include 02-storage-spaces.toc.md %}--></p>
 <div class="section level4">
 <h4 id="workshop-video-for-storage-spaces-from-september-2026">Workshop Video for Storage Spaces from September 2026<a class="anchor" aria-label="anchor" href="#workshop-video-for-storage-spaces-from-september-2026"></a>
 </h4>
@@ -829,7 +936,7 @@ Long-term archive | /pnfs/dune/… | Yes |
 Centrally Managed by DUNE | Yes | Each file has retention policy |
 Official DUNE Data samples | use rucio/justIN to access| Yes |
 |————-+——————+———-+————-+—————-+————+————–+———–|</p>
-<p><img src="../fig/Storage2026.png" alt="Storage Picture" class="figure">{:
+<p><img src="../fig/Storage2026.png" alt="Storage diagram from 2026" class="figure">{:
 .image-with-shadow }</p>
 </section><section><h2 class="section-heading" id="monitoring-and-usage">Monitoring and Usage<a class="anchor" aria-label="anchor" href="#monitoring-and-usage"></a>
 </h2>
@@ -1196,7 +1303,53 @@ storage volumes (redmine)</a>
 <div class="text-end">
           <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
         </div>
-<p>{% include 03-data-management.toc.md %}</p>
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul>
+<li>What are the data management tools and software for DUNE?</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul>
+<li>Learn how to access data from DUNE Data Catalog.</li>
+<li>Learn a bit about the justIN workflow system for submitting batch
+jobs.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul>
+<li>SAM and Rucio are data handling systems used by the DUNE
+collaboration to retrieve data.</li>
+<li>Staging is a necessary step to make sure files are on disk in dCache
+(as opposed to only on tape).</li>
+<li>Xrootd allows user to stream data files.</li>
+</ul>
+</div>
+</div>
+</div>
+<p>FIXME&gt; keypoints not listing</p>
+<p>FIXME&gt; 03-data-management.toc.md include repair
+<!--{% include 03-data-management.toc.md %}--></p>
 <div class="section level4">
 <h4 id="workshop-data-search-video-from-september-2026">Workshop Data Search Video from September 2026<a class="anchor" aria-label="anchor" href="#workshop-data-search-video-from-september-2026"></a>
 </h4>
@@ -1375,6 +1528,7 @@ processed files. If it is not, the file likely never got stored.)</li>
 <p>Here is an example of a metacat query that gets you raw files from a
 recent ‘hd-protodune’ cosmics run.</p>
 <p>First set up metacat if you have not already done so</p>
+<p>FIXME&gt; solution challenge block repair</p>
 <blockquote>
 <h2 id="choose-your-os">Choose your OS</h2>
 <blockquote>
@@ -1799,6 +1953,7 @@ Tutorial</a>
 <li><a href="https://dunejustin.fnal.gov/docs/tutorials.dune.md" class="external-link">justin
 tutorial</a></li>
 </ul>
+<p>FIXME&gt; solution challenge block repairs in Quiz</p>
 </div>
 </section><section><h2 class="section-heading" id="quiz">Quiz<a class="anchor" aria-label="anchor" href="#quiz"></a>
 </h2>
@@ -1878,6 +2033,7 @@ reference guide (redmine)</a></li>
 files in CVMFS</a>
 </li>
 </ul>
+<p>FIXME&gt; include links.md repair</p>
 <p>{%include links.md%}</p>
 </section></section><section id="aio-04-vnc-dunegpvms"><p>Content from <a href="04-vnc-dunegpvms.html">Accessing DUNE gpvms with VNC</a></p>
 <hr>
@@ -1931,10 +2087,10 @@ dunegpvms?</li>
 <div class="codewrapper">
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="output" tabindex="0"><code>[1] "December 08, 2026 at 09:53:14 UTC"</code></pre>
+<pre class="output" tabindex="0"><code>[1] "December 08, 2026 at 22:20:04 UTC"</code></pre>
 </div>
 <p>Testing inline printing</p>
-<p>This report was generated at 09:53:14 AM local time.</p>
+<p>This report was generated at 10:20:04 PM local time.</p>
 <p><a href="https://pkg.yihui.org/rmarkdown-cookbook/update-date" class="external-link">R
 Markdown Cookbook</a></p>
 <p>For Widows users, see the <a href="Windows.html">Windows Setup

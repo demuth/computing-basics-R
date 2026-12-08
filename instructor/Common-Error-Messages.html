@@ -318,8 +318,23 @@
         </div>
 
         
+
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul><li>Errors that people report in doing the tutorial</li>
+</ul></div>
+</div>
+</div>
+<!--permalink: ErrorMessages-->
+<p>FIXME&gt; permalink in preamble?</p>
 <section><h2 class="section-heading" id="common-error-messages">Common Error Messages<a class="anchor" aria-label="anchor" href="#common-error-messages"></a></h2>
-<hr class="half-width"><p>{% include Common-Error-Messages.toc.md %}</p>
+<hr class="half-width"><p>&lt;1–{% include Common-Error-Messages.toc.md %}–&gt; FIXME&gt;
+include Common-Error-Messages.toc.md</p>
 <div class="section level3">
 <h3 id="error-usrbinxauth-unable-to-write-authority-file">Error: /usr/bin/xauth: unable to write authority file<a class="anchor" aria-label="anchor" href="#error-usrbinxauth-unable-to-write-authority-file"></a></h3>
 <p>These likely means your kerberos ticket was not forwarded and you
@@ -338,23 +353,33 @@ setup the DUNE ups system - check out the instructions in <a href="../%7B%7B%20s
 python version.</p>
 <ul><li>On SL7 we suggest setting up the dunesw as shown in the example
 setup. alternatively you can</li>
-</ul><pre><code>setup root -v v6_28_12 -q e26:p3915:prof</code></pre>
-<p>{: .language-bash}</p>
+</ul><div class="codewrapper sourceCode" id="cb1">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" tabindex="-1" aria-label="code-block-1-1"></a><span class="ex">setup</span> root <span class="at">-v</span> v6_28_12 <span class="at">-q</span> e26:p3915:prof</span></code></pre>
+</div>
 <ul><li>On AL9 we suggest loading ROOT which brings in a modern version of
 python and allows xrootd access to data.</li>
-</ul><pre><code>spack load root@6.28.12</code></pre>
-<p>{: .language-bash}</p>
+</ul><div class="codewrapper sourceCode" id="cb2">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" tabindex="-1" aria-label="code-block-2-1"></a><span class="ex">spack</span> load root@6.28.12</span></code></pre>
+</div>
 </div>
 <div class="section level3">
 <h3 id="spack-error-somecode-matches-multiple-packages">Spack : Error: somecode matches multiple packages<a class="anchor" aria-label="anchor" href="#spack-error-somecode-matches-multiple-packages"></a></h3>
-<pre><code>Matching packages:
-  jhpj2js somecode@6.28.06%gcc@12.2.0 arch=linux-almalinux9-x86_64_v2
-  sfwfmqo somecode@6.28.12%gcc@12.2.0 arch=linux-almalinux9-x86_64_v2
-Use a more specific spec (e.g., prepend '/' to the hash).</code></pre>
-<p>{: .language-bash}</p>
-<p>Choose a version and then <sub></sub>~ spack load <a href="mailto:somecode@6.28.12" class="email">somecode@6.28.12</a>
-<sub></sub>~ {: .language-bash} We do not suggest using the hash as then
-how do you know what you did?</p>
+<div class="codewrapper sourceCode" id="cb3">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" tabindex="-1" aria-label="code-block-3-1"></a>  <span class="ex">Matching</span> packages:</span>
+<span id="cb3-2"><a href="#cb3-2" tabindex="-1" aria-label="code-block-3-2"></a>    <span class="ex">jhpj2js</span> somecode@6.28.06%gcc@12.2.0 arch=linux-almalinux9-x86_64_v2</span>
+<span id="cb3-3"><a href="#cb3-3" tabindex="-1" aria-label="code-block-3-3"></a>    <span class="ex">sfwfmqo</span> somecode@6.28.12%gcc@12.2.0 arch=linux-almalinux9-x86_64_v2</span>
+<span id="cb3-4"><a href="#cb3-4" tabindex="-1" aria-label="code-block-3-4"></a>  <span class="ex">Use</span> a more specific spec <span class="er">(</span><span class="ex">e.g.,</span> prepend <span class="st">'/'</span> to the hash<span class="kw">)</span><span class="bu">.</span></span></code></pre>
+</div>
+<p>Choose a version and then
+<code>bash   spack load somecode@6.28.12</code></p>
+<p>We do not suggest using the hash as then how do you know what you
+did?</p>
 </div>
 </section></div> <!-- / div.lesson-content -->
     </main><!-- / main#main-content.main-content --><nav class="bottom-pagination mx-md-4" aria-label="Previous and Next Chapter Bottom"><div class="d-block d-sm-block d-md-none">
