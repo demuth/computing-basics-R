@@ -13,7 +13,9 @@ keypoints:
 - The goals are to give you the computing basis to work on DUNE.
 ---
 
-{% include 01-introduction.toc.md %}
+FIXME> include 01-introduction.toc.md
+<!--{% include 01-introduction.toc.md %}-->
+
 ## DUNE Computing Consortium
 
 The DUNE Computing Consortium works to establish a global computing network that will handle the massive data streams produced by distributing these across the computing grid.
@@ -73,6 +75,8 @@ Archive: earlier version:  [DUNE Computing Tutorial Dec 2024 Introduction](https
 
 ## Basic setup reminder
 
+FIXME> improve link
+
 You should have gone through the [setup sequence](setup.md)
 
 As a reminder you need to choose between running on sl7 in a container or al9.  You do NOT want to mix them.
@@ -87,6 +91,8 @@ source dune_presetup_2026_al9.sh
 ```
 
 Here are some example scripts that do most of the setups explained in this tutorial.  You need to store these in your home area, source them every time you log in, and possibly update them as code versions evolve. 
+
+FIXME> SL7 SL9 Common Error Messages links
 
 - [SL7 setup](sl7_setup.md) 
 
@@ -133,14 +139,9 @@ The livedoc is here [livedoc](https://docs.google.com/document/d/1lFJmNGIPYaqGWQ
 
 This lesson comes with extras - go to the top of the page and click on extras to get a pulldown menu of useful items.
 
-<!--episode images belong in episodes/fig/ ?-->
-<!--what to do w/ the old _extras content-->
-![Extras List](..learners/fig/extras-learners-fig.png){: .image-with-shadow }
-![Extras List](extras-learners-fig.png){: .image-with-shadow }
-
-
-
-{%include links.md%} 
+![Extras List](../learners/fig/extras-learners-fig.png){: .image-with-shadow }{alt}
+Fixme> include links.md link
+<!--{%include links.md%} -->
 
 [metacat]: https://dune.github.io/DataCatalogDocs/
 [rucio]: https://rucio.github.io/documentation/
