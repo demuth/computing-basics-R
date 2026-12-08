@@ -133,7 +133,11 @@ The livedoc is here [livedoc](https://docs.google.com/document/d/1lFJmNGIPYaqGWQ
 
 This lesson comes with extras - go to the top of the page and click on extras to get a pulldown menu of useful items.
 
-![Extras List](../fig/extras.png){: .image-with-shadow }
+<!--episode images belong in episodes/fig/ ?-->
+<!--what to do w/ the old _extras content-->
+![Extras List](..learners/fig/extras-learners-fig.png){: .image-with-shadow }
+![Extras List](extras-learners-fig.png){: .image-with-shadow }
+
 
 
 {%include links.md%} 
