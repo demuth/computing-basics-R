@@ -1,10 +1,24 @@
 ---
 title: Common Error Messages
-keypoints:
-- Errors that people report in doing the tutorial
+teaching: 10
+exercises: 0
 --- 
+
+:::::::::::::::::::::::::::::::::::::: questions
+
+- questions here
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::: keypoints
+
+- Errors that people report in doing the tutorial
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
 <!--permalink: ErrorMessages-->
 FIXME> permalink in preamble?
+
 ## Common Error Messages 
 
 <1--{% include Common-Error-Messages.toc.md %}-->

@@ -4,13 +4,13 @@ teaching: 60
 exercises: 20
 ---
 
-:::::::::::::::::::::::::::questions:
+:::::::::::::::::::::::::::questions
 
 - How do I prepare for the DUNE computing tutorial?
 
-:::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::
 
-::::::::::::::::::::::::::::::::::objectives:  
+::::::::::::::::::::::::::::::::::objectives  
 
 - Get ready to do the tutorial
 - Understand the authentication process
@@ -19,9 +19,9 @@ exercises: 20
 - Do an exercise to help us check if all is good
 - Get streaming and grid access
 
-::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::::::::::
 
-::::::::::::::::::::::::::::::::::::::::::::keypoints:
+::::::::::::::::::::::::::::::::::::::::::::keypoints
 
 - Kerberos is FNAL’s method for ensuring strong authentication to its computing resources
 - Computing resources at FNAL are accessed using the Secure SHell protocol
@@ -29,7 +29,7 @@ exercises: 20
 - Access is streamlined using configuration files
 - CERN users configure and access CERN resources instead
 
-:::::::::::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
 > ## If you run into problems now or later, check out the [Common Error Messages]({{ site.baseurl }}/ErrorMessages) page and the [FAQ page](https://github.com/orgs/DUNE/projects/19/)

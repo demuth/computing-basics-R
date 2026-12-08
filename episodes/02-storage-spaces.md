@@ -3,21 +3,21 @@ title: Storage Spaces (2026)
 teaching: 30
 exercises: 15
 ---
-:::::::::::::::::::::::: questions
+::::::::::::::::::::::::::::::::: questions
 
 - What are the types and roles of DUNE's data volumes? 
 - What are the commands and tools to handle data?  
 
-::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::::::::
 
 
-::::::::::::::::::::::::::::: objectives:  
+::::::::::::::::::::::::::::: objectives  
 
 - Understanding the data volumes and their properties
 - Displaying volume information (total size, available size, mount point, device location)
 - Differentiating the commands to handle data between grid accessible and interactive volumes
 
-:::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::::::: keypoints
 
@@ -27,7 +27,7 @@ exercises: 15
 - dCache volumes (tape, resilient, scratch, persistent) offer large storage with various retention lifetime.
 - The tool suites idfh and XRootD allow for accessing data with appropriate transfer method and in a scalable way.
 
-:::::::::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::::::::::::::::
 
 FIXME> include 02-storage-spaces.toc.md repair
 <!--{% include 02-storage-spaces.toc.md %}-->
