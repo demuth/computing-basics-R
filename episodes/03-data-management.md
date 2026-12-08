@@ -13,7 +13,10 @@ keypoints:
 - Xrootd allows user to stream data files. 
 ---
 
-{% include 03-data-management.toc.md %}
+FIXME> keypoints not listing 
+
+FIXME> 03-data-management.toc.md include repair
+<!--{% include 03-data-management.toc.md %}-->
 
 #### Workshop Data Search Video from September 2026
 
@@ -147,6 +150,7 @@ For processed data you also need to know about
 
 First set up metacat if you have not already done so
 
+FIXME> solution challenge block repair
 
 > ## Choose your OS
 >
@@ -590,6 +594,7 @@ When we are analyzing large numbers of files in a group of batch jobs, we use a 
 
 
 
+FIXME> solution challenge block repairs in Quiz
 
 ## Quiz
 
@@ -651,6 +656,8 @@ When we are analyzing large numbers of files in a group of batch jobs, we use a 
 [Spack documentation]: https://fifewiki.fnal.gov/wiki/Spack
 [DataCatalogDocs]: https://dune.github.io/DataCatalogDocs/index.html
 [MetaCatGlossary]: https://dune.github.io/DataCatalogDocs/glossary.html
+
+FIXME> include links.md repair
 
 {%include links.md%} 
 
