@@ -2,29 +2,29 @@
 title: Mission Setup
 teaching: 60
 exercises: 20
-questions:
+---
+
+:::::::::::::::::::::::::::questions:
 - How do I prepare for the DUNE computing tutorial?
-objectives:  
+:::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::objectives:  
 - Get ready to do the tutorial
 - Understand the authentication process
 - Set up your computing environment for DUNE
 - Set up grid access and job submission
-keypoints:
+- Do an exercise to help us check if all is good
+- Get streaming and grid access
+::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::::::::::keypoints:
 - Kerberos is FNAL’s method for ensuring strong authentication to its computing resources
 - Computing resources at FNAL are accessed using the Secure SHell protocol
 - Specific computer nodes are accessed by DUNE users
 - Access is streamlined using configuration files
 - CERN users configure and access CERN resources instead
----
-## Objectives
+:::::::::::::::::::::::::::::::::::::::::::
 
-- Get ready to do the upcoming DUNE Computing Basics tutorial
-- Understand the authentication procedures
-- Set up your environment for DUNE
-- Do an exercise to help us check if all is good
-- Get streaming and grid access
-
-  
 > ## If you run into problems now or later, check out the [Common Error Messages]({{ site.baseurl }}/ErrorMessages) page and the [FAQ page](https://github.com/orgs/DUNE/projects/19/)
 > if that doesn't help, use [DUNE Slack](https://dunescience.slack.com/archives/C02TJDHUQPR) channel `#computing-training-basics` to ask us about the problem - there is always a new one cropping up.
 {: .challenge} 
@@ -40,6 +40,9 @@ You should join the [DUNE Slack instance](https://dunescience.slack.com) and loo
 
 Windows users are invited to review the 
 <!--[Windows Setup page]({{ site.baseurl }}/Windows.html).-->
+
+FIXME> Windows setup link
+
 [Windows Setup](Windows.md)
 
 [Windows Setup try again](../learners/Windows.md)
@@ -47,6 +50,8 @@ Windows users are invited to review the
 ## Step 1: DUNE membership
 
 To follow most of this training, you must be on the DUNE Collaboration member list. If you are not, talk to your supervisor or Institutional Board representative to get on it.
+
+FIXME> callout block repair
 
 >### Note: Other experiments may find the setup and first few modules useful.
 > The first few modules on access and disk spaces should work for other Fermilab experiments if you substitute `dune --> other`. 
@@ -177,7 +182,7 @@ Running into issues? Users logging in from outside the Fermilab network may be b
 
 ```bash
 kinit -A -f username@FNAL.GOV
-```bash
+```
 
 Some users have reported problems with the Kerberos utilities provided by Macports and Anaconda. Macintosh users should use the system-provided Kerberos utilities -- such as /usr/bin/kinit.  Use the command
 
@@ -189,19 +194,19 @@ to report the path of the kinit that's first in your $PATH search list. If you h
 
 ```bash
 alias mykinit="/usr/bin/kinit -A -f myusername@FNAL.GOV"
-```bash
+```
 
 Then you can simply use:
 
 ```bash
 mykinit
-```bash
+```
 
 If you need to remove a ticket (for example, you are logged in at CERN with one Kerberos account but want to log in to a Fermilab machine with your Fermilab account), you can use the command
 
 ```bash
 kdestroy
-```bash
+```
 
 After executing this command, you will have to use kinit again to get a new ticket.  If you have tickets from a non-working kinit, be sure to use the corresponding kdestroy to remove them.  klist should return an empty list to make sure you have a clean setup before running the system-provided kinit.
 
@@ -216,7 +221,7 @@ Check out the DUNE FAQ for a long list of possible error messages and suggested 
 
 ```bash
 cat ~/.ssh/config
-```bash
+```
 
 If it does not exist, create it. A minimum working example to connect to FNAL machines is as follows:
 
@@ -258,7 +263,7 @@ Try the following:
 
 ```bash
 touch ~/test.txt
-```bash
+```
 
 If it works, you are fine. If not:
 

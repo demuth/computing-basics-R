@@ -2,16 +2,28 @@
 title: Data Management (2025 updated for metacat/justIN/rucio)
 teaching: 30
 exercises: 15
-questions:
-- What are the data management tools and software for DUNE? 
-objectives:
+---
+
+:::::::::::::::::::::::::::: questions
+
+ - What are the data management tools and software for DUNE? 
+
+:::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::: objectives
+
 - Learn how to access data from DUNE Data Catalog.
 - Learn a bit about the justIN workflow system for submitting batch jobs.
-keypoints:
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::: keypoints
+
 - SAM and Rucio are data handling systems used by the DUNE collaboration to retrieve data.
 - Staging is a necessary step to make sure files are on disk in dCache (as opposed to only on tape).
 - Xrootd allows user to stream data files. 
----
+
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 FIXME> keypoints not listing 
 

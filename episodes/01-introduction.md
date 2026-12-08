@@ -2,16 +2,22 @@
 title: Online Tutorial Welcome and Introduction 
 teaching: 5
 exercises: 0
-questions:
+---
+
+::::::::::::::::::::::::::: questions
 - What should I expect in participating in this Tutorial? 
-objectives:  
+:::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::objectives
 - Introduce instructors and mentors.
 - Provide overview of the modules
 - Spotlight helpful network provided by Slack channel.
-keypoints:
+:::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::::::::::: keypoints
 - This tutorial is brought to you by the DUNE Computing Consortium.
 - The goals are to give you the computing basis to work on DUNE.
----
+::::::::::::::::::::::::::::::::::::::::::::::
 
 FIXME> include 01-introduction.toc.md
 <!--{% include 01-introduction.toc.md %}-->
