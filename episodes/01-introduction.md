@@ -75,7 +75,7 @@ Archive: earlier version:  [DUNE Computing Tutorial Dec 2024 Introduction](https
 
 ## Basic setup reminder
 
-FIXME> improve link
+FIXME> improve setup link
 
 You should have gone through the [setup sequence](setup.md)
 
@@ -127,13 +127,22 @@ FIXME> SL7 SL9 Common Error Messages links
 There will be live documents linked from [Indico][indico-event-link] for each [Zoom][zoom-link] session. You can write questions there, anonymously or not, and experts will reply. The chat on Zoom can quickly saturate so this is a more convenient solution and proved very successful at the previous training. We will collect all questions and release a Q&A after the event.
 -->
 
-You must be on the DUNE Collaboration member list and have a valid FNAL or CERN account. See the old [Indico Requirement page][indico-event-requirements] for more information. Windows users are invited to review the [Windows Setup page]({{ site.baseurl }}/Windows.html).
+You must be on the DUNE Collaboration member list and have a valid FNAL or CERN account. 
+See the old [Indico Requirement page][indico-event-requirements] for more information. 
+Windows users are invited to review the (FIXME> Windows Setup link) 
+<!--[Windows Setup page]({{ site.baseurl }}/Windows.html).-->
+[Windows Setup page](Window.md).
 
-You should join the DUNE Slack instance and look in [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) for help with this tutorial
+[Windows Setup try again for learners](../learners/Windows.md)
 
-go to [https://atwork.dunescience.org/tools/](https://atwork.dunescience.org/tools/) scroll down to Slack and request an invite.  Please do not do this if you are already in DUNE Slack.
+You should join the DUNE Slack instance and look 
+in [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) for help with this tutorial
 
-The livedoc is here [livedoc](https://docs.google.com/document/d/1lFJmNGIPYaqGWQxGzisxleJYUH6t8_Be20P8t4iixqk/edit?usp=sharing)
+go to [https://atwork.dunescience.org/tools/](https://atwork.dunescience.org/tools/) scroll down to Slack and 
+request an invite.  Please do not do this if you are already in DUNE Slack.
+
+The livedoc is here 
+[livedoc](https://docs.google.com/document/d/1lFJmNGIPYaqGWQxGzisxleJYUH6t8_Be20P8t4iixqk/edit?usp=sharing)
 
 ## Extra bonus. 
 

@@ -29,7 +29,8 @@ keypoints:
 > if that doesn't help, use [DUNE Slack](https://dunescience.slack.com/archives/C02TJDHUQPR) channel `#computing-training-basics` to ask us about the problem - there is always a new one cropping up.
 {: .challenge} 
 
-{%include setup.toc.md%}
+Fixme> setup.toc.md link
+<!--{%include setup.toc.md%}-->
 
 ## Requirements
 
@@ -37,8 +38,11 @@ You must be on the DUNE Collaboration member list and have a valid FNAL or CERN 
 
 You should join the [DUNE Slack instance](https://dunescience.slack.com) and look in #computing-training-basics (see Mission Setup below)  for help with this tutorial.  To join, email dune-slack@fnal.gov
 
-Windows users are invited to review the <!--[Windows Setup page]({{ site.baseurl }}/Windows.html).-->
+Windows users are invited to review the 
+<!--[Windows Setup page]({{ site.baseurl }}/Windows.html).-->
 [Windows Setup](Windows.md)
+
+[Windows Setup try again](../learners/Windows.md)
 
 ## Step 1: DUNE membership
 
@@ -66,10 +70,7 @@ See [lxplus documentation](#lxplus) for information about using lxplus.
 
 If you have trouble getting access, please reach out to the training team several days ahead of time.  Some issues take some time to resolve.  Please do not put this off.  We cannot help you the day of the tutorial as we are busy doing the tutorial.  
 
-
 ## Step 3: Mission setup
-
-
 
 Before you start the tutorial, we ask that you have completed this setup to verify your access to the DUNE servers. It is not complicated, and should take 10 - 20 min.
 
@@ -84,15 +85,30 @@ go to [https://atwork.dunescience.org/tools/](https://atwork.dunescience.org/too
 
 Also check out our [Computing FAQ](https://github.com/orgs/DUNE/projects/19/views/1) for help with connection and account issues. 
 
-
-
 ### Basic setup on your computer
 
-[Computer Setup]({{ site.baseurl }}/ComputerSetup) goes through how to find a terminal and set up xwindows on MacOS and Windows.  You can skip this if already familiar with doing that. 
+
+FIXME> ComputerSetup link
+
+[Computer Setup]({{ site.baseurl }}/ComputerSetup) 
+
+goes through how to find a terminal and set up xwindows on MacOS and Windows.  You can skip this if already familiar with doing that. 
 
 > ## Note
 > The instructions directly below are for FNAL accounts. If you do not have a valid FNAL account but a CERN one, go at the bottom of this page to the [Setup on CERN machines](#Setup) section.
 {: .challenge}
+
+FIXME> challenge question
+
+## Challenge 1: Can you do it?
+
+What color is the sky?
+
+:::::::::::::::::::::::: solution 
+
+The sky is blue.
+
+:::::::::::::::::::::::::::::::::
 
 ### Kerberos business
 
@@ -115,32 +131,29 @@ If you already are a Kerberos aficionado, go to the next section. If not, we giv
 
 **How does it work?** Kerberos uses tickets to authenticate users. Tickets are made by the kinit command, which asks for your kerberos password (info on kerberos password [here][kerberos-password]). The kinit command reads the password, encrypts it and sends it to the Key Distribution Centre (KDC) at FNAL. The Kerberos configuration file, which lists the KDCs, is stored in a file named krb5.conf. On Linux and Mac, it is located here:
 
-~~~
+```bash
 /etc/krb5.conf
-~~~
-{: .source}
+```
 
 If you do not have it, create it. A FNAL template is available [here][kerberos-template] for each OS (Linux, Mac, Windows). More explanations on this config file are available [here][kerberos-config] if you're curious.
 
 To log in to a machine, you need to have a valid kerberos ticket. You don't need to do this every time you login, only when your ticket is expired. Kerberos tickets last for 26 hours. To create your ticket:
 
-~~~
+```bash
 kinit -f username@FNAL.GOV
-~~~
-{: .language-bash}
+```
 
 The -f option means your ticket is forwardable. A forwardable ticket is one that originated on computer A, but can be forwarded to computer B and will remain valid on computer B. Careful: you need to write FNAL.GOV in uppercase.
 
 To know if you have a valid ticket, type:
 
-~~~
+```bash
 klist
-~~~
-{: .source}
+```
 
 Typical output of klist on macOS looks like this:
 
-~~~
+```bash
 Mac-124243:~ trj$ klist
 Ticket cache: FILE:/tmp/krb5cc_10143_xSCwboGiuY
 Default principal: trj@FNAL.GOV
@@ -149,53 +162,46 @@ Valid starting     Expires            Service principal
 05/18/23 12:43:23  05/19/23 11:41:42  krbtgt/FNAL.GOV@FNAL.GOV
 	renew until 05/25/23 12:41:42
 05/18/23 15:13:22  05/19/23 11:41:42  nfs/homesrv01.fnal.gov@FNAL.GOV
-~~~
-{: .output}
+```
 
 Tickets are stored in /tmp and have file permissions so that only you can read and write them.
 If your ticket has not expired yet but will soon, you can refresh it for another 26 hours by typing:
 
-~~~
+```bash
 kinit -R
-~~~
-{: .language-bash}
+```
 
 Refreshing a ticket can be done for up to one week after it was initially issued.
 
 Running into issues? Users logging in from outside the Fermilab network may be behind Network Address Translation (NAT) routers. If so, you may need an "addressless" ticket. For this, add the option -A:
 
-~~~
+```bash
 kinit -A -f username@FNAL.GOV
-~~~
-{: .language-bash}
+```bash
 
 Some users have reported problems with the Kerberos utilities provided by Macports and Anaconda. Macintosh users should use the system-provided Kerberos utilities -- such as /usr/bin/kinit.  Use the command
 
-~~~
+```bash
 which kinit
-~~~
-{: .language-bash}
+```
 
 to report the path of the kinit that's first in your $PATH search list. If you have another, non-working one, a suggestion is to make an alias like this one:
 
-~~~
+```bash
 alias mykinit="/usr/bin/kinit -A -f myusername@FNAL.GOV"
-~~~
-{: .language-bash}
+```bash
 
 Then you can simply use:
 
-~~~
+```bash
 mykinit
-~~~
-{: .language-bash}
+```bash
 
 If you need to remove a ticket (for example, you are logged in at CERN with one Kerberos account but want to log in to a Fermilab machine with your Fermilab account), you can use the command
 
-~~~
+```bash
 kdestroy
-~~~
-{: .language-bash}
+```bash
 
 After executing this command, you will have to use kinit again to get a new ticket.  If you have tickets from a non-working kinit, be sure to use the corresponding kdestroy to remove them.  klist should return an empty list to make sure you have a clean setup before running the system-provided kinit.
 
@@ -208,12 +214,13 @@ Check out the DUNE FAQ for a long list of possible error messages and suggested 
 ### ssh-in
 **What is it?** SSH stands for Secure SHell. It uses an encrypted protocol used for connecting to remote machines and it works with Kerberos tickets when configured to do so. The configuration is done in your local file in your home directory:
 
-~~~
+```bash
 cat ~/.ssh/config
-~~~
-{: .language-bash}
+```bash
 
 If it does not exist, create it. A minimum working example to connect to FNAL machines is as follows:
+
+FIXME> .output call
 
 ~~~
 Host *.fnal.gov
@@ -225,6 +232,8 @@ GSSAPIDelegateCredentials yes
 ~~~
 {: .output}
 
+FIXME> .callout 
+
 > ## Note: Your ssh_config may get replaced when you do operating system upgrades.  
 When you set it up, make a backup copy so that you can restore it if it gets removed in an OS upgrade.
 {: .callout}
@@ -234,10 +243,9 @@ Now you can try to log into a machine at Fermilab. There are now 15 different ma
 
 **How to connect?** The ssh command does the job. The -Y option turns on the xwindow protocol so that you can have graphical display and keyboard/mouse handling (quite useful). But if you have the line "ForwardX11Trusted yes" in your ssh config file, this will do the -Y option. For connecting to e.g. dunegpvm07, the command is:
 
-~~~
+```bash
 ssh -Y username@dunegpvmXX.fnal.gov
-~~~
-{: .language-bash}
+```
 
 where XX is a number from 01 to 15. 
 If you experience long delays in loading programs or graphical output, you can try connecting with VNC. More info: [Using VNC Connections on the dunegpvms][dunegpvm-vnc].  Please remember to shut down your VNC connection at least once/week - the machines can get overrun by zombies. 
@@ -248,28 +256,25 @@ Some firewalls block kerberos ticket forwarding. Access to your home area on the
 
 Try the following:
 
-~~~
+```bash
 touch ~/test.txt
-~~~
-{: .language-bash}
+```bash
 
 If it works, you are fine. If not:
 
 You may see errors like
 
-~~~
+```bash
 Could not chdir to home directory /nashome/x/xenon: Permission denied
-~~~
-{: .output}
+```
 
 or it may complain about `.Xauthority` or other home area features.
 
 First check that you in fact did try to forward a ticket. 
 
-~~~
+```bash
 kinit -f -A username@FNAL.GOV
-~~~
-{: .language-bash}
+```
 
 and that your `~/.ssh/config` on the originating machine actually contains the lines listed above, as an operating system upgrade may have changed them.
 
@@ -283,31 +288,27 @@ Two ways to clean your shell once on a DUNE machine:
 **Cleanup option 1:** Manual check and cleanup of your custom environment variables
 To list all of your environment variables:
 
-~~~
+```bash
 env
-~~~
-{: .language-bash}
+```
 
 The list may be long. If you want to know what is already setup (potentially conflicting later with DUNE), you can grep the environment variables for a specific experiment (here the -i option is 'case insensitive'). Here is an example to list all NOvA-specific variables:
 
-~~~
+```bash
 env | grep -i nova 
-~~~
-{: .language-bash}
+```
 
 <!-- Another useful command that will detect UPS products that have been set up is
 
-~~~
+```bash
 ups active
-~~~
-{: .language-bash}
+```
 
 A "clean" response to the above command is:  
 
-~~~
+```bash
 bash: ups: command not found...
-~~~
-{: .output}
+```
 
 and if your environment has UPS products set up, the above command will list the ones you have. -->
 
@@ -325,6 +326,7 @@ A simpler solution would be to rename your login scripts (for instance .bashrc a
 ## Step 4. Software setup
 ### SL7 version
 
+FIXME> SL7 to Alma 9 link
 
 <!-- See [SL7_to_Alma9][SL7_to_Alma9] for more information  -->
 
@@ -332,6 +334,7 @@ To set up your environment in SL7, the commands are:
 
 Log into a DUNE machine running Alma9
 
+FIXME> challenge solution repair
 
 > #### Launch an SL7 container
 > 
@@ -350,6 +353,8 @@ Log into a DUNE machine running Alma9
 
 You will then be in a container which looks like:
 
+FIXME> output repair
+
 ~~~
 Apptainer>
 ~~~
@@ -357,19 +362,24 @@ Apptainer>
 
 You can then set up DUNE's code 
 
-~~~
+```bash
 source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
-~~~
-{: .language-bash}
+```
 
 You should see in your terminal the following output:
+
+FIXME> output block
+
 ~~~
 Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org/products/
 Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
 ~~~
 {: .output}
 
-{% include sl7_setup_2025.md %}
+FIXME> sl7_setup_2025.md include
+<!--{% include sl7_setup_2025.md %}-->
+
+FIXME> nested challenge solution
 
 > #### See if ROOT works
 >
@@ -387,6 +397,8 @@ Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
 
 We haven't covered batch submission yet but ....
 
+FIXME> callout 
+
 > ## Note: You cannot submit basic grid jobs from the Container
 > You cannot submit jobsub jobs from the Container - you need to open a separate window. In that window do the minimal [Alma9](#alma9-version) setup below and submit your jobs from that window. 
 >
@@ -398,14 +410,13 @@ We haven't covered batch submission yet but ....
 
 <!-- Try testing ROOT to make certain things are working
 
-~~~
+```bash
 setup root -v v6_28_12 -q e26:p3915:prof # sets up root for you  
 
 #  right now setup seems to spew out 1000's of lines of verbose output just doing its job. 
 
 root -l -q $ROOTSYS/tutorials/dataframe/df013_InspectAnalysis.C
-~~~
-{: .language-bash}
+```
 
 You should see a plot that updates and then terminates.   You may need to `export DISPLAY=0:0` .
 
@@ -427,7 +438,8 @@ Here is how you set up basic DUNE software on Alma 9. We are using the super-com
 
 2. run this setup 
 
-{% include al9_setup_2025a.md %}
+FIXME> al9_setup_2025a.md include
+<!--{% include al9_setup_2025a.md %}-->
 
 <!-- 
 
@@ -441,6 +453,8 @@ Here is how you set up basic DUNE software on Alma 9. We are using the super-com
 {: .callout}
 
  -->
+
+FIXME> callout solution block repair
 
 > ### Optional
 > > ## See if ROOT works
@@ -467,10 +481,12 @@ This exercise will help organizers see if you reached this step or need help.
 
 1) Start in your home area `cd ~` on the DUNE machine (normally CERN or FNAL) and create the file ```dune_presetup_2026_sl7.sh```.  
 
-
 Launch the *Apptainer* as described above in the [SL7 version](#sl7-version) 
 
 Write in it the following:
+
+FIXME: source block
+
 ~~~
 export DUNELAR_VERSION=v10_22_00d01
 export DUNELAR_QUALIFIER=e26:prof
@@ -479,32 +495,31 @@ export UPS_OVERRIDE="-H Linux64bit+3.10-2.17"
 alias dune_setup7='source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh'
 ~~~
 {: .source}
+
 When you start the training, you will have to source this file:
-~~~
+```bash
 source ~/dune_presetup_2026_sl7.sh
-~~~
-{: .language-bash}
+```
+
 Then, to setup DUNE, use the created alias:
-~~~
+```bash
 dune_setup7
 setup dunesw $DUNELAR_VERSION -q $DUNELAR_QUALIFIER
-~~~
-{: .language-bash}
+```
 
 2) Create working directories in the `/exp/dune/app`, `/exp/dune/data` and `/pnfs/dune` areas (these will be explained later in the training):
-~~~
+```bash
 mkdir -p /exp/dune/app/users/${USER}
 mkdir -p /exp/dune/data/users/${USER}
 mkdir -p /pnfs/dune/scratch/users/${USER}
 mkdir -p /pnfs/dune/persistent/users/${USER}
-~~~
-{: .language-bash}
+```
 
 3) Print the date and add the output to a file named `my_first_login.txt`:
-~~~
+```bash
 date >& /exp/dune/app/users/${USER}/my_first_login.txt
-~~~
-{: .language-bash}
+```
+
 4) With the above, we will check if you reach this point. However we want to tailor this tutorial to your preferences as much as possible. We will let you decide which animals you would like to see in future material, between: "puppy", "cat", "squirrel", "sloth", "unicorn pegasus llama" (or "prefer not to say" of course). Write your desired option on the second line of the file you just created above. -->
 
 ### Exercise AL9 version 
@@ -514,30 +529,32 @@ This exercise will help organizers see if you reached this step or need help.
 
 And copy this into it:
 
-{% include al9_setup_2025a.md %}
+FIXME> al9_setup_2025a.md include repair
+
+<!--{% include al9_setup_2025a.md %}-->
 
 When you start the training, you will have to source this file:
-~~~
+```bash
 source ~/dune_presetup_2025_al9.sh
-~~~
-{: .language-bash}
-
+```
 
 2) Create working directories in the `/exp/dune/app` and `/pnfs/dune` areas (these will be explained later in the training):
-~~~
+```bash
 mkdir -p /exp/dune/app/users/${USER}
 mkdir -p /exp/dune/data/users/${USER}
 mkdir -p /pnfs/dune/scratch/users/${USER}
 mkdir -p /pnfs/dune/persistent/users/${USER}
-~~~
-{: .language-bash}
+```
 
 3) Print the date and add the output to a file named `my_first_login.txt`:
-~~~
+
+```bash
 date >& /exp/dune/app/users/${USER}/my_first_login.txt
-~~~
-{: .language-bash}
+```
+
 4) With the above, we will check if you reach this point. However we want to tailor this tutorial to your preferences as much as possible. We will let you decide which animals you would like to see in future material, between: "puppy", "cat", "squirrel", "sloth", "unicorn pegasus llama" (or "prefer not to say" of course). Write your desired option on the second line of the file you just created above.
+
+FIXME> Challege block repair
 
 > ## Note
 > If you experience difficulties, please ask for help in the Slack channel [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR).  Please mention in your message this is about the Setup step 5. Thanks!
@@ -547,10 +564,12 @@ date >& /exp/dune/app/users/${USER}/my_first_login.txt
 In addition to your kerberos access, you need to be in the DUNE VO (Virtual Organization) to access to global DUNE resources. This is necessary in particular to stream data and submit jobs to the grid. If you are on the DUNE collaboration list and have a Fermilab ID you should have been added automatically to the DUNE VO.
 
 <!-- To check if you are on the VO, two commands. The kx509 gets a certificate from your kerberos ticket. On a DUNE machine, type:
-~~~
+
+```bash
 kx509
-~~~
-{: .language-bash}
+```
+
+FIXME> output block repair
 
 ~~~
 Authorizing ...... authorized
@@ -563,26 +582,24 @@ Your certificate is valid until: Wed Jan 27 18:03:55 2021
 
 To access remote data and grid resources, you will need a token. 
 
-
-
 <!-- ## How to authorize with the KX509/Proxy method <a name="proxy"></a>
 
 On Alma9 you may need to do this first 
 
-~~~
+```bash
 spack load kx509
-~~~
-{: .language-bash}
+```
 
 Requesting a proxy needs to be done once every 24 hours per login machine you’re using to identify yourself:
 
-~~~
+```bash
 kx509
 export ROLE=Analysis
 export X509_USER_PROXY=/tmp/x509up_dune_Analysis_`id -u`
 voms-proxy-init -rfc -noregen -voms=dune:/dune/Role=$ROLE -valid 120:00
-~~~
-{: .language-bash}
+```
+
+FIXME> output block and solution callout repair
 
 ~~~
 Your identity: /DC=org/DC=cilogon/C=US/O=Fermi National Accelerator Laboratory/ OU=People/CN=Claire David/CN=UID:cdavid
@@ -599,10 +616,9 @@ You should be able to access files now
 {: .callout}
 
 Report this by appending the output of `voms-proxy-info` to your first login file:
-~~~
+```bash
 voms-proxy-info >> /exp/dune/app/users/${USER}/my_first_login.txt
-~~~
-{: .language-bash}
+```
 
 With this done, you should be able to submit jobs and access remote DUNE storage systems via xroot. 
 
@@ -615,19 +631,22 @@ We have moved from proxies to tokens for authentication as of 2025.
 
 #### Get and store your token
 
+FIXME> site baseurl link to sl7-tokens and ALma 9
+
 [Scientific Linux 7]({{ site.baseurl }}/Tokens/index.html#sl7-tokens-)
 
 [Alma 9]({{ site.baseurl }}/Tokens/index.html#al9-tokens-)
 
 <!-- 
 
-~~~
+```bash
 htgettoken -i dune --vaultserver htvaultprod.fnal.gov 
 export BEARER_TOKEN_FILE=/run/user/`id -u`/bt_u`id -u`
-~~~
-{: .language-bash}
+```
 
 the first time you do this (and once a month thereafter), it will ask you to open a web browser and 
+
+FIXME> output block repair
 
 ~~~
 Attempting OIDC authentication with https://htvaultprod.fnal.gov:8200
@@ -641,6 +660,7 @@ Waiting for response in web browser
 
 You will need to follow the instructions and copy and paste that link into your browser (can be any browser). There is a time limit on it so its best to do it right away. Choose Fermilab as the identity provider in the menu, even if your home institution is listed. After you hit log on with your service credentials, you'll get a message saying you approved the access request, and then after a short delay (may be several seconds) in the terminal you will see.
 
+FIXME> output block repair
 
 ~~~
 Saving credkey to /nashome/u/username/.config/htgettoken/credkey-dune-default
@@ -656,23 +676,20 @@ you should only have to do the web thing once/month
     #### 2. Tell the system where your token is
 
 
-~~~
+```bash
 export BEARER_TOKEN_FILE=/run/user/`id -u`/bt_u`id -u`
-~~~
-{: .language-bash}
+```
 
 the `id -u` just returns your numerical user ID 
 
 With this done, you should be able to submit jobs and access remote DUNE storage systems via xroot. 
  -->
 
-
+FIXME> challenge block repair
 
 > ## Issues
 > If you have issues here, please ask [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) in Slack to get support. Please mention in your message it is the Step 6 of the setup. Thanks!
 {: .challenge}
-
-
 
 ## Set up on CERN machines
 
@@ -697,10 +714,9 @@ log into `lxplus.cern.ch`
 
 fire up the Apptainer as explained in [SL7 Setup](#sl7-version) but with a slightly different version as mounts are different.
 
-~~~
+```bash
 {% include apptainer_cern.md %}
-~~~
-{: .language-bash}
+```
 
 You may have to add some mounts - here I added `/afs/` but removed `/nashome/`, `/exp/`, `/etc/krb5.conf` and `/pnfs/`.
 
@@ -708,10 +724,11 @@ You should then be able to proceed with much of the tutorial thanks to the wonde
 
 Set up the DUNE software 
 
-~~~
+```bash
 source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
-~~~
-{: .language-bash}
+```
+
+FIXME> output block repair
 
 ~~~
 Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org/products/
@@ -723,14 +740,14 @@ Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
 
 If you have a Fermilab account already, get a token as described in [tokens](#tokens-method)
 
-
-
 ### Access tutorial datasets
 Normally, the datasets are accessible through the grid resources. But with your CERN account, you may not be part of the DUNE VO yet (more on this during the tutorial). We found a workaround: some datasets have been copied locally for you. You can check them here:
-~~~
+```bash
 ls /afs/cern.ch/work/t/tjunk/public/may2023tutorialfiles/
-~~~
-{: .language-bash}
+```
+
+FIXME> output block repair
+
 ~~~
 np04_raw_run005387_0019_dl5_reco_12900894_0_20181102T023521.root
 PDSPProd4_protoDUNE_sp_reco_stage1_p1GeV_35ms_sce_datadriven_41094796_0_20210121T214555Z.root
@@ -741,17 +758,25 @@ PDSPProd4_protoDUNE_sp_reco_stage1_p1GeV_35ms_sce_datadriven_41094796_0_20210121
 You should be good to go.
 If you are experiencing issues, please contact us as soon as possible. Be sure to mention "Setup on CERN machines" if that is the case, and we will do our best to assist you.
 
+FIXME> keypoints block
+
 > ## Success
 > If you can list the files above, you should be able to do most of the tutorial on LArSoft.
 {: .keypoints}
+
+FIXME> checklist block repair
 
 > ## Warning
 > Connecting to CERN machines will not give you the best experience to understand storage spaces and data management. If you obtain a FNAL account in the future, you can however do the training through the recorded videos that will be made available after the event.
 {: .checklist}
 
+FIXME> discussion block repair
+
 > ## Issues
 > If you have issues here, please go to the [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) Slack channel to get support. Please note that you are on a CERN machine in your message. Thanks!
 {: .discussion}
+
+FIXME> discussion source callout repair
 
 > ## Optional - make an alias!
 > > ## See how you can make an alias so you don't have to type everything
@@ -782,15 +807,13 @@ If you are experiencing issues, please contact us as soon as possible. Be sure t
 > {: .solution}
 {: .callout}
 
-
-
-
-
 ## Useful Links
    
 The [DUNE FAQ][DUNE FAQ] on GitHub.
 
 [Wiki page][dune-wiki-interactive-resources] on DUNE's interactive computing resources, including tips on using Kerberos and VNC.
+
+FIXME> include links.md repair
 
 {% include links.md %} 
 
