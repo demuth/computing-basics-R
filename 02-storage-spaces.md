@@ -2,22 +2,35 @@
 title: Storage Spaces (2026)
 teaching: 30
 exercises: 15
-questions:
+---
+::::::::::::::::::::::::::::::::: questions
+
 - What are the types and roles of DUNE's data volumes? 
 - What are the commands and tools to handle data?  
-objectives:  
+
+:::::::::::::::::::::::::::::::::::::::::::
+
+
+::::::::::::::::::::::::::::: objectives  
+
 - Understanding the data volumes and their properties
 - Displaying volume information (total size, available size, mount point, device location)
 - Differentiating the commands to handle data between grid accessible and interactive volumes
-keypoints:
+
+::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::::::: keypoints
+
 - Home directories are centrally managed by Computing Division and meant to store setup scripts, do NOT store certificates here.
 - Network attached storage (NAS) `/exp/dune/app` is primarily for code development.
 - The NAS `/exp/dune/data` is for store ntuples and small datasets.
 - dCache volumes (tape, resilient, scratch, persistent) offer large storage with various retention lifetime.
 - The tool suites idfh and XRootD allow for accessing data with appropriate transfer method and in a scalable way.
----
 
-{% include 02-storage-spaces.toc.md %}
+:::::::::::::::::::::::::::::::::::::::::::::::::::
+
+FIXME> include 02-storage-spaces.toc.md repair
+<!--{% include 02-storage-spaces.toc.md %}-->
 
 <!--
 ## This is an updated version of the 2023 training
@@ -261,7 +274,7 @@ Full documentation: [Understanding Storage Volumes](https://cdcvs.fnal.gov/redmi
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 
 
-![Storage Picture](../fig/Storage2026.png){: .image-with-shadow }
+![Storage Picture](../learners/fig/Storage2026.png){alt='Storage diagram from 2026'}{: .image-with-shadow }
 
 ## Monitoring and Usage
 Remember that these volumes are not infinite, and monitoring your and the experiment's usage of these volumes is important to smooth access to data and simulation samples. To see your persistent usage visit [here](https://fifemon.fnal.gov/monitor/d/000000175/dcache-persistent-usage-by-vo?orgId=1&var-VO=dune) (bottom left):

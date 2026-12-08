@@ -2,18 +2,35 @@
 title: Online Tutorial Welcome and Introduction 
 teaching: 5
 exercises: 0
-questions:
-- What should I expect in participating in this Tutorial? 
-objectives:  
-- Introduce instructors and mentors.
-- Provide overview of the modules
-- Spotlight helpful network provided by Slack channel.
-keypoints:
-- This tutorial is brought to you by the DUNE Computing Consortium.
-- The goals are to give you the computing basis to work on DUNE.
 ---
 
-{% include 01-introduction.toc.md %}
+:::::::::::::::::::::::::::::::::::::: questions 
+
+
+- What should I expect in participating in this Tutorial? 
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+::::::::::::::::::::::::::::::::::::: objectives
+
+- Introduce instructors and mentors.
+- Provide overview of the modules.
+- Spotlight helpful network provided by Slack channel.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+:::::::::::::::::::::::::::::::::::::::::::::: keypoints
+
+- This tutorial is brought to you by the DUNE Computing Consortium.
+- The goals are to give you the computing basis to work on DUNE.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+FIXME> include 01-introduction.toc.md
+<!--{% include 01-introduction.toc.md %}-->
+
 ## DUNE Computing Consortium
 
 The DUNE Computing Consortium works to establish a global computing network that will handle the massive data streams produced by distributing these across the computing grid.
@@ -73,6 +90,8 @@ Archive: earlier version:  [DUNE Computing Tutorial Dec 2024 Introduction](https
 
 ## Basic setup reminder
 
+FIXME> improve setup link
+
 You should have gone through the [setup sequence](setup.md)
 
 As a reminder you need to choose between running on sl7 in a container or al9.  You do NOT want to mix them.
@@ -87,6 +106,8 @@ source dune_presetup_2026_al9.sh
 ```
 
 Here are some example scripts that do most of the setups explained in this tutorial.  You need to store these in your home area, source them every time you log in, and possibly update them as code versions evolve. 
+
+FIXME> SL7 SL9 Common Error Messages links
 
 - [SL7 setup](sl7_setup.md) 
 
@@ -121,22 +142,30 @@ Here are some example scripts that do most of the setups explained in this tutor
 There will be live documents linked from [Indico][indico-event-link] for each [Zoom][zoom-link] session. You can write questions there, anonymously or not, and experts will reply. The chat on Zoom can quickly saturate so this is a more convenient solution and proved very successful at the previous training. We will collect all questions and release a Q&A after the event.
 -->
 
-You must be on the DUNE Collaboration member list and have a valid FNAL or CERN account. See the old [Indico Requirement page][indico-event-requirements] for more information. Windows users are invited to review the [Windows Setup page]({{ site.baseurl }}/Windows.html).
+You must be on the DUNE Collaboration member list and have a valid FNAL or CERN account. 
+See the old [Indico Requirement page][indico-event-requirements] for more information. 
+Windows users are invited to review the (FIXME> Windows Setup link) 
+<!--[Windows Setup page]({{ site.baseurl }}/Windows.html).-->
+[Windows Setup page](Window.md).
 
-You should join the DUNE Slack instance and look in [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) for help with this tutorial
+[Windows Setup try again for learners](../learners/Windows.md)
 
-go to [https://atwork.dunescience.org/tools/](https://atwork.dunescience.org/tools/) scroll down to Slack and request an invite.  Please do not do this if you are already in DUNE Slack.
+You should join the DUNE Slack instance and look 
+in [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) for help with this tutorial
 
-The livedoc is here [livedoc](https://docs.google.com/document/d/1lFJmNGIPYaqGWQxGzisxleJYUH6t8_Be20P8t4iixqk/edit?usp=sharing)
+go to [https://atwork.dunescience.org/tools/](https://atwork.dunescience.org/tools/) scroll down to Slack and 
+request an invite.  Please do not do this if you are already in DUNE Slack.
+
+The livedoc is here 
+[livedoc](https://docs.google.com/document/d/1lFJmNGIPYaqGWQxGzisxleJYUH6t8_Be20P8t4iixqk/edit?usp=sharing)
 
 ## Extra bonus. 
 
 This lesson comes with extras - go to the top of the page and click on extras to get a pulldown menu of useful items.
 
-![Extras List](../fig/extras.png){: .image-with-shadow }
-
-
-{%include links.md%} 
+![Extras List](../learners/fig/extras-learners-fig.png){: .image-with-shadow }{alt}
+Fixme> include links.md link
+<!--{%include links.md%} -->
 
 [metacat]: https://dune.github.io/DataCatalogDocs/
 [rucio]: https://rucio.github.io/documentation/
