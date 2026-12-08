@@ -5,25 +5,32 @@ exercises: 20
 ---
 
 :::::::::::::::::::::::::::questions:
+
 - How do I prepare for the DUNE computing tutorial?
+
 :::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::objectives:  
+
 - Get ready to do the tutorial
 - Understand the authentication process
 - Set up your computing environment for DUNE
 - Set up grid access and job submission
 - Do an exercise to help us check if all is good
 - Get streaming and grid access
+
 ::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::::::::::keypoints:
+
 - Kerberos is FNAL’s method for ensuring strong authentication to its computing resources
 - Computing resources at FNAL are accessed using the Secure SHell protocol
 - Specific computer nodes are accessed by DUNE users
 - Access is streamlined using configuration files
 - CERN users configure and access CERN resources instead
+
 :::::::::::::::::::::::::::::::::::::::::::
+
 
 > ## If you run into problems now or later, check out the [Common Error Messages]({{ site.baseurl }}/ErrorMessages) page and the [FAQ page](https://github.com/orgs/DUNE/projects/19/)
 > if that doesn't help, use [DUNE Slack](https://dunescience.slack.com/archives/C02TJDHUQPR) channel `#computing-training-basics` to ask us about the problem - there is always a new one cropping up.

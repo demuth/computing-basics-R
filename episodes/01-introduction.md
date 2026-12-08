@@ -5,18 +5,24 @@ exercises: 0
 ---
 
 ::::::::::::::::::::::::::: questions
+
 - What should I expect in participating in this Tutorial? 
+
 :::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::::::::objectives
+
 - Introduce instructors and mentors.
 - Provide overview of the modules
 - Spotlight helpful network provided by Slack channel.
+
 :::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::::::::::::::::::::: keypoints
+
 - This tutorial is brought to you by the DUNE Computing Consortium.
 - The goals are to give you the computing basis to work on DUNE.
+
 ::::::::::::::::::::::::::::::::::::::::::::::
 
 FIXME> include 01-introduction.toc.md

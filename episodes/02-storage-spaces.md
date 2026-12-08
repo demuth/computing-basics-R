@@ -4,23 +4,29 @@ teaching: 30
 exercises: 15
 ---
 :::::::::::::::::::::::: questions
+
 - What are the types and roles of DUNE's data volumes? 
 - What are the commands and tools to handle data?  
+
 ::::::::::::::::::::::::
 
 
 ::::::::::::::::::::::::::::: objectives:  
+
 - Understanding the data volumes and their properties
 - Displaying volume information (total size, available size, mount point, device location)
 - Differentiating the commands to handle data between grid accessible and interactive volumes
+
 :::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::::::: keypoints
+
 - Home directories are centrally managed by Computing Division and meant to store setup scripts, do NOT store certificates here.
 - Network attached storage (NAS) `/exp/dune/app` is primarily for code development.
 - The NAS `/exp/dune/data` is for store ntuples and small datasets.
 - dCache volumes (tape, resilient, scratch, persistent) offer large storage with various retention lifetime.
 - The tool suites idfh and XRootD allow for accessing data with appropriate transfer method and in a scalable way.
+
 :::::::::::::::::::::::::::::::::::::::::
 
 FIXME> include 02-storage-spaces.toc.md repair
