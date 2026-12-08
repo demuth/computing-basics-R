@@ -268,7 +268,7 @@ Full documentation: [Understanding Storage Volumes](https://cdcvs.fnal.gov/redmi
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 
 
-![Storage Picture](../fig/Storage2026.png){: .image-with-shadow }
+![Storage Picture](../learners/fig/Storage2026.png){alt='Storage diagram from 2026'}{: .image-with-shadow }
 
 ## Monitoring and Usage
 Remember that these volumes are not infinite, and monitoring your and the experiment's usage of these volumes is important to smooth access to data and simulation samples. To see your persistent usage visit [here](https://fifemon.fnal.gov/monitor/d/000000175/dcache-persistent-usage-by-vo?orgId=1&var-VO=dune) (bottom left):
