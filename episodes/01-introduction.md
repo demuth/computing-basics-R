@@ -163,7 +163,9 @@ The livedoc is here
 
 This lesson comes with extras - go to the top of the page and click on extras to get a pulldown menu of useful items.
 
-![Extras List](../learners/fig/extras-learners-fig.png){: .image-with-shadow }{alt}
+FIXME> How to host extras lessons?
+
+![Extras List](../learners/fig/extras.png){: .image-with-shadow }
 Fixme> include links.md link
 <!--{%include links.md%} -->
 

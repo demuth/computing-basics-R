@@ -285,7 +285,7 @@ FIXME> solution challenge block repair, see [The Carpentries Workbench Transitio
 Full documentation: [Understanding Storage Volumes](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Understanding_storage_volumes)
 
 FIXME> table rendering error?
-
+See [pandoc pipe table syntax](https://carpentries.github.io/workbench/transition-guide.html?utm_source=chatgpt.com)
 
 
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|

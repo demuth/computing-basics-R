@@ -356,6 +356,8 @@ gpvm#> ps aux | grep vnc | grep 5664
 gpvm#> kill PID →if you own the process; PID is a 4-6 digit #
 ```
 
+FIXME> There are some keyword highlights in the text to repair, some added text on icewm images, also grep 5664 above
+
 Alternative scheme using ssh Tunneling:
 
 ```bash
