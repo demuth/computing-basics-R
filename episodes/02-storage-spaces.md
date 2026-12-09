@@ -288,7 +288,9 @@ FIXME> table rendering error?
 See [pandoc pipe table syntax](https://carpentries.github.io/workbench/transition-guide.html?utm_source=chatgpt.com)
 
 
+<!--
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
+-->
 |    | Quota/Space | Retention Policy | Tape Backed? | Retention Lifetime on disk |	Use for	| Path | Grid Accessible |
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Home Area (NFS mount)	| Yes (~10 GB) | Centrally Managed by ITD | No | Until manually deleted | Storing global environment scripts (All FNAL Exp) | /nashome/\<letter\>/\<uid\>| No |
@@ -306,8 +308,10 @@ See [pandoc pipe table syntax](https://carpentries.github.io/workbench/transitio
 | Tape backed| dCache	No/O(40) PB | LRU eviction (from disk) | Yes | Approx 30 days | Long-term archive | /pnfs/dune/... | Yes |
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Rucio	| 25 PB | Centrally Managed by DUNE  | Yes | Each file has retention policy | Official DUNE Data samples | use rucio/justIN to access| Yes |
+<!--
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
-
+-->
+   : INSERT CAPTION HERE
 
 FIXME> alt tag figure and image attribute repair
 
