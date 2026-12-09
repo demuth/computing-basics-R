@@ -284,14 +284,25 @@ FIXME> solution challenge block repair, see [The Carpentries Workbench Transitio
 ## Summary on storage spaces
 Full documentation: [Understanding Storage Volumes](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Understanding_storage_volumes)
 
-FIXME> table rendering error?
+FIXME> table rendering error? This could also be done w/ .Rmd and as a LaTeX
 See [pandoc pipe table syntax](https://carpentries.github.io/workbench/transition-guide.html?utm_source=chatgpt.com)
 
+<!-- 8 columns-->
 
-<!--
++-------------+-------------+------------------+--------------+----------------------------+---------------------------+-----------------------------+-----------------+
+|      x      | Quota Space | Retention Policy | Tape Backed  | Retention Lifetime on disk |	Use for	                 | Path                        | Grid Accessible |
++-------------+-------------+------------------+--------------+----------------------------+---------------------------+-----------------------------+-----------------+
+|             |             | Centrally        |              | Until manually             | Storing global environment|                             |                 |
+| (NFS mount) |             | Managed by       |     No       | deleted                    | scripts (All FNAL Exp)    |                             |      No         |
+|             |Yes (~10 GB) | ITD              |              |                            |                           | /nashome/\<letter\>/\<uid\> |                 |
++-------------+-------------+------------------+--------------+----------------------------+---------------------------+-----------------------------+-----------------+
+: Table INSERT A TABLE CAPTION HERE
+
+
+FIXME> Table repair
+
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
--->
-|    | Quota/Space | Retention Policy | Tape Backed? | Retention Lifetime on disk |	Use for	| Path | Grid Accessible |
+|  | Quota/Space | Retention Policy | Tape Backed? | Retention Lifetime on disk |	Use for	| Path | Grid Accessible |
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Home Area (NFS mount)	| Yes (~10 GB) | Centrally Managed by ITD | No | Until manually deleted | Storing global environment scripts (All FNAL Exp) | /nashome/\<letter\>/\<uid\>| No |
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
@@ -308,10 +319,9 @@ See [pandoc pipe table syntax](https://carpentries.github.io/workbench/transitio
 | Tape backed| dCache	No/O(40) PB | LRU eviction (from disk) | Yes | Approx 30 days | Long-term archive | /pnfs/dune/... | Yes |
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Rucio	| 25 PB | Centrally Managed by DUNE  | Yes | Each file has retention policy | Official DUNE Data samples | use rucio/justIN to access| Yes |
-<!--
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
--->
    : INSERT CAPTION HERE
+
 
 FIXME> alt tag figure and image attribute repair
 
@@ -333,7 +343,7 @@ And to see the total volume usage at Rucio Storage Elements around the world:
 {: .callout} 
 -->
 
-::: callout
+:::::: callout
 
 ## Note - do not blindly copy files from personal machines to DUNE systems.
 
@@ -342,16 +352,18 @@ Do not transfer any files from your personal machine to DUNE machines unless the
 You must be fully aware of any file's contents. 
 We have seen it all and we do not want to. 
 
-:::
+::::::
 
 
 ### The df command
 
 To find out what types of volumes are available on a node can be achieved with the command `df`. The `-h` is for _human readable format_. It will list a lot of information about each volume (total size, available size, mount point, device location).
-~~~
+```bash
 df -h
-~~~
-{: .language-bash}
+```
+
+FIXME> challange block repair
+
 
 > ## Exercise 1
 > From the output of the `df -h` command, identify:
@@ -367,7 +379,10 @@ This section will teach you the main tools and commands to display storage infor
 
 ### authentication for dCache
 
+
 Fast access to data in dCache volumes requires authentication. See [Tokens]({{ site.baseurl }}/Tokens) for instruction on authenticating via tokens.
+
+FIXME> challenge block repair
 
 > ## Exercise 2
 > * use the instructions at [Tokens]({{ site.baseurl }}/Tokens) to get a token
