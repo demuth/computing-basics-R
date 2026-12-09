@@ -204,8 +204,6 @@ Files are not available for immediate read on disk, but needs to be 'staged' fro
 #### Rucio Storage Elements
  Rucio Storage Elements (or RSEs) are storage elements provided by collaborating institutions for official DUNE datasets.  Data stored in DUNE RSE's must be fully cataloged in the [metacat][metacat] catalog and is managed by the DUNE data management team. This is where you find the official data samples.
 
-FIXME: datamanagement link repair
-
  See the [data management](03-data-management.md) lesson for much more information about using the `rucio` system to find official data.
 
 <!--
@@ -232,6 +230,8 @@ CVMFS is the  CERN Virtual Machine File System is a centrally managed storage ar
 FIXME> 02.3-cvmfs link repair
 
 See [CVMFS]({{ site.baseurl }}/02.3-cvmfs) for more information.
+
+FIXME> solution challenge block repair, see [The Carpentries Workbench Transition Guide](https://carpentries.github.io/workbench/transition-guide.html).
 
 > ## Side note: What is my quota?
 > 
@@ -283,6 +283,10 @@ See [CVMFS]({{ site.baseurl }}/02.3-cvmfs) for more information.
 
 ## Summary on storage spaces
 Full documentation: [Understanding Storage Volumes](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Understanding_storage_volumes)
+
+FIXME> table rendering error?
+
+
 
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 |    | Quota/Space | Retention Policy | Tape Backed? | Retention Lifetime on disk |	Use for	| Path | Grid Accessible |
