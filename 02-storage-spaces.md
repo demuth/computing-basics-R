@@ -135,28 +135,32 @@ If you want to share files with collaborators you need to put them in the /app/ 
 <!-- FIXME - notes on caches for VNC/VScode PIP -->
 
 ### Locally mounted volumes
+
 local volumes are physical disks, mounted directly on the computer
-* physically inside the computer node you are remotely accessing
-* mounted on the machine through the motherboard (not over network)
-* used as temporary storage for infrastructure services (e.g. /var, /tmp,)
-* can be used to store certificates and tickets. (These are saved there automatically with owner-read enabled and other permissions disabled.)
-* usually very small and should not be used to store data files or for code development
-* files on these volumes are not backed up
+- physically inside the computer node you are remotely accessing
+- mounted on the machine through the motherboard (not over network)
+- used as temporary storage for infrastructure services (e.g. /var, /tmp,)
+- can be used to store certificates and tickets. (These are saved there automatically with owner-read enabled and other permissions disabled.)
+- usually very small and should not be used to store data files or for code development
+- files on these volumes are not backed up
 
 ### Network Attached Storage (NAS) 
-NAS elements behave similarly to a locally mounted volume.
-* functions similar to services such as Dropbox or OneDrive
-* fast and stable POSIX access to these volumes
-* volumes available only on a limited number of computers or servers
-* not available on grid computing (FermiGrid, Open Science Grid, WLCG, HPC, etc.)
-#### At Fermilab
-* /exp/dune/app/users/....<yourdir> has periodic snapshots in /exp/dune/app/....<yourdir>/.snap, but /exp/dune/data does NOT
-* easy to share files with colleagues using /exp/dune/data and /exp/dune/app
-* See the [Ceph](https://fifewiki.fnal.gov/wiki/Ceph) documentation for details on those systems.
-#### At CERN
-At CERN the analog is EOS
-See [EOS](https://cern.service-now.com/service-portal?id=kb_article&n=KB0001998) for information about using EOS
 
+NAS elements behave similarly to a locally mounted volume.
+
+- functions similar to services such as Dropbox or OneDrive
+- fast and stable POSIX access to these volumes
+- volumes available only on a limited number of computers or servers
+- not available on grid computing (FermiGrid, Open Science Grid, WLCG, HPC, etc.)
+
+#### At Fermilab
+- `/exp/dune/app/users/....<yourdir>` has periodic snapshots in `/exp/dune/app/....<yourdir>/.snap`, but `/exp/dune/data` does NOT
+- easy to share files with colleagues using `/exp/dune/data` and `/exp/dune/app`
+- See the [Ceph](https://fifewiki.fnal.gov/wiki/Ceph) documentation for details on those systems.
+
+#### At CERN
+At CERN the analog is EOS. 
+See [EOS](https://cern.service-now.com/service-portal?id=kb_article&n=KB0001998) for information about using EOS.
 
 ### Grid-accessible storage volumes - dCache
 
@@ -192,14 +196,17 @@ In DUNE the most common use of this volume is for writing output from grid batch
 #### Tape-backed dCache
 Tape-backed disk based storage areas that have their contents mirrored to permanent storage on CTA tape.  
 
-Files are not available for immediate read on disk, but needs to be 'staged' from tape first ([see video of a tape storage robot](https://www.youtube.com/watch?v=kiNWOhl00Ao)).
+Files are not available for immediate read on disk, but needs to be 'staged' from tape first 
+([see video of a tape storage robot](https://www.youtube.com/watch?v=kiNWOhl00Ao)).
 
 <!-- **Resilient dCache**: NOTE: DIRECT USAGE is being phased out and if the Rapid Code Distribution function in POMS/jobsub does not work for you, consult with the FIFE team for a solution (handles custom user code for their grid jobs, often in the form of a tarball. Inappropriate to store any other files here (NO DATA OR NTUPLES)). -->
 
 #### Rucio Storage Elements
  Rucio Storage Elements (or RSEs) are storage elements provided by collaborating institutions for official DUNE datasets.  Data stored in DUNE RSE's must be fully cataloged in the [metacat][metacat] catalog and is managed by the DUNE data management team. This is where you find the official data samples.
 
- See the [data management]({{ site.baseurl }}/03-data-management) lesson for much more information about using the `rucio` system to find official data.
+FIXME: datamanagement link repair
+
+ See the [data management](03-data-management.md) lesson for much more information about using the `rucio` system to find official data.
 
 <!--
 > ## Reminder - When reading from dcache always use the xroot root: syntax, not direct /pnfs
