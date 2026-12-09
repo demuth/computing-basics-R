@@ -98,33 +98,41 @@ Each has its own advantages and limitations, and knowing which one to use when i
 
 **What is immutable?** A file that is immutable means that once it is written to the volume it cannot be modified. It can only be read, moved, or deleted. This property is in general a restriction imposed by the storage volume on which the file is stored. Not a good choice for code or other files you want to change.  
 
-## Interactive storage volumes - mounted on dunegpvmXX.fnal.gov or lxplus.cern.ch
+## Interactive storage volumes mounted on dunegpvmXX.fnal.gov or lxplus.cern.ch
 
 ### Your home area 
 Your home area is similar to the user's local hard drive but network mounted
-* access speed to the volume very high, on top of full POSIX access
-* network volumes are NOT safe to store certificates and tickets
-* important: users have a single home area at FNAL used for all experiments 
-* not accessible from grid worker nodes
-* not for code development (home area is 5 GB)
+
+- access speed to the volume very high, on top of full POSIX access
+- network volumes are NOT safe to store certificates and tickets
+- important: users have a single home area at FNAL used for all experiments 
+- not accessible from grid worker nodes
+- not for code development (home area is 5 GB)
 
 #### at Fermilab
-* you need a valid Kerberos ticket in order to access files in your Home area
-* periodic snapshots are taken so you can recover deleted files. (/nashome/.snapshot) 
-* permissions are set so your collaborators cannot see files in your home area
+- you need a valid Kerberos ticket in order to access files in your Home area
+- periodic snapshots are taken so you can recover deleted files. (/nashome/.snapshot) 
+- permissions are set so your collaborators cannot see files in your home area
 
 #### at CERN
-* CERN uses AFS for your home area
-* [AFS info from CERN](https://twiki.cern.ch/twiki/bin/view/Main/HowtoUseLxplus)
+- CERN uses AFS for your home area
+- [AFS info from CERN](https://twiki.cern.ch/twiki/bin/view/Main/HowtoUseLxplus)
 
-
+<!--
 > ## Note: your home area is small and private
 > You want to use your home area for things that only you should see.  If you want to share files with collaborators you need to put them in the /app/ or /data/ areas described below. 
 {: .callout}
+-->
+::: callout
 
+## Note: your home area is small and private
+
+You want to use your home area for things that only you should see.  
+If you want to share files with collaborators you need to put them in the /app/ or /data/ areas described below. 
+
+:::
 
 <!-- FIXME - notes on caches for VNC/VScode PIP -->
-
 
 ### Locally mounted volumes
 local volumes are physical disks, mounted directly on the computer
@@ -193,12 +201,28 @@ Files are not available for immediate read on disk, but needs to be 'staged' fro
 
  See the [data management]({{ site.baseurl }}/03-data-management) lesson for much more information about using the `rucio` system to find official data.
 
+<!--
 > ## Reminder - When reading from dcache always use the xroot root: syntax, not direct /pnfs
 > The Fermilab dcache areas have NFS mounts.  These are for your convenience, they allow you to look at the directory structure and, for example, remove files.  However, NFS access is slow, inconsistent, and can hang the machine if I/O heavy processes use it.  Always use the `xroot root://<site>` ... when reading/accessing files instead of `/pnfs/` directly.  Once you have your dune environment set up the `pnfs2xrootd` command can do the conversion to `root:` format for you (only for files at FNAL for now). 
 {: .callout} 
+-->
+
+::: callout
+
+## Reminder - When reading from dcache always use the xroot root: syntax, not direct /pnfs
+
+The Fermilab dcache areas have NFS mounts.  These are for your convenience, they allow you to look at the directory structure and, 
+for example, remove files.  However, NFS access is slow, inconsistent, and can hang the machine if I/O heavy processes use it.  
+Always use the `xroot root://<site>` ... when reading/accessing files instead of `/pnfs/` directly.  
+Once you have your dune environment set up the `pnfs2xrootd` command can do the conversion to `root:` format for 
+you (only for files at FNAL for now). 
+
+:::
 
 ### CVMFS
 CVMFS is the  CERN Virtual Machine File System is a centrally managed storage area that is distributed over the network, and utilized to distribute common software and a limited set of reference files. CVMFS is mounted over the network, and can be utilized on grid nodes, interactive nodes, and personal desktops/laptops. It is read only, and the most common source for centrally maintained versions of experiment software libraries/executables. CVMFS is mounted at `/cvmfs/` and access is POSIX-like, but read only.  
+
+FIXME> 02.3-cvmfs link repair
 
 See [CVMFS]({{ site.baseurl }}/02.3-cvmfs) for more information.
 
@@ -274,6 +298,8 @@ Full documentation: [Understanding Storage Volumes](https://cdcvs.fnal.gov/redmi
 |-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 
 
+FIXME> alt tag figure and image attribute repair
+
 ![Storage Picture](../learners/fig/Storage2026.png){alt='Storage diagram from 2026'}{: .image-with-shadow }
 
 ## Monitoring and Usage
@@ -286,10 +312,23 @@ And to see the total volume usage at Rucio Storage Elements around the world:
 
 **Resource** [DUNE Rucio Storage](https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/70a0baa0-8a3b-11ef-9dc8-5d2d451cf204?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-1d,to:now))&_a=(description:'',filters:!(),fullScreenMode:!f,options:(hidePanelTitles:!f,useMargins:!t),query:(language:kuery,query:''),timeRestore:!t,title:'Rucio%20Overview',viewMode:view))
 
-
+<!--
 > ## Note - do not blindly copy files from personal machines to DUNE systems.
 > You may have files on your personal machine that contain personal information, licensed software or (god forbid) malware or pornography.  Do not transfer any files from your personal machine to DUNE machines unless they are directly related to work on DUNE.  You must be fully aware of any file's contents. We have seen it all and we do not want to. 
 {: .callout} 
+-->
+
+::: callout
+
+## Note - do not blindly copy files from personal machines to DUNE systems.
+
+You may have files on your personal machine that contain personal information, licensed software or (god forbid) malware or pornography.  
+Do not transfer any files from your personal machine to DUNE machines unless they are directly related to work on DUNE.  
+You must be fully aware of any file's contents. 
+We have seen it all and we do not want to. 
+
+:::
+
 
 ### The df command
 
@@ -345,11 +384,11 @@ Do the standard [al9 setup]({{ site.baseurl }}/al9_setup)
 
 
 once you are set up 
-~~~
+
+```bash
 export IFDH_TOKEN_ENABLE=1 # only need to do this once
 ifdh cp root://fndcadoor.fnal.gov:1094/pnfs/fnal.gov/usr/dune/tape_backed/dunepro/physics/full-reconstructed/2023/mc/out1/MC_Winter2023_RITM1592444_reReco/54/05/35/65/NNBarAtm_hA_BR_dune10kt_1x2x6_54053565_607_20220331T192335Z_gen_g4_detsim_reco_65751406_0_20230125T150414Z_reReco.root /dev/null
-~~~
-{: .language-bash}
+```
 
 This should go quickly as you are not actually writing the file. 
 
@@ -403,10 +442,9 @@ XRootD is most suitable for read-only data access.
 
 Issue the following command. Please look at the input and output of the command, and recognize that this is a listing of /pnfs/dune/scratch/users/${USER}/DUNE_tutorial_2026 Try and understand how the translation between a NFS path and an xrootd URI could be done by hand if you needed to do so.
 
-~~~
+```bash
 xrdfs root://fndcadoor.fnal.gov:1094/ ls /pnfs/fnal.gov/usr/dune/scratch/users/${USER}/
-~~~
-{: .language-bash}
+```
 
 Note that you use the xrootd_urls to stream remote data. 
 
@@ -426,14 +464,15 @@ thefile = ROOT.TFile.Open(<xrootd_uri>)
 
 You can even use it with larsoft
 
-~~~
+```bash
 lar -c my.fcl <xrootd_uri>
-~~~
-{: .language-bash}
+```
 
 ### What is the right xroot path - URI - for a file?
 
 #### Use metacat/rucio to find a file replica
+
+FIXME> side baseurl 03-data-management link repair
 
 (This is the next [episode]({{ site.baseurl }}/03-data-management)). It describes tools to find files globally that return the URI. 
 
@@ -444,36 +483,47 @@ If a file is in `/pnfs/dune/tape_backed/dunepro/protodune-sp/reco-recalibrated/2
 
 the command 
 
-~~~
+```bash
 pnfs2xrootd /pnfs/dune/tape_backed/dunepro/protodune-sp/reco-recalibrated/2021/detector/physics/PDSPProd4/00/00/51/41/np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root
-~~~
-{: .language-bash}
+```
 
 
 will return the correct xrootd URI: 
+
+FIXME> .output block repair
 
 ~~~
 root://fndcadoor.fnal.gov:1094//pnfs/fnal.gov/usr/dune/tape_backed/dunepro/protodune-sp/reco-recalibrated/2021/detector/physics/PDSPProd4/00/00/51/41/np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root
 ~~~
 {: .output}
 
+<!--
 > ## Note - if you don't have pnfs2xrootd on your system 
 > pnfs2xrootd is not native in al9 yet so you need to copy it over.
 > Copy [this file]({{ site.baseurl}}/pnfs2xrootd) to your local area, make it executable and use it instead.
 {: .callout}
+-->
+
+::: callout
+
+## Note - if you don't have pnfs2xrootd on your system 
+
+pnfs2xrootd is not native in al9 yet so you need to copy it over.
+Copy [this file]({{ site.baseurl}}/pnfs2xrootd) to your local area, make it executable and use it instead.
+
+:::
 
 you can then 
 
-~~~ 
+```bash 
 root -l <that long root: path>
-~~~ 
-{: .language-bash}
+```
 
 to open the root file.  
 
 This even works if the file is in Europe - which you cannot do with a direct /pnfs! (NOTE! when using tokens, if root:// doesn't work, try roots:// this doesn't work with the root command yet but it will shortly.)
 
-~~~
+```bash
 #Need to setup root executable in the environment first...
     # SL7commented out
     #export DUNELAR_VERSION=v10_22_00d01
@@ -489,17 +539,19 @@ This even works if the file is in Europe - which you cannot do with a direct /pn
 spack env activate dune-prototype
 justin time  # this will ask you to authenticate via web browser
 justin get-token # this actually gets you a token
-~~~
-{: .language-bash}
+```
 
-~~~
+```bash
 {% include examplerootfile.md %}
-~~~
-{: .language-bash}
+```
 
 <!-- FIXME update the root version  -->
 
+FIXME> 03-data-management link repair
+
 See the next episode on [data management]({{ site.baseurl }}/03-data-management) for instructions on finding files worldwide. 
+
+FIXME> callout block repair
 
 > ## Note Files in /tape_backed/ may not be immediately accessible, those in /persistent/ and /scratch/ are. 
 {: .callout}
@@ -526,6 +578,7 @@ See the next episode on [data management]({{ site.baseurl }}/03-data-management)
 {: .challenge}
 
 
+FIXME> Quiz block repair
 
 ## Quiz
 
@@ -599,10 +652,12 @@ See the next episode on [data management]({{ site.baseurl }}/03-data-management)
 
 ## Useful links to bookmark
 
-* [ifdh commands (redmine)](https://github.com/fnal-fife/ifdhc/wiki/Ifdh-commands)
-* [Understanding storage volumes (redmine)](https://github.com/fnal-fife/ifdhc/wiki/Ifdh-commands)
+- [ifdh commands (redmine)](https://github.com/fnal-fife/ifdhc/wiki/Ifdh-commands)
+- [Understanding storage volumes (redmine)](https://github.com/fnal-fife/ifdhc/wiki/Ifdh-commands)
 <!-- * How DUNE storage works: [pdf](https://dune-data.fnal.gov/tutorial/howitworks.pdf) -->
 
 ---
+
+FIXME> include links repair
 
 {%include links.md%} 
