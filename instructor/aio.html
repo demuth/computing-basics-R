@@ -373,7 +373,7 @@
         
 <section id="aio-01-introduction"><p>Content from <a href="01-introduction.html">Online Tutorial Welcome and Introduction</a></p>
 <hr>
-<p>Last updated on 2026-12-08 |
+<p>Last updated on 2026-12-09 |
 
         <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/01-introduction.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 5 minutes</p>
@@ -574,7 +574,7 @@ on extras to get a pulldown menu of useful items.</p>
 -->
 </section></section><section id="aio-02-storage-spaces"><p>Content from <a href="02-storage-spaces.html">Storage Spaces (2026)</a></p>
 <hr>
-<p>Last updated on 2026-12-08 |
+<p>Last updated on 2026-12-09 |
 
         <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/02-storage-spaces.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 45 minutes</p>
@@ -699,19 +699,24 @@ that once it is written to the volume it cannot be modified. It can only
 be read, moved, or deleted. This property is in general a restriction
 imposed by the storage volume on which the file is stored. Not a good
 choice for code or other files you want to change.</p>
-</section><section><h2 class="section-heading" id="interactive-storage-volumes---mounted-on-dunegpvmxx-fnal-gov-or-lxplus-cern-ch">Interactive storage volumes - mounted on dunegpvmXX.fnal.gov or
-lxplus.cern.ch<a class="anchor" aria-label="anchor" href="#interactive-storage-volumes---mounted-on-dunegpvmxx-fnal-gov-or-lxplus-cern-ch"></a>
+</section><section><h2 class="section-heading" id="interactive-storage-volumes-mounted-on-dunegpvmxx-fnal-gov-or-lxplus-cern-ch">Interactive storage volumes mounted on dunegpvmXX.fnal.gov or
+lxplus.cern.ch<a class="anchor" aria-label="anchor" href="#interactive-storage-volumes-mounted-on-dunegpvmxx-fnal-gov-or-lxplus-cern-ch"></a>
 </h2>
 <hr class="half-width">
 <div class="section level3">
 <h3 id="your-home-area">Your home area<a class="anchor" aria-label="anchor" href="#your-home-area"></a>
 </h3>
 <p>Your home area is similar to the user’s local hard drive but network
-mounted * access speed to the volume very high, on top of full POSIX
-access * network volumes are NOT safe to store certificates and tickets
-* important: users have a single home area at FNAL used for all
-experiments * not accessible from grid worker nodes * not for code
-development (home area is 5 GB)</p>
+mounted</p>
+<ul>
+<li>access speed to the volume very high, on top of full POSIX
+access</li>
+<li>network volumes are NOT safe to store certificates and tickets</li>
+<li>important: users have a single home area at FNAL used for all
+experiments</li>
+<li>not accessible from grid worker nodes</li>
+<li>not for code development (home area is 5 GB)</li>
+</ul>
 <div class="section level4">
 <h4 id="at-fermilab">at Fermilab<a class="anchor" aria-label="anchor" href="#at-fermilab"></a>
 </h4>
@@ -732,13 +737,25 @@ home area</li>
 <li><a href="https://twiki.cern.ch/twiki/bin/view/Main/HowtoUseLxplus" class="external-link">AFS info
 from CERN</a></li>
 </ul>
-<blockquote>
-<h2 id="note-your-home-area-is-small-and-private">Note: your home area
-is small and private</h2>
-<p>You want to use your home area for things that only you should see.
+<!--
+> ## Note: your home area is small and private
+> You want to use your home area for things that only you should see.  If you want to share files with collaborators you need to put them in the /app/ or /data/ areas described below.
+{: .callout}
+--><div id="note-your-home-area-is-small-and-private" class="callout">
+<div class="callout-square">
+<i class="callout-icon" data-feather="bell"></i>
+</div>
+<span class="callout-header">Callout</span>
+<div id="note-your-home-area-is-small-and-private" class="callout-inner">
+<h3 class="callout-title">Note: your home area is small and private</h3>
+<div class="callout-content">
+<p>You want to use your home area for things that only you should
+see.<br>
 If you want to share files with collaborators you need to put them in
-the /app/ or /data/ areas described below. {: .callout}</p>
-</blockquote>
+the /app/ or /data/ areas described below.</p>
+</div>
+</div>
+</div>
 <!-- FIXME - notes on caches for VNC/VScode PIP -->
 </div>
 </div>
@@ -845,20 +862,32 @@ official data samples.</p>
 <p>See the <a href="../%7B%7B%20site.baseurl%20%7D%7D/03-data-management">data
 management</a> lesson for much more information about using the
 <code>rucio</code> system to find official data.</p>
-<blockquote>
-<h2 id="reminder---when-reading-from-dcache-always-use-the-xroot-root-syntax-not-direct-pnfs">Reminder
-- When reading from dcache always use the xroot root: syntax, not direct
-/pnfs</h2>
+<!--
+> ## Reminder - When reading from dcache always use the xroot root: syntax, not direct /pnfs
+> The Fermilab dcache areas have NFS mounts.  These are for your convenience, they allow you to look at the directory structure and, for example, remove files.  However, NFS access is slow, inconsistent, and can hang the machine if I/O heavy processes use it.  Always use the `xroot root://<site>` ... when reading/accessing files instead of `/pnfs/` directly.  Once you have your dune environment set up the `pnfs2xrootd` command can do the conversion to `root:` format for you (only for files at FNAL for now).
+{: .callout}
+-->
+<div id="reminder---when-reading-from-dcache-always-use-the-xroot-root-syntax-not-direct-pnfs" class="callout">
+<div class="callout-square">
+<i class="callout-icon" data-feather="bell"></i>
+</div>
+<span class="callout-header">Callout</span>
+<div id="reminder---when-reading-from-dcache-always-use-the-xroot-root-syntax-not-direct-pnfs" class="callout-inner">
+<h3 class="callout-title">Reminder - When reading from dcache always use
+the xroot root: syntax, not direct /pnfs</h3>
+<div class="callout-content">
 <p>The Fermilab dcache areas have NFS mounts. These are for your
 convenience, they allow you to look at the directory structure and, for
 example, remove files. However, NFS access is slow, inconsistent, and
-can hang the machine if I/O heavy processes use it. Always use the
-<code>xroot root://&lt;site&gt;</code> … when reading/accessing files
-instead of <code>/pnfs/</code> directly. Once you have your dune
-environment set up the <code>pnfs2xrootd</code> command can do the
-conversion to <code>root:</code> format for you (only for files at FNAL
-for now). {: .callout}</p>
-</blockquote>
+can hang the machine if I/O heavy processes use it.<br>
+Always use the <code>xroot root://&lt;site&gt;</code> … when
+reading/accessing files instead of <code>/pnfs/</code> directly.<br>
+Once you have your dune environment set up the <code>pnfs2xrootd</code>
+command can do the conversion to <code>root:</code> format for you (only
+for files at FNAL for now).</p>
+</div>
+</div>
+</div>
 </div>
 </div>
 <div class="section level3">
@@ -872,6 +901,7 @@ interactive nodes, and personal desktops/laptops. It is read only, and
 the most common source for centrally maintained versions of experiment
 software libraries/executables. CVMFS is mounted at <code>/cvmfs/</code>
 and access is POSIX-like, but read only.</p>
+<p>FIXME&gt; 02.3-cvmfs link repair</p>
 <p>See <a href="../%7B%7B%20site.baseurl%20%7D%7D/02.3-cvmfs">CVMFS</a> for
 more information.</p>
 <blockquote>
@@ -936,6 +966,7 @@ Long-term archive | /pnfs/dune/… | Yes |
 Centrally Managed by DUNE | Yes | Each file has retention policy |
 Official DUNE Data samples | use rucio/justIN to access| Yes |
 |————-+——————+———-+————-+—————-+————+————–+———–|</p>
+<p>FIXME&gt; alt tag figure and image attribute repair</p>
 <p><img src="../fig/Storage2026.png" alt="Storage diagram from 2026" class="figure">{:
 .image-with-shadow }</p>
 </section><section><h2 class="section-heading" id="monitoring-and-usage">Monitoring and Usage<a class="anchor" aria-label="anchor" href="#monitoring-and-usage"></a>
@@ -950,16 +981,30 @@ the world:</p>
 <!-- FIXME - make a table of how to check quotas -->
 <p><strong>Resource</strong> <a href="https://dune-os.monitoring.edi.scotgrid.ac.uk/app/dashboards#/view/70a0baa0-8a3b-11ef-9dc8-5d2d451cf204?_g=(filters:!(),refreshInterval:(pause:!t,value:0),time:(from:now-1d,to:now))&amp;_a=(description:'',filters:!(),fullScreenMode:!f,options:(hidePanelTitles:!f,useMargins:!t),query:(language:kuery,query:''),timeRestore:!t,title:'Rucio%20Overview',viewMode:view)" class="external-link">DUNE
 Rucio Storage</a></p>
-<blockquote>
-<h2 id="note---do-not-blindly-copy-files-from-personal-machines-to-dune-systems.">Note
-- do not blindly copy files from personal machines to DUNE systems.</h2>
+<!--
+> ## Note - do not blindly copy files from personal machines to DUNE systems.
+> You may have files on your personal machine that contain personal information, licensed software or (god forbid) malware or pornography.  Do not transfer any files from your personal machine to DUNE machines unless they are directly related to work on DUNE.  You must be fully aware of any file's contents. We have seen it all and we do not want to.
+{: .callout}
+-->
+<div id="note---do-not-blindly-copy-files-from-personal-machines-to-dune-systems." class="callout">
+<div class="callout-square">
+<i class="callout-icon" data-feather="bell"></i>
+</div>
+<span class="callout-header">Callout</span>
+<div id="note---do-not-blindly-copy-files-from-personal-machines-to-dune-systems." class="callout-inner">
+<h3 class="callout-title">Note - do not blindly copy files from personal
+machines to DUNE systems.</h3>
+<div class="callout-content">
 <p>You may have files on your personal machine that contain personal
-information, licensed software or (god forbid) malware or pornography.
+information, licensed software or (god forbid) malware or
+pornography.<br>
 Do not transfer any files from your personal machine to DUNE machines
-unless they are directly related to work on DUNE. You must be fully
-aware of any file’s contents. We have seen it all and we do not want to.
-{: .callout}</p>
-</blockquote>
+unless they are directly related to work on DUNE.<br>
+You must be fully aware of any file’s contents. We have seen it all and
+we do not want to.</p>
+</div>
+</div>
+</div>
 <div class="section level3">
 <h3 id="the-df-command">The df command<a class="anchor" aria-label="anchor" href="#the-df-command"></a>
 </h3>
@@ -1017,10 +1062,13 @@ files at Fermilab. If you just want to read files, the
 <p>Here is an example of copying a file. Refer to the <a href="../%7B%7B%20site.baseurl%20%7D%7D/setup.html">Mission Setup</a> for
 the setups.</p>
 <p>Do the standard <a href="../%7B%7B%20site.baseurl%20%7D%7D/al9_setup">al9 setup</a></p>
-<p>once you are set up <sub></sub>~ export IFDH_TOKEN_ENABLE=1 # only
-need to do this once ifdh cp
-root://fndcadoor.fnal.gov:1094/pnfs/fnal.gov/usr/dune/tape_backed/dunepro/physics/full-reconstructed/2023/mc/out1/MC_Winter2023_RITM1592444_reReco/54/05/35/65/NNBarAtm_hA_BR_dune10kt_1x2x6_54053565_607_20220331T192335Z_gen_g4_detsim_reco_65751406_0_20230125T150414Z_reReco.root
-/dev/null <sub></sub>~ {: .language-bash}</p>
+<p>once you are set up</p>
+<div class="codewrapper sourceCode" id="cb4">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" tabindex="-1" aria-label="code-block-4-1"></a><span class="bu">export</span> <span class="va">IFDH_TOKEN_ENABLE</span><span class="op">=</span>1 <span class="co"># only need to do this once</span></span>
+<span id="cb4-2"><a href="#cb4-2" tabindex="-1" aria-label="code-block-4-2"></a><span class="ex">ifdh</span> cp root://fndcadoor.fnal.gov:1094/pnfs/fnal.gov/usr/dune/tape_backed/dunepro/physics/full-reconstructed/2023/mc/out1/MC_Winter2023_RITM1592444_reReco/54/05/35/65/NNBarAtm_hA_BR_dune10kt_1x2x6_54053565_607_20220331T192335Z_gen_g4_detsim_reco_65751406_0_20230125T150414Z_reReco.root /dev/null</span></code></pre>
+</div>
 <p>This should go quickly as you are not actually writing the file.</p>
 <!-- FIXME - make certain we have a valid file -->
 <p>Note, if the destination for an <code>ifdh cp</code> command is a
@@ -1084,8 +1132,11 @@ the command, and recognize that this is a listing of
 /pnfs/dune/scratch/users/${USER}/DUNE_tutorial_2026 Try and understand
 how the translation between a NFS path and an xrootd URI could be done
 by hand if you needed to do so.</p>
-<pre><code>xrdfs root://fndcadoor.fnal.gov:1094/ ls /pnfs/fnal.gov/usr/dune/scratch/users/${USER}/</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb6">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" tabindex="-1" aria-label="code-block-6-1"></a><span class="ex">xrdfs</span> root://fndcadoor.fnal.gov:1094/ ls /pnfs/fnal.gov/usr/dune/scratch/users/<span class="va">${USER}</span>/</span></code></pre>
+</div>
 <p>Note that you use the xrootd_urls to stream remote data.</p>
 <p>It can be implemented in standalone C++ as</p>
 <pre><code>TFile * thefile = TFile::Open(&lt;xrootd_uri&gt;)</code></pre>
@@ -1094,8 +1145,11 @@ by hand if you needed to do so.</p>
 <pre><code>thefile = ROOT.TFile.Open(&lt;xrootd_uri&gt;)</code></pre>
 <p>{: .language-python}</p>
 <p>You can even use it with larsoft</p>
-<pre><code>lar -c my.fcl &lt;xrootd_uri&gt;</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb9">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" tabindex="-1" aria-label="code-block-9-1"></a><span class="ex">lar</span> <span class="at">-c</span> my.fcl <span class="op">&lt;</span>xrootd_uri<span class="op">&gt;</span></span></code></pre>
+</div>
 </div>
 </div>
 <div class="section level3">
@@ -1104,6 +1158,7 @@ by hand if you needed to do so.</p>
 <div class="section level4">
 <h4 id="use-metacatrucio-to-find-a-file-replica">Use metacat/rucio to find a file replica<a class="anchor" aria-label="anchor" href="#use-metacatrucio-to-find-a-file-replica"></a>
 </h4>
+<p>FIXME&gt; side baseurl 03-data-management link repair</p>
 <p>(This is the next <a href="../%7B%7B%20site.baseurl%20%7D%7D/03-data-management">episode</a>).
 It describes tools to find files globally that return the URI.</p>
 </div>
@@ -1113,47 +1168,76 @@ It describes tools to find files globally that return the URI.</p>
 <p>If a file is in
 <code>/pnfs/dune/tape_backed/dunepro/protodune-sp/reco-recalibrated/2021/detector/physics/PDSPProd4/00/00/51/41/\' 'np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root</code></p>
 <p>the command</p>
-<pre><code><span><span class="va">pnfs2xrootd</span> <span class="op">/</span><span class="va">pnfs</span><span class="op">/</span><span class="va">dune</span><span class="op">/</span><span class="va">tape_backed</span><span class="op">/</span><span class="va">dunepro</span><span class="op">/</span><span class="va">protodune</span><span class="op">-</span><span class="va">sp</span><span class="op">/</span><span class="va">reco</span><span class="op">-</span><span class="va">recalibrated</span><span class="op">/</span><span class="fl">2021</span><span class="op">/</span><span class="va">detector</span><span class="op">/</span><span class="va">physics</span><span class="op">/</span><span class="va">PDSPProd4</span><span class="op">/</span><span class="fl">00</span><span class="op">/</span><span class="fl">00</span><span class="op">/</span><span class="fl">51</span><span class="op">/</span><span class="fl">41</span><span class="op">/</span><span class="va">np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root</span></span></code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb10">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" tabindex="-1" aria-label="code-block-10-1"></a><span class="ex">pnfs2xrootd</span> /pnfs/dune/tape_backed/dunepro/protodune-sp/reco-recalibrated/2021/detector/physics/PDSPProd4/00/00/51/41/np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root</span></code></pre>
+</div>
 <p>will return the correct xrootd URI:</p>
+<p>FIXME&gt; .output block repair</p>
 <pre><code>root://fndcadoor.fnal.gov:1094//pnfs/fnal.gov/usr/dune/tape_backed/dunepro/protodune-sp/reco-recalibrated/2021/detector/physics/PDSPProd4/00/00/51/41/np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root</code></pre>
 <p>{: .output}</p>
-<blockquote>
-<h2 id="note---if-you-dont-have-pnfs2xrootd-on-your-system">Note - if
-you don’t have pnfs2xrootd on your system</h2>
+<!--
+> ## Note - if you don't have pnfs2xrootd on your system
+> pnfs2xrootd is not native in al9 yet so you need to copy it over.
+> Copy [this file]({{ site.baseurl}}/pnfs2xrootd) to your local area, make it executable and use it instead.
+{: .callout}
+-->
+<div id="note---if-you-dont-have-pnfs2xrootd-on-your-system" class="callout">
+<div class="callout-square">
+<i class="callout-icon" data-feather="bell"></i>
+</div>
+<span class="callout-header">Callout</span>
+<div id="note---if-you-dont-have-pnfs2xrootd-on-your-system" class="callout-inner">
+<h3 class="callout-title">Note - if you don’t have pnfs2xrootd on your
+system</h3>
+<div class="callout-content">
 <p>pnfs2xrootd is not native in al9 yet so you need to copy it over.
 Copy <a href="../%7B%7B%20site.baseurl%7D%7D/pnfs2xrootd">this file</a> to
-your local area, make it executable and use it instead. {: .callout}</p>
-</blockquote>
+your local area, make it executable and use it instead.</p>
+</div>
+</div>
+</div>
 <p>you can then</p>
-<pre><code>root -l &lt;that long root: path&gt;</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb12">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" tabindex="-1" aria-label="code-block-12-1"></a><span class="ex">root</span> <span class="at">-l</span> <span class="op">&lt;</span>that long root: path<span class="op">&gt;</span></span></code></pre>
+</div>
 <p>to open the root file.</p>
 <p>This even works if the file is in Europe - which you cannot do with a
 direct /pnfs! (NOTE! when using tokens, if root:// doesn’t work, try
 roots:// this doesn’t work with the root command yet but it will
 shortly.)</p>
-<pre><code>#Need to setup root executable in the environment first...
-    # SL7commented out
-    #export DUNELAR_VERSION=v10_22_00d01
-    #export DUNELAR_QUALIFIER=e26:prof
-    #export UPS_OVERRIDE="-H Linux64bit+3.10-2.17"
-    #source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
-    #setup dunesw $DUNELAR_VERSION -q $DUNELAR_QUALIFIER
-    #setup justin # use justin to get appropriate tokens
-
-# now do AL9
-
-. /cvmfs/dune.opensciencegrid.org/spack/setup-env.sh
-spack env activate dune-prototype
-justin time  # this will ask you to authenticate via web browser
-justin get-token # this actually gets you a token</code></pre>
-<p>{: .language-bash}</p>
-<pre><code>{% include examplerootfile.md %}</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb13">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" tabindex="-1" aria-label="code-block-13-1"></a><span class="co">#Need to setup root executable in the environment first...</span></span>
+<span id="cb13-2"><a href="#cb13-2" tabindex="-1" aria-label="code-block-13-2"></a>    <span class="co"># SL7commented out</span></span>
+<span id="cb13-3"><a href="#cb13-3" tabindex="-1" aria-label="code-block-13-3"></a>    <span class="co">#export DUNELAR_VERSION=v10_22_00d01</span></span>
+<span id="cb13-4"><a href="#cb13-4" tabindex="-1" aria-label="code-block-13-4"></a>    <span class="co">#export DUNELAR_QUALIFIER=e26:prof</span></span>
+<span id="cb13-5"><a href="#cb13-5" tabindex="-1" aria-label="code-block-13-5"></a>    <span class="co">#export UPS_OVERRIDE="-H Linux64bit+3.10-2.17"</span></span>
+<span id="cb13-6"><a href="#cb13-6" tabindex="-1" aria-label="code-block-13-6"></a>    <span class="co">#source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh</span></span>
+<span id="cb13-7"><a href="#cb13-7" tabindex="-1" aria-label="code-block-13-7"></a>    <span class="co">#setup dunesw $DUNELAR_VERSION -q $DUNELAR_QUALIFIER</span></span>
+<span id="cb13-8"><a href="#cb13-8" tabindex="-1" aria-label="code-block-13-8"></a>    <span class="co">#setup justin # use justin to get appropriate tokens</span></span>
+<span id="cb13-9"><a href="#cb13-9" tabindex="-1" aria-label="code-block-13-9"></a></span>
+<span id="cb13-10"><a href="#cb13-10" tabindex="-1" aria-label="code-block-13-10"></a><span class="co"># now do AL9</span></span>
+<span id="cb13-11"><a href="#cb13-11" tabindex="-1" aria-label="code-block-13-11"></a></span>
+<span id="cb13-12"><a href="#cb13-12" tabindex="-1" aria-label="code-block-13-12"></a><span class="bu">.</span> /cvmfs/dune.opensciencegrid.org/spack/setup-env.sh</span>
+<span id="cb13-13"><a href="#cb13-13" tabindex="-1" aria-label="code-block-13-13"></a><span class="ex">spack</span> env activate dune-prototype</span>
+<span id="cb13-14"><a href="#cb13-14" tabindex="-1" aria-label="code-block-13-14"></a><span class="ex">justin</span> time  <span class="co"># this will ask you to authenticate via web browser</span></span>
+<span id="cb13-15"><a href="#cb13-15" tabindex="-1" aria-label="code-block-13-15"></a><span class="ex">justin</span> get-token <span class="co"># this actually gets you a token</span></span></code></pre>
+</div>
+<div class="codewrapper sourceCode" id="cb14">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" tabindex="-1" aria-label="code-block-14-1"></a><span class="ex">{%</span> include examplerootfile.md %}</span></code></pre>
+</div>
 <!-- FIXME update the root version  -->
+<p>FIXME&gt; 03-data-management link repair</p>
 <p>See the next episode on <a href="../%7B%7B%20site.baseurl%20%7D%7D/03-data-management">data
 management</a> for instructions on finding files worldwide.</p>
+<p>FIXME&gt; callout block repair</p>
 <blockquote>
 <h2 id="note-files-in-tape_backed-may-not-be-immediately-accessible-those-in-persistent-and-scratch-are.">Note
 Files in /tape_backed/ may not be immediately accessible, those in
@@ -1172,6 +1256,7 @@ ONLINE <sub></sub>~ {: .output} if it is only on tape you get
 command doesn’t always work on SL7 so use an AL9 window) {:
 .challenge}</xrootpath></p>
 </blockquote>
+<p>FIXME&gt; Quiz block repair</p>
 </div>
 </div>
 </section><section><h2 class="section-heading" id="quiz">Quiz<a class="anchor" aria-label="anchor" href="#quiz"></a>
@@ -1293,10 +1378,11 @@ storage volumes (redmine)</a>
 </li>
 </ul>
 <hr>
+<p>FIXME&gt; include links repair</p>
 <p>{%include links.md%}</p>
 </section></section><section id="aio-03-data-management"><p>Content from <a href="03-data-management.html">Data Management (2025 updated for metacat/justIN/rucio)</a></p>
 <hr>
-<p>Last updated on 2026-12-08 |
+<p>Last updated on 2026-12-09 |
 
         <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/03-data-management.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 45 minutes</p>
@@ -2037,7 +2123,7 @@ files in CVMFS</a>
 <p>{%include links.md%}</p>
 </section></section><section id="aio-04-vnc-dunegpvms"><p>Content from <a href="04-vnc-dunegpvms.html">Accessing DUNE gpvms with VNC</a></p>
 <hr>
-<p>Last updated on 2026-12-08 |
+<p>Last updated on 2026-12-09 |
 
         <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/04-vnc-dunegpvms.Rmd" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 22 minutes</p>
@@ -2087,10 +2173,10 @@ dunegpvms?</li>
 <div class="codewrapper">
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="output" tabindex="0"><code>[1] "December 08, 2026 at 22:20:04 UTC"</code></pre>
+<pre class="output" tabindex="0"><code>[1] "December 09, 2026 at 04:47:34 UTC"</code></pre>
 </div>
 <p>Testing inline printing</p>
-<p>This report was generated at 10:20:04 PM local time.</p>
+<p>This report was generated at 04:47:34 AM local time.</p>
 <p><a href="https://pkg.yihui.org/rmarkdown-cookbook/update-date" class="external-link">R
 Markdown Cookbook</a></p>
 <p>For Widows users, see the <a href="Windows.html">Windows Setup
@@ -2510,8 +2596,8 @@ look like:</p>
   "url": "https://demuth.github.io/computing-basics-R/instructor/aio.html",
   "identifier": "https://demuth.github.io/computing-basics-R/instructor/aio.html",
   "dateCreated": "2026-11-29",
-  "dateModified": "2026-12-08",
-  "datePublished": "2026-12-08"
+  "dateModified": "2026-12-09",
+  "datePublished": "2026-12-09"
 }
 
   </script><script>
