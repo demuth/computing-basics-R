@@ -762,30 +762,48 @@ the /app/ or /data/ areas described below.</p>
 <div class="section level3">
 <h3 id="locally-mounted-volumes">Locally mounted volumes<a class="anchor" aria-label="anchor" href="#locally-mounted-volumes"></a>
 </h3>
-<p>local volumes are physical disks, mounted directly on the computer *
-physically inside the computer node you are remotely accessing * mounted
-on the machine through the motherboard (not over network) * used as
-temporary storage for infrastructure services (e.g. /var, /tmp,) * can
+<p>local volumes are physical disks, mounted directly on the computer -
+physically inside the computer node you are remotely accessing - mounted
+on the machine through the motherboard (not over network) - used as
+temporary storage for infrastructure services (e.g. /var, /tmp,) - can
 be used to store certificates and tickets. (These are saved there
-automatically with owner-read enabled and other permissions disabled.) *
+automatically with owner-read enabled and other permissions disabled.) -
 usually very small and should not be used to store data files or for
-code development * files on these volumes are not backed up</p>
+code development - files on these volumes are not backed up</p>
 </div>
 <div class="section level3">
 <h3 id="network-attached-storage-nas">Network Attached Storage (NAS)<a class="anchor" aria-label="anchor" href="#network-attached-storage-nas"></a>
 </h3>
-<p>NAS elements behave similarly to a locally mounted volume. *
-functions similar to services such as Dropbox or OneDrive * fast and
-stable POSIX access to these volumes * volumes available only on a
-limited number of computers or servers * not available on grid computing
-(FermiGrid, Open Science Grid, WLCG, HPC, etc.) #### At Fermilab *
-/exp/dune/app/users/….<yourdir> has periodic snapshots in
-/exp/dune/app/….<yourdir>/.snap, but /exp/dune/data does NOT * easy to
-share files with colleagues using /exp/dune/data and /exp/dune/app * See
-the <a href="https://fifewiki.fnal.gov/wiki/Ceph" class="external-link">Ceph</a> documentation
-for details on those systems. #### At CERN At CERN the analog is EOS See
-<a href="https://cern.service-now.com/service-portal?id=kb_article&amp;n=KB0001998" class="external-link">EOS</a>
-for information about using EOS</yourdir></yourdir></p>
+<p>NAS elements behave similarly to a locally mounted volume.</p>
+<ul>
+<li>functions similar to services such as Dropbox or OneDrive</li>
+<li>fast and stable POSIX access to these volumes</li>
+<li>volumes available only on a limited number of computers or
+servers</li>
+<li>not available on grid computing (FermiGrid, Open Science Grid, WLCG,
+HPC, etc.)</li>
+</ul>
+<div class="section level4">
+<h4 id="at-fermilab-1">At Fermilab<a class="anchor" aria-label="anchor" href="#at-fermilab-1"></a>
+</h4>
+<ul>
+<li>
+<code>/exp/dune/app/users/....&lt;yourdir&gt;</code> has periodic
+snapshots in <code>/exp/dune/app/....&lt;yourdir&gt;/.snap</code>, but
+<code>/exp/dune/data</code> does NOT</li>
+<li>easy to share files with colleagues using
+<code>/exp/dune/data</code> and <code>/exp/dune/app</code>
+</li>
+<li>See the <a href="https://fifewiki.fnal.gov/wiki/Ceph" class="external-link">Ceph</a>
+documentation for details on those systems.</li>
+</ul>
+</div>
+<div class="section level4">
+<h4 id="at-cern-1">At CERN<a class="anchor" aria-label="anchor" href="#at-cern-1"></a>
+</h4>
+<p>At CERN the analog is EOS. See <a href="https://cern.service-now.com/service-portal?id=kb_article&amp;n=KB0001998" class="external-link">EOS</a>
+for information about using EOS.</p>
+</div>
 </div>
 <div class="section level3">
 <h3 id="grid-accessible-storage-volumes---dcache">Grid-accessible storage volumes - dCache<a class="anchor" aria-label="anchor" href="#grid-accessible-storage-volumes---dcache"></a>
@@ -859,9 +877,10 @@ collaborating institutions for official DUNE datasets. Data stored in
 DUNE RSE’s must be fully cataloged in the [metacat][metacat] catalog and
 is managed by the DUNE data management team. This is where you find the
 official data samples.</p>
-<p>See the <a href="../%7B%7B%20site.baseurl%20%7D%7D/03-data-management">data
-management</a> lesson for much more information about using the
-<code>rucio</code> system to find official data.</p>
+<p>FIXME: datamanagement link repair</p>
+<p>See the <a href="03-data-management.html">data management</a> lesson
+for much more information about using the <code>rucio</code> system to
+find official data.</p>
 <!--
 > ## Reminder - When reading from dcache always use the xroot root: syntax, not direct /pnfs
 > The Fermilab dcache areas have NFS mounts.  These are for your convenience, they allow you to look at the directory structure and, for example, remove files.  However, NFS access is slow, inconsistent, and can hang the machine if I/O heavy processes use it.  Always use the `xroot root://<site>` ... when reading/accessing files instead of `/pnfs/` directly.  Once you have your dune environment set up the `pnfs2xrootd` command can do the conversion to `root:` format for you (only for files at FNAL for now).
@@ -2173,10 +2192,10 @@ dunegpvms?</li>
 <div class="codewrapper">
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="output" tabindex="0"><code>[1] "December 09, 2026 at 04:47:34 UTC"</code></pre>
+<pre class="output" tabindex="0"><code>[1] "December 09, 2026 at 05:07:00 UTC"</code></pre>
 </div>
 <p>Testing inline printing</p>
-<p>This report was generated at 04:47:34 AM local time.</p>
+<p>This report was generated at 05:07:00 AM local time.</p>
 <p><a href="https://pkg.yihui.org/rmarkdown-cookbook/update-date" class="external-link">R
 Markdown Cookbook</a></p>
 <p>For Widows users, see the <a href="Windows.html">Windows Setup
