@@ -672,12 +672,7 @@ FIXME> Quiz block repair
 
 ---
 
-FIXME> include links repair
-
+<!--{%include links.md%} -->
 <!-- links.md in the top directory of this lesson in automatically added-->
+<!--Testing automatic inclusion of top level links.md for episodes for the workbench transition guide [workbench-transition-guide]-->
 
-Testing automatic inclusion of top level links.md for episodes for the workbench transition guide [workbench-transition-guide]
-
-<!--
-{%include links.md%} 
--->
