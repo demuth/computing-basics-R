@@ -387,10 +387,18 @@ FIXME> challenge block repair
 >  `ifdh` is much more efficient than NFS file access.  Please use it and/or `xrdcp/xrootd` when accessing remote files. 
 {: .challenge} -->
 
+::: discussion
+
+ `ifdh` is much more efficient than NFS file access.  Please use it and/or `xrdcp/xrootd` when accessing remote files. 
+
+:::
+
+
 ### example of an ifdh copy
 
 Here is an example of copying a file. Refer to the [Mission Setup]({{ site.baseurl }}/setup.html) for  the setups. 
 
+FIXME> al9_setup link repair
 
 Do the standard [al9 setup]({{ site.baseurl }}/al9_setup) 
 
@@ -484,9 +492,7 @@ lar -c my.fcl <xrootd_uri>
 
 #### Use metacat/rucio to find a file replica
 
-FIXME> side baseurl 03-data-management link repair
-
-(This is the next [episode]({{ site.baseurl }}/03-data-management)). It describes tools to find files globally that return the URI. 
+(This is the next [episode]({03-data-management)). It describes tools to find files globally that return the URI. 
 
 #### if file is in /pnfs/ you can directly convert its path to a URI
 
@@ -512,11 +518,11 @@ root://fndcadoor.fnal.gov:1094//pnfs/fnal.gov/usr/dune/tape_backed/dunepro/proto
 {: .callout}
 -->
 
-FIXME> site baseurl link repair in callout
+FIXME> site baseurl link repair in callout below
 
 ::: callout
 
-## Note - if you don't have pnfs2xrootd on your system 
+## If you don't have pnfs2xrootd on your system 
 
 pnfs2xrootd is not native in al9 yet so you need to copy it over.
 Copy [this file]({{ site.baseurl}}/pnfs2xrootd) to your local area, make it executable and use it instead.
@@ -557,9 +563,7 @@ justin get-token # this actually gets you a token
 
 <!-- FIXME update the root version  -->
 
-FIXME> 03-data-management link repair
-
-See the next episode on [data management]({03-data-management) for instructions on finding files worldwide. 
+See the next episode on [data management](03-data-management) for instructions on finding files worldwide. 
 
 FIXME> callout block repair
 
@@ -670,4 +674,10 @@ FIXME> Quiz block repair
 
 FIXME> include links repair
 
+<!-- links.md in the top directory of this lesson in automatically added-->
+
+Testing automatic inclusion of top level links.md for episodes for the workbench transition guide [workbench-transition-guide]
+
+<!--
 {%include links.md%} 
+-->
