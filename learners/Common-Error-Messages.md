@@ -4,11 +4,6 @@ teaching: 10
 exercises: 0
 --- 
 
-:::::::::::::::::::::::::::::::::::::: questions
-
-- questions here
-
-::::::::::::::::::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::::::::::::: keypoints
 
@@ -16,22 +11,24 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-<!--permalink: ErrorMessages-->
-FIXME> permalink in preamble?
+<!--permalink: ErrorMessages--><!--FIXME> permalink in preamble?-->
 
 ## Common Error Messages 
 
-<1--{% include Common-Error-Messages.toc.md %}-->
+<!--{% include Common-Error-Messages.toc.md %}-->
 FIXME> include Common-Error-Messages.toc.md
 
 
 ###  Error: /usr/bin/xauth: unable to write authority file
 
-These likely means your kerberos ticket was not forwarded and you can't access your home are without it.  do a kinit in your terminal session.  Or possibly you really have filled your home area. 
+These likely means your kerberos ticket was not forwarded and you can't access your home are without it.  
+Do a kinit in your terminal session, or possibly you really have filled your home area. 
 
 ### bash: setup: command not found
 
-setup is a UPS command.  You need to be running in the Apptainer and setup the DUNE ups system - check out the instructions in [SL7 setup]({{ site.baseurl }}/sl7_setup)
+Note that `setup` is a UPS command.  
+You need to be running in the Apptainer and setup the DUNE ups system - check out the instructions in 
+[SL7 setup](sl7_setup.md).  <!-- this file sits in the same directory as setup.md does.-->
 
 
 ### SyntaxError: future feature annotations is not defined
