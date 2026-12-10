@@ -324,7 +324,7 @@ https://dune.github.io/computing-basics/setup#sl7-version
 
 ![VNC ROOT session window image](fig/dune-vnc-figs/dune-vnc-fig16.png){alt='session window displayed'}
 
-Once configured, future accesses are nearly seamless, for me these look like:
+Once configured, future accesses are nearly seamless, for me (user 5664) these look like:
 ```bash
 mymac> $ kinit username@FNAL.GOV
 mymac> $ ssh -F ~/.ssh/config-dunegpvmXX dunegpvm14
