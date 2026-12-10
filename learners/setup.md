@@ -278,8 +278,6 @@ cat ~/.ssh/config
 
 If it does not exist, create it. A minimum working example to connect to FNAL machines is as follows:
 
-FIXME> .output call
-
 ```output
 Host *.fnal.gov
 ForwardAgent yes
@@ -453,8 +451,6 @@ FIXME> challenge solution repair
 
 You will then be in a container which looks like:
 
-FIXME> output repair
-
 ```output
 Apptainer>
 ```
@@ -475,8 +471,7 @@ Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
 FIXME> sl7_setup_2025.md include
 <!--{% include sl7_setup_2025.md %}-->
 
-FIXME> nested challenge solution
-
+<!--
 > #### See if ROOT works
 >
 > > ## Try testing ROOT to make certain things are working
@@ -488,6 +483,27 @@ FIXME> nested challenge solution
 > > You should see a plot that updates and then terminates.  You may need to `export DISPLAY=0:0`.
 > {: .solution}
 {: .challenge}
+-->
+
+:::::::::::::::::::::::::::: challenge
+
+#### See if ROOT works
+
+Try testing ROOT to make certain things are working.
+
+:::::::::::::::: solution
+
+```bash
+setup root v6_28_12 -q e26:p3915:prof    # sets up root for you  
+root -l -q $ROOTSYS/tutorials/dataframe/df013_InspectAnalysis.C
+```
+
+You should see a plot that updates and then terminates.  You may need to `export DISPLAY=0:0`.
+
+:::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::
+
 
 ### SL7 Caveats for batch submission
 

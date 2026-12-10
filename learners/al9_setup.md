@@ -1,12 +1,18 @@
 ---
 title: 2026 Example AL9 setup for a new session
-permalink: al9_setup
-keypoints:
+---
+<!-- permalink: al9_setup -->
+
+:::::::::::::::::: keypoints
+
 - getting basic applications on Alma9
 - getting authentication set up
---- 
+
+::::::::::::::::::::::::::::
 
 ## How to set up a basic session in al9
+
+FIXME toc include needed
 
 {% include al9_setup.toc.md %}
 
@@ -21,13 +27,16 @@ You can store the code below as
 
 ## Set up software
 
+FIXME reuseable includes needed, this file would need to be a .Rmd?
+
 {% include al9_setup_2025a.md %}
 
 ## Get a token
 
 {% include al9_token.md %}
 
-<!-- ~~~
+<!-- 
+~~~
 # find a spack environment and set it up
 # setup spack  (pre spack 1.0 version)
 
@@ -60,7 +69,8 @@ spack load py-pip@23.1.2%gcc@11.4.1 arch=linux-almalinux9-x86_64_v3
 echo "justIN"
 spack load justin
 ~~~
-{: .language-bash} -->
+{: .language-bash} 
+-->
 
 <!-- 
 You can ignore most warning messages - this is still under development - but pay attention to this one.
@@ -75,5 +85,4 @@ You can ignore most warning messages - this is still under development - but pay
 > > This happens if you've run older versions of rucio that used kx509 authentication.  Remove `$HOME/.config/rucio/dune/etc/rucio.cfg` as it advises and rerun the `spack load r-m-dd-config` command to reset the config file.  You should not need to do this again.
 > {: .solution}
 {: .callout} 
-
 -->

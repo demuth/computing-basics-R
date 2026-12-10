@@ -4,12 +4,24 @@ teaching: 10
 exercises: 0
 --- 
 
+:::::::::::::::::::::::::::::::::::::::  questions
 
-:::::::::::::::::::::::::::::::::::::: keypoints
+- What common error messages do you see?
 
-- Errors that people report in doing the tutorial
+::::::::::::::::::::::::::::::::::::::::::::::::::
 
-::::::::::::::::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::: objectives
+
+- Efficently omit common errors.
+- Reach out for help with questions on Slack.
+
+:::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::: keypoints
+
+- If you have a question, another five have the same question.
+
+::::::::::::::::::::::::::::::::::::::::
 
 <!--permalink: ErrorMessages--><!--FIXME> permalink in preamble?-->
 
@@ -61,3 +73,5 @@ spack load root@6.28.12
 ```
 
   We do not suggest using the hash as then how do you know what you did? 
+  
+  

@@ -1,11 +1,20 @@
 ---
 title: 2026 Speedrun of SL7 setup and test
-permalink: sl7_speedrun
-keypoints:
-- all in one place
---- 
-Start the Apptainer
+teaching: 5
+exercises: 0
+---
+<!-- permalink: sl7_speedrun-->
 
+:::::::::::::::::; keypoints
+
+- all in one place
+
+::::::::::::::::::::::::::::
+
+## Start the Apptainer
+
+
+FIXME> challenge solution block build needed
 
 > ## Choose your apptainer
 > 
@@ -23,22 +32,23 @@ Start the Apptainer
 > {: .solution}
 {: .challenge}
 
+FIXME> sl7_setup2025 and sl7 token includes
 
 {% include sl7_setup_2025.md %}
 {% include sl7_token.md %}
 
 ## check root
 
-~~~
+```bash
 {% include examplerootfile.md %}
 .q
-~~~
-{: .language-bash} 
+```
 
 ## check rucio
 
-~~~
+```bash
 {% include examplefindfile.md %}
-~~~
-{: .language-bash} 
+```
+
+
 

@@ -1,4 +1,11 @@
-~~~
+---
+title: sl7 setup 2025
+teaching: 5
+exercises: 0
+---
+
+
+```bash
 # use ups to find programs - this only works on SL7
 
 source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
@@ -20,6 +27,5 @@ export DUNELAR_VERSION=v10_22_00d01 # you want to update this
 export DUNELAR_QUALIFIER=e26:prof # you want to update this
 
 setup -B dunesw ${DUNELAR_VERSION} -q ${DUNELAR_QUALIFIER}
+```
 
-~~~
-{: .language-bash}

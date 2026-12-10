@@ -1,4 +1,8 @@
-~~~
+---
+title: al9 setup 2025a
+---
+
+```bash
 # find a spack environment and set it up
 # setup spack   
 
@@ -17,12 +21,11 @@ export DUNEDATA=/exp/dune/data/users/$USER
 export DUNEAPP=/exp/dune/app/users/$USER
 export PERSISTENT=/pnfs/dune/persistent/users/$USER
 export SCRATCH=/pnfs/dune/scratch/users/$USER
-~~~
-{: .language-bash}
+```
 
 You can check your environment by doing this
 
-~~~
+```bash
 # test-paths.sh
 echo "which root"
 which root
@@ -36,5 +39,4 @@ python --version
 echo "which cmake"
 which cmake
 cmake --version
-~~~
-{: .language-bash}
+```
