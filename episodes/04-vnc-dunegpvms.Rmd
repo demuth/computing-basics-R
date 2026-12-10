@@ -19,24 +19,6 @@ exercises: 2 #exercise time in minutes
 
 ## Introduction
 
-```{r}
-print("hello world!")
-```
-
-```{r, echo=FALSE}
-format(Sys.time(), "%B %d, %Y at %H:%M:%S %Z")
-```
-Testing inline printing `r print("hello world!!")`
-
-This report was generated at `r format(Sys.time(), "%I:%M:%S %p")` local time.
-
-[R Markdown Cookbook](https://pkg.yihui.org/rmarkdown-cookbook/update-date)
-
-For Widows users, see the 
-[Windows Setup instructions](Windows.md)
-
-From this file which is in episodes, reference learners/Windows.md as [Windows Setup](../learners/Windows.md)
-
 VNC (Virtual Network Computing) is a graphical desktop-sharing system that uses the Remote Frame Buffer protocol to remotely control another computer. See [Wikipedia VNC][wikivnc]. 
 This document uses [Ken Herner’s work][kensvnc].
 
@@ -79,10 +61,10 @@ Host dunegpvm??
 
 ![xterm window image](fig/dune-vnc-figs/dune-vnc-fig2.png){alt='xterm window displayed'}
 
-Having this, connect to `dunegpvm14` using your version of the `config-dunegpvmHH`:
+Having this, connect to `dunegpvm10` using your version of the `config-dunegpvmHH`:
 
 ```bash
-$ ssh -F ~/.ssh/config-dunegpvmHH dunegpvm14
+$ ssh -F ~/.ssh/config-dunegpvmHH dunegpvm10
 ```
 
 ![xterm window image](fig/dune-vnc-figs/dune-vnc-fig3.png){alt='xterm window displayed'}
@@ -109,16 +91,16 @@ Note the `LocalFoward/localhost` line now listed, which is to be appended to you
 
 Save your edits and verify that that your LocalForward/localhost was inserted in your config-dungpvmHH file (located in your .ssh directory on your personal computer):
 ```bash
-$ more ~./ssh/config-dunegpvmHH dunegpvm14
+$ more ~./ssh/config-dunegpvmHH dunegpvm10
 ```
 
 ![xterm window image](fig/dune-vnc-figs/dune-vnc-fig6.png){alt='xterm window displayed'}
 
-Now in a fresh terminal window, connect to one of the virtual machines, 01-14:
+Now in a fresh terminal window, connect to one of the virtual machines, 01-10:
 
 ```bash
 $ kinit demuth@FNAL.GOV
-$ ssh -F ~./ssh/config-dunegpvmHH dunegpvm14
+$ ssh -F ~./ssh/config-dunegpvmHH dunegpvm10
 ```
 
 <!--
@@ -290,7 +272,7 @@ You might open a fresh terminal window on your personal computer, and reconnect 
 ```bash
 $ pwd
 $ kinit demuth@FNAL.GOV
-$ ssh -F ~./ssh/config-dunegpvmHH dunegpvm14
+$ ssh -F ~./ssh/config-dunegpvmHH dunegpvm10
 ```
 
 Verify your login was successful, and return to your personal computer opening an xterm window.
@@ -356,12 +338,12 @@ gpvm#> ps aux | grep vnc | grep 5664
 gpvm#> kill PID →if you own the process; PID is a 4-6 digit #
 ```
 
-FIXME> There are some keyword highlights in the text to repair, some added text on icewm images, also grep 5664 above
+<!--FIXME> There are some keyword highlights in the text to repair, some added text on icewm images, also grep 5664 above-->
 
 Alternative scheme using ssh Tunneling:
 
 ```bash
-$ ssh -L 5901:localhost:17369 dunepgvm14.fnal.gov
+$ ssh -L 5901:localhost:17369 dunepgvm10.fnal.gov
 ```
 
 

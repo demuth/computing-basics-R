@@ -92,6 +92,7 @@ instructors:
 - instructor-notes.md
 - instructor-tips.md
 - glossary.md
+- testing-markdown.Rmd
 
 # Learner Profiles
 profiles:

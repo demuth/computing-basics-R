@@ -1,0 +1,22 @@
+---
+title: "Testing-markdown"
+output: html_document
+---
+
+```{r}
+print("hello world!")
+```
+
+```{r, echo=FALSE}
+format(Sys.time(), "%B %d, %Y at %H:%M:%S %Z")
+```
+Testing inline printing `r print("hello world!!")`
+
+This report was generated at `r format(Sys.time(), "%I:%M:%S %p")` local time.
+
+[R Markdown Cookbook](https://pkg.yihui.org/rmarkdown-cookbook/update-date)
+
+For Widows users, see the 
+[Windows Setup instructions](Windows.md)
+
+From this file which is in episodes, reference learners/Windows.md as [Windows Setup](../learners/Windows.md)
