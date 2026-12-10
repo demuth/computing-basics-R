@@ -109,8 +109,6 @@ FIXME> SL7 SL9 Common Error Messages links
 
 - [SL7 setup](sl7_setup.md) 
 - [AL9 setup](al9_setup.md) RECOMMENDED
-- [SL7 setup from learners file directory](../learners/sl7_setup.md)
-- [SL7 speedrun from leaners file directory relative path](../learners/files/sl7_speedrun.md)
 
 <!--
 > ## If you run into problems, check out the [Common Error Messages](ErrorMessages) page and the [FAQ page](https://github.com/orgs/DUNE/projects/19/)
