@@ -48,7 +48,7 @@ macprompt$ emacs -nw config-dunegpvmHH
 
 Create the file `config-dunegpvmHH` with the following content (but for your User)
 
-```bash
+```output
 Host dunegpvm??
   HostName %h.fnal.gov
   User demuth
@@ -159,7 +159,7 @@ $ emacs -nw .config/tigervnc/config
 
 Edit the file adding the following:
 
-```bash
+```output
 session=icewm-session
 securitytypes=vncauth,tlsvnc
 # geometry=2000x1200
@@ -184,7 +184,7 @@ $ emacs -nw .config/baloofilerc
 
 Contents of baloofilerc are:
 
-```bash
+```output
 [General]
 dbVersion=2
 first run=true
@@ -206,7 +206,7 @@ $ emacs -nw .config/akonadi_indexing_agentrc
 
 Contents of akonadi_indexing_agentrc:
 
-```bash
+```output
 [General]
 agentIndexingVersion=5
 dirtyCollections=
@@ -226,7 +226,7 @@ $ emacs -nw .config/akonadi/akonadiserverrc
 
 Contents of `akonadiserverrc`:
 
-```bash
+```output
 [Debug]
 Tracer=null
 
@@ -346,6 +346,7 @@ Alternative scheme using ssh Tunneling:
 $ ssh -L 5901:localhost:17369 dunepgvm10.fnal.gov
 ```
 
+[Testing Markdown](../instructors/testing-markdown.Rmd)
 
 ![The Carpentries Workbench Rocks!](https://raw.githubusercontent.com/carpentries/logo/master/Badge_Carpentries.svg){alt='Blue Carpentries hex person logo with no text.'}
 
