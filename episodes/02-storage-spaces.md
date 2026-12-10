@@ -280,48 +280,31 @@ FIXME> solution challenge block repair, see [The Carpentries Workbench Transitio
 {: .challenge}
 
 
-
 ## Summary on storage spaces
 Full documentation: [Understanding Storage Volumes](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Understanding_storage_volumes)
 
-FIXME> table rendering error? This could also be done w/ .Rmd and as a LaTeX
-See [pandoc pipe table syntax](https://carpentries.github.io/workbench/transition-guide.html?utm_source=chatgpt.com)
+<!-- Instructors, see [pandoc pipe table syntax](https://carpentries.github.io/workbench/transition-guide.html?utm_source=chatgpt.com) -->
 
+* * * * 
+
+<!-- using pipe tables format -->
 <!-- 8 columns-->
 
-+-------------+-------------+------------------+--------------+----------------------------+---------------------------+-----------------------------+-----------------+
-|      x      | Quota Space | Retention Policy | Tape Backed  | Retention Lifetime on disk |	Use for	                 | Path                        | Grid Accessible |
-+-------------+-------------+------------------+--------------+----------------------------+---------------------------+-----------------------------+-----------------+
-|             |             | Centrally        |              | Until manually             | Storing global environment|                             |                 |
-| (NFS mount) |             | Managed by       |     No       | deleted                    | scripts (All FNAL Exp)    |                             |      No         |
-|             |Yes (~10 GB) | ITD              |              |                            |                           | /nashome/\<letter\>/\<uid\> |                 |
-+-------------+-------------+------------------+--------------+----------------------------+---------------------------+-----------------------------+-----------------+
-: Table INSERT A TABLE CAPTION HERE
 
 
-FIXME> Table repair
-
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 |  | Quota/Space | Retention Policy | Tape Backed? | Retention Lifetime on disk |	Use for	| Path | Grid Accessible |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
+|-------------|------------------|----------|-------------|----------------|------------|--------------|---------|
 | Home Area (NFS mount)	| Yes (~10 GB) | Centrally Managed by ITD | No | Until manually deleted | Storing global environment scripts (All FNAL Exp) | /nashome/\<letter\>/\<uid\>| No |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | NAS Data | Yes (~1 TB)/ 62 TB total | Managed by Experiment | No | Until manually deleted | Storing final analysis samples | /exp/dune/data | No |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | NAS App | Yes (~100 GB)/ ~50 TB total | Managed by Experiment | No | Until manually deleted | Storing and compiling software | /exp/dune/app | No |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Persistent dCache	| Yes(5)/~400 TB/exp | Managed by User/Exp| No| Until manually deleted | immutable files w/ long lifetime	| /pnfs/dune/persistent/users	| Yes |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Persistent PhysGrp	| Yes(50)/~500 TB/exp | Managed by PhysGrp| No| Until manually deleted | immutable files w/ long lifetime	| /pnfs/dune/persistent/physicsgroups	| Yes |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Scratch dCache | No/no limit | LRU eviction - least recently used file deleted | No | Varies, ~30 days (*NOT* guaranteed) | immutable files w/ short lifetime | /pnfs/dune/scratch	| Yes |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Tape backed| dCache	No/O(40) PB | LRU eviction (from disk) | Yes | Approx 30 days | Long-term archive | /pnfs/dune/... | Yes |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Rucio	| 25 PB | Centrally Managed by DUNE  | Yes | Each file has retention policy | Official DUNE Data samples | use rucio/justIN to access| Yes |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
-   : INSERT CAPTION HERE
+: DUNE Storage Spaces
 
+* * * * 
 
 FIXME> alt tag figure and image attribute repair
 
@@ -407,7 +390,6 @@ FIXME> challenge block repair
 ### example of an ifdh copy
 
 Here is an example of copying a file. Refer to the [Mission Setup]({{ site.baseurl }}/setup.html) for  the setups. 
-
 
 
 Do the standard [al9 setup]({{ site.baseurl }}/al9_setup) 
@@ -517,15 +499,11 @@ the command
 pnfs2xrootd /pnfs/dune/tape_backed/dunepro/protodune-sp/reco-recalibrated/2021/detector/physics/PDSPProd4/00/00/51/41/np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root
 ```
 
-
 will return the correct xrootd URI: 
 
-FIXME> .output block repair
-
-~~~
+```output
 root://fndcadoor.fnal.gov:1094//pnfs/fnal.gov/usr/dune/tape_backed/dunepro/protodune-sp/reco-recalibrated/2021/detector/physics/PDSPProd4/00/00/51/41/np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root
-~~~
-{: .output}
+```
 
 <!--
 > ## Note - if you don't have pnfs2xrootd on your system 
@@ -533,6 +511,8 @@ root://fndcadoor.fnal.gov:1094//pnfs/fnal.gov/usr/dune/tape_backed/dunepro/proto
 > Copy [this file]({{ site.baseurl}}/pnfs2xrootd) to your local area, make it executable and use it instead.
 {: .callout}
 -->
+
+FIXME> site baseurl link repair in callout
 
 ::: callout
 
@@ -579,7 +559,7 @@ justin get-token # this actually gets you a token
 
 FIXME> 03-data-management link repair
 
-See the next episode on [data management]({{ site.baseurl }}/03-data-management) for instructions on finding files worldwide. 
+See the next episode on [data management]({03-data-management) for instructions on finding files worldwide. 
 
 FIXME> callout block repair
 
