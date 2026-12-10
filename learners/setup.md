@@ -47,22 +47,26 @@ You should join the [DUNE Slack instance](https://dunescience.slack.com) and loo
 
 Windows users are invited to review the 
 <!--[Windows Setup page]({{ site.baseurl }}/Windows.html).-->
-
-FIXME> Windows setup link
-
 [Windows Setup](Windows.md)
-
-[Windows Setup try again](../learners/Windows.md)
 
 ## Step 1: DUNE membership
 
 To follow most of this training, you must be on the DUNE Collaboration member list. If you are not, talk to your supervisor or Institutional Board representative to get on it.
 
-FIXME> callout block repair
-
+<!--
 >### Note: Other experiments may find the setup and first few modules useful.
-> The first few modules on access and disk spaces should work for other Fermilab experiments if you substitute `dune --> other`. 
-{: .callout}
+> The first few modules on access and disk spaces should work for other Fermilab experiments if you substitute `dune with other`. 
+{: .callout} 
+-->
+
+::: callout
+
+### Other experiments may find the setup and first few modules of this lesson useful.
+
+The first few modules on access and disk spaces should work for other Fermilab experiments if you substitute `dune` with `other`.
+
+:::
+
 
 ## Step 2: Getting accounts
 
@@ -99,16 +103,20 @@ Also check out our [Computing FAQ](https://github.com/orgs/DUNE/projects/19/view
 
 ### Basic setup on your computer
 
+<!--[Computer Setup]({{ site.baseurl }}/ComputerSetup) -->
+[Computer Setup](../learners/ComputerSetup.md) goes through how to find a terminal and set up xwindows on MacOS and Windows.  You can skip this if already familiar with doing that. 
 
-FIXME> ComputerSetup link
-
-[Computer Setup]({{ site.baseurl }}/ComputerSetup) 
-
-goes through how to find a terminal and set up xwindows on MacOS and Windows.  You can skip this if already familiar with doing that. 
-
+<!--
 > ## Note
 > The instructions directly below are for FNAL accounts. If you do not have a valid FNAL account but a CERN one, go at the bottom of this page to the [Setup on CERN machines](#Setup) section.
 {: .challenge}
+-->
+
+::: callout
+
+The instructions directly below are for FNAL accounts. If you do not have a valid FNAL account but a CERN one, go at the bottom of this page to the [Setup on CERN machines](#Setup) section.
+
+:::
 
 FIXME> challenge question
 
