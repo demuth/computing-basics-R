@@ -99,7 +99,9 @@ This can take several weeks the first time.
 If you have a valid CERN account and access to CERN machines, you will be able to do many of the exercises as some data is available at CERN. 
 The LArSoft tutorial has been designed to work from CERN. We strongly advise pursuing the FNAL computing account though.
 
-See [lxplus documentation](#lxplus) for information about using lxplus. 
+FIXME> fix lxplus link to this page 
+
+See [lxplus documentation](setup.md#lxplus) for information about using lxplus. 
 
 If you have trouble getting access, please reach out to the training team several days ahead of time.  
 Some issues take some time to resolve.  Please do not put this off.  
@@ -126,7 +128,7 @@ Also check out our [Computing FAQ](https://github.com/orgs/DUNE/projects/19/view
 ### Basic setup on your computer
 
 <!--[Computer Setup]({{ site.baseurl }}/ComputerSetup) -->
-[Computer Setup](../learners/ComputerSetup.md) goes through how to find a terminal and set up xwindows on MacOS and Windows.  
+[Computer Setup](ComputerSetup.md) goes through how to find a terminal and set up xwindows on MacOS and Windows.  
 You can skip this if already familiar with doing that. 
 
 <!--
@@ -135,6 +137,8 @@ You can skip this if already familiar with doing that.
 If you do not have a valid FNAL account but a CERN one, go at the bottom of this page to the [Setup on CERN machines](#Setup) section.
 {: .challenge}
 -->
+
+FIXME> setup on CERN machines internal link repair
 
 ::: callout
 
@@ -160,7 +164,7 @@ If you do not have any FNAL accounts yet, go through this form: [https://get-con
 
 **STEP 3**: Kerberos business 
 -->
-
+<!-- eclosing with double astericks bold text -->
 
 If you already are a Kerberos aficionado, go to the next section. If not, we give you a little tour of it below.
 
