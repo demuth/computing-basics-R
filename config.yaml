@@ -78,6 +78,10 @@ learners:
 - setup.md
 - Windows.md
 - Common-Error-Messages.md
+- al9_setup.md
+- sl7_setup.md
+- al9_speedrun.md
+- sl7_speedrun.md
 
 # Information for Instructors
 instructors:

@@ -90,9 +90,7 @@ Archive: earlier version:  [DUNE Computing Tutorial Dec 2024 Introduction](https
 
 ## Basic setup reminder
 
-FIXME> improve setup link
-
-You should have gone through the [setup sequence](setup.md)
+You should have gone through the [setup sequence](../learners/setup.md) and can login to a DUNE gpvm.
 
 As a reminder you need to choose between running on sl7 in a container or al9.  You do NOT want to mix them.
 
