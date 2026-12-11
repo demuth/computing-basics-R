@@ -4,34 +4,43 @@ teaching: 10
 exercises: 0
 --- 
 
-:::::::::::::::::::::::::::::::::::::: questions
+:::::::::::::::::::::::::::::::::::::::  questions
 
-- questions here
+- What common error messages do you see?
 
-::::::::::::::::::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::::::
 
-:::::::::::::::::::::::::::::::::::::: keypoints
+:::::::::::::::::::::::::::: objectives
 
-- Errors that people report in doing the tutorial
+- Efficently omit common errors.
+- Reach out for help with questions on Slack.
 
-::::::::::::::::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::::
 
-<!--permalink: ErrorMessages-->
-FIXME> permalink in preamble?
+:::::::::::::::::::::::::::::: keypoints
+
+- If you have a question, another five have the same question.
+
+::::::::::::::::::::::::::::::::::::::::
+
+<!--permalink: ErrorMessages--><!--FIXME> permalink in preamble?-->
 
 ## Common Error Messages 
 
-<1--{% include Common-Error-Messages.toc.md %}-->
+<!--{% include Common-Error-Messages.toc.md %}-->
 FIXME> include Common-Error-Messages.toc.md
 
 
 ###  Error: /usr/bin/xauth: unable to write authority file
 
-These likely means your kerberos ticket was not forwarded and you can't access your home are without it.  do a kinit in your terminal session.  Or possibly you really have filled your home area. 
+These likely means your kerberos ticket was not forwarded and you can't access your home are without it.  
+Do a kinit in your terminal session, or possibly you really have filled your home area. 
 
 ### bash: setup: command not found
 
-setup is a UPS command.  You need to be running in the Apptainer and setup the DUNE ups system - check out the instructions in [SL7 setup]({{ site.baseurl }}/sl7_setup)
+Note that `setup` is a UPS command.  
+You need to be running in the Apptainer and setup the DUNE ups system - check out the instructions in 
+[SL7 setup](sl7_setup.md).  <!-- this file sits in the same directory as setup.md does.-->
 
 
 ### SyntaxError: future feature annotations is not defined
@@ -64,3 +73,5 @@ spack load root@6.28.12
 ```
 
   We do not suggest using the hash as then how do you know what you did? 
+  
+  

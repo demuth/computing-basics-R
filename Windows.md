@@ -2,9 +2,6 @@
 title: "Windows Setup"
 teaching: 40 #teaching time in minutes
 exercises: 2 #exercise time in minutes
-keypoints:
-- Setting up Kerberos
-- Getting a terminal and XWindows emulator
 ---
 
 :::::::::::::::::::::::::::: questions
@@ -19,12 +16,31 @@ keypoints:
 
 ::::::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::: keypoints
+
+- Setting up Kerberos
+- Getting a terminal and XWindows emulator
+
+:::::::::::::::::::::::::::::::::
+
 
 ## Instructions for running remote terminal sessions on unix machines from Windows
 
+<!--
 > ## Note You need to have administrator privileges to do some of this
 > On Windows 11 type "Make Me " in the search area and it should pop up a "Make Me Adminstrator" window that allows you to be administrator for 30 minutes.  You will need to do this again after 30 minutes.  If something fails, it may be because the time ran out. 
 {: .callout}
+-->
+
+::: callout
+
+## You need to have administrator privileges to do some of this.
+
+On Windows 11 type "Make Me" in the search area and it should pop up a "Make Me Adminstrator" window that allows you to 
+be administrator for 30 minutes.  You will need to do this again after 30 minutes.  
+If something fails, it may be because the time ran out. 
+
+:::
 
 ## Kerberos Ticket Manager
 
@@ -47,7 +63,7 @@ Just install from the website and get it to talk to MIT Kerberos (not the defaul
 
 One thing to remember in all of this is that your username may be different on your personal machine than on the remote system.  Remember to set it correctly.
 
-This was added in 2024 when we had trouble installing Xming
+This was added in 2024 when we had trouble installing Xming.
 
 <!--[Set MIT Kerberos](MobaXterm.png){: .image-with-shadow } -->
 
@@ -55,8 +71,9 @@ This was added in 2024 when we had trouble installing Xming
 
 #### PuTTY
 
-
-This is an alternate application to use in Windows as a terminal and to SSH into other systems. Download the appropriate Windows installer (MSI file) for your system from [here](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) (probably the 64-bit x86).
+This is an alternate application to use in Windows as a terminal and to SSH into other systems. 
+Download the appropriate Windows installer (MSI file) for your system from 
+[here](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) (probably the 64-bit x86).
 
 The default options for the installer should be fine.
 
@@ -64,9 +81,12 @@ Once you start trying to use putty to access remote systems, you need to do some
 
 #### Xming with PuTTY
 
-This is used for X11 graphics forwarding. Download from [here](https://sourceforge.net/projects/xming/) (see also [official notes](http://www.straightrunning.com/XmingNotes/)). Run the installer (keeping all default options is fine).
+This is used for X11 graphics forwarding. Download from [here](https://sourceforge.net/projects/xming/) 
+(see also [official notes](http://www.straightrunning.com/XmingNotes/)). 
+Run the installer (keeping all default options is fine).
 
-Once installed, run XLaunch to check the settings. Follow the XLaunch configurations specified [here](http://www.geo.mtu.edu/geoschem/docs/putty_install.html).
+Once installed, run XLaunch to check the settings. 
+Follow the XLaunch configurations specified [here](http://www.geo.mtu.edu/geoschem/docs/putty_install.html).
 
 Once this is done, in the future when you need to use X11 graphics forwarding, simply launch Xming and let it run in the background.
 

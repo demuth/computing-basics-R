@@ -185,6 +185,7 @@ FIXME> solution challenge block repair
 
 ### then do queries to find particular groups of files
 
+FIXME> bash block redos
 
 ~~~
 metacat query "files from dune:all where core.file_type=detector and core.run_type=hd-protodune and core.data_tier=raw and core.runs[any]=27331 ordered limit 1"

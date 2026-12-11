@@ -280,34 +280,31 @@ FIXME> solution challenge block repair, see [The Carpentries Workbench Transitio
 {: .challenge}
 
 
-
 ## Summary on storage spaces
 Full documentation: [Understanding Storage Volumes](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Understanding_storage_volumes)
 
-FIXME> table rendering error?
+<!-- Instructors, see [pandoc pipe table syntax](https://carpentries.github.io/workbench/transition-guide.html?utm_source=chatgpt.com) -->
+
+* * * * 
+
+<!-- using pipe tables format -->
+<!-- 8 columns-->
 
 
 
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
-|    | Quota/Space | Retention Policy | Tape Backed? | Retention Lifetime on disk |	Use for	| Path | Grid Accessible |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
+|  | Quota/Space | Retention Policy | Tape Backed? | Retention Lifetime on disk |	Use for	| Path | Grid Accessible |
+|-------------|------------------|----------|-------------|----------------|------------|--------------|---------|
 | Home Area (NFS mount)	| Yes (~10 GB) | Centrally Managed by ITD | No | Until manually deleted | Storing global environment scripts (All FNAL Exp) | /nashome/\<letter\>/\<uid\>| No |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | NAS Data | Yes (~1 TB)/ 62 TB total | Managed by Experiment | No | Until manually deleted | Storing final analysis samples | /exp/dune/data | No |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | NAS App | Yes (~100 GB)/ ~50 TB total | Managed by Experiment | No | Until manually deleted | Storing and compiling software | /exp/dune/app | No |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Persistent dCache	| Yes(5)/~400 TB/exp | Managed by User/Exp| No| Until manually deleted | immutable files w/ long lifetime	| /pnfs/dune/persistent/users	| Yes |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Persistent PhysGrp	| Yes(50)/~500 TB/exp | Managed by PhysGrp| No| Until manually deleted | immutable files w/ long lifetime	| /pnfs/dune/persistent/physicsgroups	| Yes |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Scratch dCache | No/no limit | LRU eviction - least recently used file deleted | No | Varies, ~30 days (*NOT* guaranteed) | immutable files w/ short lifetime | /pnfs/dune/scratch	| Yes |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Tape backed| dCache	No/O(40) PB | LRU eviction (from disk) | Yes | Approx 30 days | Long-term archive | /pnfs/dune/... | Yes |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
 | Rucio	| 25 PB | Centrally Managed by DUNE  | Yes | Each file has retention policy | Official DUNE Data samples | use rucio/justIN to access| Yes |
-|-------------+------------------+----------+-------------+----------------+------------+--------------+-----------|
+: DUNE Storage Spaces
 
+* * * * 
 
 FIXME> alt tag figure and image attribute repair
 
@@ -329,7 +326,7 @@ And to see the total volume usage at Rucio Storage Elements around the world:
 {: .callout} 
 -->
 
-::: callout
+:::::: callout
 
 ## Note - do not blindly copy files from personal machines to DUNE systems.
 
@@ -338,16 +335,18 @@ Do not transfer any files from your personal machine to DUNE machines unless the
 You must be fully aware of any file's contents. 
 We have seen it all and we do not want to. 
 
-:::
+::::::
 
 
 ### The df command
 
 To find out what types of volumes are available on a node can be achieved with the command `df`. The `-h` is for _human readable format_. It will list a lot of information about each volume (total size, available size, mount point, device location).
-~~~
+```bash
 df -h
-~~~
-{: .language-bash}
+```
+
+FIXME> challange block repair
+
 
 > ## Exercise 1
 > From the output of the `df -h` command, identify:
@@ -363,7 +362,10 @@ This section will teach you the main tools and commands to display storage infor
 
 ### authentication for dCache
 
+
 Fast access to data in dCache volumes requires authentication. See [Tokens]({{ site.baseurl }}/Tokens) for instruction on authenticating via tokens.
+
+FIXME> challenge block repair
 
 > ## Exercise 2
 > * use the instructions at [Tokens]({{ site.baseurl }}/Tokens) to get a token
@@ -385,11 +387,18 @@ Fast access to data in dCache volumes requires authentication. See [Tokens]({{ s
 >  `ifdh` is much more efficient than NFS file access.  Please use it and/or `xrdcp/xrootd` when accessing remote files. 
 {: .challenge} -->
 
+::: discussion
+
+ `ifdh` is much more efficient than NFS file access.  Please use it and/or `xrdcp/xrootd` when accessing remote files. 
+
+:::
+
+
 ### example of an ifdh copy
 
 Here is an example of copying a file. Refer to the [Mission Setup]({{ site.baseurl }}/setup.html) for  the setups. 
 
-
+FIXME> al9_setup link repair
 
 Do the standard [al9 setup]({{ site.baseurl }}/al9_setup) 
 
@@ -483,9 +492,7 @@ lar -c my.fcl <xrootd_uri>
 
 #### Use metacat/rucio to find a file replica
 
-FIXME> side baseurl 03-data-management link repair
-
-(This is the next [episode]({{ site.baseurl }}/03-data-management)). It describes tools to find files globally that return the URI. 
+(This is the next [episode]({03-data-management)). It describes tools to find files globally that return the URI. 
 
 #### if file is in /pnfs/ you can directly convert its path to a URI
 
@@ -498,15 +505,11 @@ the command
 pnfs2xrootd /pnfs/dune/tape_backed/dunepro/protodune-sp/reco-recalibrated/2021/detector/physics/PDSPProd4/00/00/51/41/np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root
 ```
 
-
 will return the correct xrootd URI: 
 
-FIXME> .output block repair
-
-~~~
+```output
 root://fndcadoor.fnal.gov:1094//pnfs/fnal.gov/usr/dune/tape_backed/dunepro/protodune-sp/reco-recalibrated/2021/detector/physics/PDSPProd4/00/00/51/41/np04_raw_run005141_0003_dl9_reco1_18127219_0_20210318T104440Z_reco2_51835174_0_20211231T143346Z.root
-~~~
-{: .output}
+```
 
 <!--
 > ## Note - if you don't have pnfs2xrootd on your system 
@@ -515,9 +518,11 @@ root://fndcadoor.fnal.gov:1094//pnfs/fnal.gov/usr/dune/tape_backed/dunepro/proto
 {: .callout}
 -->
 
+FIXME> site baseurl link repair in callout below
+
 ::: callout
 
-## Note - if you don't have pnfs2xrootd on your system 
+## If you don't have pnfs2xrootd on your system 
 
 pnfs2xrootd is not native in al9 yet so you need to copy it over.
 Copy [this file]({{ site.baseurl}}/pnfs2xrootd) to your local area, make it executable and use it instead.
@@ -558,9 +563,7 @@ justin get-token # this actually gets you a token
 
 <!-- FIXME update the root version  -->
 
-FIXME> 03-data-management link repair
-
-See the next episode on [data management]({{ site.baseurl }}/03-data-management) for instructions on finding files worldwide. 
+See the next episode on [data management](03-data-management) for instructions on finding files worldwide. 
 
 FIXME> callout block repair
 
@@ -669,6 +672,7 @@ FIXME> Quiz block repair
 
 ---
 
-FIXME> include links repair
+<!--{%include links.md%} -->
+<!-- links.md in the top directory of this lesson in automatically added-->
+<!--Testing automatic inclusion of top level links.md for episodes for the workbench transition guide [workbench-transition-guide]-->
 
-{%include links.md%} 

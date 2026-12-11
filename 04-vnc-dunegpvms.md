@@ -19,30 +19,6 @@ exercises: 2 #exercise time in minutes
 
 ## Introduction
 
-
-``` r
-print("hello world!")
-```
-
-``` output
-[1] "hello world!"
-```
-
-
-``` output
-[1] "December 09, 2026 at 05:28:05 UTC"
-```
-Testing inline printing 
-
-This report was generated at 05:28:05 AM local time.
-
-[R Markdown Cookbook](https://pkg.yihui.org/rmarkdown-cookbook/update-date)
-
-For Widows users, see the 
-[Windows Setup instructions](Windows.md)
-
-From this file which is in episodes, reference learners/Windows.md as [Windows Setup](../learners/Windows.md)
-
 VNC (Virtual Network Computing) is a graphical desktop-sharing system that uses the Remote Frame Buffer protocol to remotely control another computer. See [Wikipedia VNC][wikivnc]. 
 This document uses [Ken Herner’s work][kensvnc].
 
@@ -72,7 +48,7 @@ macprompt$ emacs -nw config-dunegpvmHH
 
 Create the file `config-dunegpvmHH` with the following content (but for your User)
 
-```bash
+```output
 Host dunegpvm??
   HostName %h.fnal.gov
   User demuth
@@ -85,10 +61,10 @@ Host dunegpvm??
 
 ![xterm window image](fig/dune-vnc-figs/dune-vnc-fig2.png){alt='xterm window displayed'}
 
-Having this, connect to `dunegpvm14` using your version of the `config-dunegpvmHH`:
+Having this, connect to `dunegpvm10` using your version of the `config-dunegpvmHH`:
 
 ```bash
-$ ssh -F ~/.ssh/config-dunegpvmHH dunegpvm14
+$ ssh -F ~/.ssh/config-dunegpvmHH dunegpvm10
 ```
 
 ![xterm window image](fig/dune-vnc-figs/dune-vnc-fig3.png){alt='xterm window displayed'}
@@ -115,16 +91,16 @@ Note the `LocalFoward/localhost` line now listed, which is to be appended to you
 
 Save your edits and verify that that your LocalForward/localhost was inserted in your config-dungpvmHH file (located in your .ssh directory on your personal computer):
 ```bash
-$ more ~./ssh/config-dunegpvmHH dunegpvm14
+$ more ~./ssh/config-dunegpvmHH dunegpvm10
 ```
 
 ![xterm window image](fig/dune-vnc-figs/dune-vnc-fig6.png){alt='xterm window displayed'}
 
-Now in a fresh terminal window, connect to one of the virtual machines, 01-14:
+Now in a fresh terminal window, connect to one of the virtual machines, 01-10:
 
 ```bash
 $ kinit demuth@FNAL.GOV
-$ ssh -F ~./ssh/config-dunegpvmHH dunegpvm14
+$ ssh -F ~./ssh/config-dunegpvmHH dunegpvm10
 ```
 
 <!--
@@ -183,7 +159,7 @@ $ emacs -nw .config/tigervnc/config
 
 Edit the file adding the following:
 
-```bash
+```output
 session=icewm-session
 securitytypes=vncauth,tlsvnc
 # geometry=2000x1200
@@ -208,7 +184,7 @@ $ emacs -nw .config/baloofilerc
 
 Contents of baloofilerc are:
 
-```bash
+```output
 [General]
 dbVersion=2
 first run=true
@@ -230,7 +206,7 @@ $ emacs -nw .config/akonadi_indexing_agentrc
 
 Contents of akonadi_indexing_agentrc:
 
-```bash
+```output
 [General]
 agentIndexingVersion=5
 dirtyCollections=
@@ -250,7 +226,7 @@ $ emacs -nw .config/akonadi/akonadiserverrc
 
 Contents of `akonadiserverrc`:
 
-```bash
+```output
 [Debug]
 Tracer=null
 
@@ -296,7 +272,7 @@ You might open a fresh terminal window on your personal computer, and reconnect 
 ```bash
 $ pwd
 $ kinit demuth@FNAL.GOV
-$ ssh -F ~./ssh/config-dunegpvmHH dunegpvm14
+$ ssh -F ~./ssh/config-dunegpvmHH dunegpvm10
 ```
 
 Verify your login was successful, and return to your personal computer opening an xterm window.
@@ -348,7 +324,7 @@ https://dune.github.io/computing-basics/setup#sl7-version
 
 ![VNC ROOT session window image](fig/dune-vnc-figs/dune-vnc-fig16.png){alt='session window displayed'}
 
-Once configured, future accesses are nearly seamless, for me these look like:
+Once configured, future accesses are nearly seamless, for me (user 5664) these look like:
 ```bash
 mymac> $ kinit username@FNAL.GOV
 mymac> $ ssh -F ~/.ssh/config-dunegpvmXX dunegpvm14
@@ -362,12 +338,15 @@ gpvm#> ps aux | grep vnc | grep 5664
 gpvm#> kill PID →if you own the process; PID is a 4-6 digit #
 ```
 
+<!--FIXME> There are some keyword highlights in the text to repair, some added text on icewm images, also grep 5664 above-->
+
 Alternative scheme using ssh Tunneling:
 
 ```bash
-$ ssh -L 5901:localhost:17369 dunepgvm14.fnal.gov
+$ ssh -L 5901:localhost:17369 dunepgvm10.fnal.gov
 ```
 
+[Testing Markdown](../instructors/testing-markdown.Rmd)
 
 ![The Carpentries Workbench Rocks!](https://raw.githubusercontent.com/carpentries/logo/master/Badge_Carpentries.svg){alt='Blue Carpentries hex person logo with no text.'}
 

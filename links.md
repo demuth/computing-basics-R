@@ -12,3 +12,8 @@
 [fenced-divs]: https://pandoc.org/MANUAL#divs-and-spans
 [basic-syntax]: https://www.markdownguide.org/basic-syntax
 [extended-syntax]: https://www.markdownguide.org/extended-syntax/
+
+[workbench-transition-guide]: https://carpentries.github.io/workbench/transition-guide.html
+[pandoc-manual-tables]: https://pandoc.org/MANUAL.html#extension-pipe_tables
+[R Markdown Cookbook]: https://pkg.yihui.org/rmarkdown-cookbook/
+[sandpaper-docs]: https://carpentries.github.io/sandpaper-docs/index.html

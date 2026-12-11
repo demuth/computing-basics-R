@@ -90,9 +90,7 @@ Archive: earlier version:  [DUNE Computing Tutorial Dec 2024 Introduction](https
 
 ## Basic setup reminder
 
-FIXME> improve setup link
-
-You should have gone through the [setup sequence](setup.md)
+You should have gone through the [setup sequence](../learners/setup.md) and can login to a DUNE gpvm.
 
 As a reminder you need to choose between running on sl7 in a container or al9.  You do NOT want to mix them.
 
@@ -110,12 +108,21 @@ Here are some example scripts that do most of the setups explained in this tutor
 FIXME> SL7 SL9 Common Error Messages links
 
 - [SL7 setup](sl7_setup.md) 
+- [AL9 setup](al9_setup.md) RECOMMENDED
 
-- [AL9 setup](al9_setup) RECOMMENDED
-
+<!--
 > ## If you run into problems, check out the [Common Error Messages](ErrorMessages) page and the [FAQ page](https://github.com/orgs/DUNE/projects/19/)
 > if that doesn't help, use Slack to ask us about the problem - there is always a new one cropping up.
 {: .challenge} 
+-->
+
+::: callout
+
+## If you run into problems
+
+Check out the [Common Error Messages](../learners/ErrorMessages.md) page and the [FAQ page](https://github.com/orgs/DUNE/projects/19/), if that doesn't help, use Slack to ask us about the problem - there is always a new one cropping up.
+
+:::
 
 <!-- ## Instructional Crew -->
 
@@ -127,7 +134,6 @@ FIXME> SL7 SL9 Common Error Messages links
 - Michael Kirby (FNAL): storage spaces
 - Steven Timm (FNAL): data management 
 - Tom Junk (FNAL): art and LArSoft
-
 
 **Mentors**
 - Amit Bashyal (ANL)
@@ -146,9 +152,9 @@ You must be on the DUNE Collaboration member list and have a valid FNAL or CERN 
 See the old [Indico Requirement page][indico-event-requirements] for more information. 
 Windows users are invited to review the (FIXME> Windows Setup link) 
 <!--[Windows Setup page]({{ site.baseurl }}/Windows.html).-->
-[Windows Setup page](Window.md).
+[Windows Setup page](Windows.md).
 
-[Windows Setup try again for learners](../learners/Windows.md)
+[Windows Setup try again from learners directory](../learners/Windows.md)
 
 You should join the DUNE Slack instance and look 
 in [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) for help with this tutorial
@@ -163,8 +169,10 @@ The livedoc is here
 
 This lesson comes with extras - go to the top of the page and click on extras to get a pulldown menu of useful items.
 
-![Extras List](../learners/fig/extras-learners-fig.png){: .image-with-shadow }{alt}
-Fixme> include links.md link
+FIXME> How to host extras lessons?
+
+![Extras List](../learners/fig/extras.png){: .image-with-shadow }
+FIXME> include links.md link
 <!--{%include links.md%} -->
 
 [metacat]: https://dune.github.io/DataCatalogDocs/
