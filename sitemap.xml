@@ -4,6 +4,9 @@
     <loc>https://demuth.github.io/computing-basics-R/01-introduction.html</loc>
   </url>
   <url>
+    <loc>https://demuth.github.io/computing-basics-R/01.7-InteractiveComputingResources.html</loc>
+  </url>
+  <url>
     <loc>https://demuth.github.io/computing-basics-R/02-storage-spaces.html</loc>
   </url>
   <url>
@@ -40,6 +43,12 @@
     <loc>https://demuth.github.io/computing-basics-R/aio.html</loc>
   </url>
   <url>
+    <loc>https://demuth.github.io/computing-basics-R/al9_setup.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/al9_speedrun.html</loc>
+  </url>
+  <url>
     <loc>https://demuth.github.io/computing-basics-R/citation.html</loc>
   </url>
   <url>
@@ -56,6 +65,9 @@
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/instructor/01-introduction.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/01.7-InteractiveComputingResources.html</loc>
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/instructor/02-storage-spaces.html</loc>
@@ -94,6 +106,12 @@
     <loc>https://demuth.github.io/computing-basics-R/instructor/aio.html</loc>
   </url>
   <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/al9_setup.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/al9_speedrun.html</loc>
+  </url>
+  <url>
     <loc>https://demuth.github.io/computing-basics-R/instructor/citation.html</loc>
   </url>
   <url>
@@ -121,10 +139,22 @@
     <loc>https://demuth.github.io/computing-basics-R/instructor/profiles.html</loc>
   </url>
   <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/putty.html</loc>
+  </url>
+  <url>
     <loc>https://demuth.github.io/computing-basics-R/instructor/reference.html</loc>
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/instructor/setup.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/sl7_setup.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/sl7_speedrun.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/testing-markdown.html</loc>
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/instructor/vnc.html</loc>
@@ -145,10 +175,22 @@
     <loc>https://demuth.github.io/computing-basics-R/profiles.html</loc>
   </url>
   <url>
+    <loc>https://demuth.github.io/computing-basics-R/putty.html</loc>
+  </url>
+  <url>
     <loc>https://demuth.github.io/computing-basics-R/reference.html</loc>
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/setup.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/sl7_setup.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/sl7_speedrun.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/testing-markdown.html</loc>
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/vnc.html</loc>
