@@ -432,8 +432,9 @@ To set up your environment in SL7, the commands are:
 
 Log into a DUNE machine running Alma9
 
-FIXME> challenge solution repair
+FIXME> challenge include aptainer include repair
 
+<!--
 > #### Launch an SL7 container
 > 
 > > ## gpvm apptainer
@@ -448,6 +449,34 @@ FIXME> challenge solution repair
 > > ~~~
 > > {: .language-bash}
 > {: .solution}
+-->
+
+::::::::::::::::::::::: challenge
+
+#### Launch an SL7 container
+
+
+::::::::::::::: solution
+
+## gpvm apptainer
+
+```bash
+/cvmfs/oasis.opensciencegrid.org/mis/apptainer/current/bin/apptainer shell --shell=/bin/bash -B /cvmfs,/exp,/nashome,/pnfs/dune,/opt,/run/user,/etc/hostname,/etc/hosts,/etc/krb5.conf --ipc --pid /cvmfs/singularity.opensciencegrid.org/fermilab/fnal-dev-sl7:latest
+```
+
+::::::::::::::::::::::::
+
+::::::::::::::: solution
+
+## cern apptainer
+
+```bash
+/cvmfs/oasis.opensciencegrid.org/mis/apptainer/current/bin/apptainer shell --shell=/bin/bash -B /cvmfs,/afs,/opt,/run/user,/etc/hostname --ipc --pid /cvmfs/singularity.opensciencegrid.org/fermilab/fnal-dev-sl7:latest
+```
+::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::
+
 
 You will then be in a container which looks like:
 
