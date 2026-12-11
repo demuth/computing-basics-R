@@ -1,7 +1,7 @@
 ---
 title: "Testing-markdown"
-output: html_document
 ---
+<!--output: html_document-->
 
 :::::::::::: keypoints
 
@@ -9,6 +9,18 @@ output: html_document
 
 :::::::::::::::::::::
 
+**Step B. Insert it into a parent episode**
+
+Here we are hoping to print the contents of testing-inclusion.Rmd
+
+Both that and this file are in the instructors directory.
+
+Note it appears that testing-inclusion.Rmd does not need to be listed in config.yaml 
+
+<!--{r, child="testing-inclusion.Rmd"}-->
+
+
+That works?
 
 ```{r}
 print("hello world!")
