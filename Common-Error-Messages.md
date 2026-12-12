@@ -3,6 +3,7 @@ title: Common Error Messages
 teaching: 10
 exercises: 0
 --- 
+<!--permalink: ErrorMessages-->
 
 :::::::::::::::::::::::::::::::::::::::  questions
 
@@ -22,8 +23,6 @@ exercises: 0
 - If you have a question, another five have the same question.
 
 ::::::::::::::::::::::::::::::::::::::::
-
-<!--permalink: ErrorMessages--><!--FIXME> permalink in preamble?-->
 
 ## Common Error Messages 
 
