@@ -114,9 +114,6 @@ Here are some example scripts that do most of the setups explained in this tutor
 {: .challenge} 
 -->
 
-
-FIXME> Common Error Messages links
-
 ::: callout
 
 ## If you run into problems
@@ -151,9 +148,7 @@ There will be live documents linked from [Indico][indico-event-link] for each [Z
 
 You must be on the DUNE Collaboration member list and have a valid FNAL or CERN account. 
 See the old [Indico Requirement page][indico-event-requirements] for more information. 
-Windows users are invited to review the 
-<!--[Windows Setup page]({{ site.baseurl }}/Windows.html).-->
-[Windows Setup page](..learners/Windows.md).
+Windows users are invited to review the [Windows Setup page](..learners/Windows.md).
 
 You should join the DUNE Slack instance and look 
 in [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) for help with this tutorial
@@ -168,9 +163,8 @@ The tutorial livedoc from January 26, 2026 is here:
 
 This lesson comes with extras - go to the top of the page and click on extras to get a pulldown menu of useful items.
 
-FIXME> Provide a landing page for what was formerly in the _extras directory.
-
-[Go to Extras Landing Page](.../learners/extras.md)
+<!-- be sure extras.md is listed in the learners block of config.yaml-->
+[Go to Extras Landing Page](../learners/extras.md)
 
 ![Extras List](../learners/fig/extras.png){alt='Extras menue selectoin'}
 
