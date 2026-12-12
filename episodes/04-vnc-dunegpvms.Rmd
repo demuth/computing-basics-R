@@ -13,18 +13,26 @@ exercises: 2 #exercise time in minutes
 
 ::::::::::::::::::::::::::::: objectives
 
- - Understand virtual network computing techniques
+ - Understand virtual network computing techniques.
 
 ::::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::: keypoints
+
+- Enjoy full windowing from a DUNE gpvm on to your workstation.
+
+:::::::::::::::::::::::::::::::::::::::::
 
 ## Introduction
 
 VNC (Virtual Network Computing) is a graphical desktop-sharing system that uses the Remote Frame Buffer protocol to remotely control another computer. See [Wikipedia VNC][wikivnc]. 
 This document uses [Ken Herner’s work][kensvnc].
 
+<!--
 For some, command line control of a personal computer and navigation of the file structure via a terminal emulator is natural, while others find it to be cumbersome.  For those who use modern windowing environments, say MacOS 27 (Golden Gate), Windows 11, or the latest LTS version on Ubuntu, might prefer the WYSIWYG environments with mouse clicked drop-down menus and the like for their DUNE data analysis workflows.
 
-As the High Performance Computing (HPC) environment is key for both interactive and batch processing of large cloud datasets, it only makes sense to utilize a windowing system, for example when developing analysis code, verification of data via CERN’s root software framework with analysis and histograms remotely displayed, knowing that ample horse power resides on the HPCs at Fermilab, and while you are instead comfortably home.
+As the High Performance Computing (HPC) environment is key for both interactive and batch processing of large cloud datasets, it only makes sense to utilize a windowing system, for example when developing analysis code, verification of data via CERN’s ROOT software with histograms remotely displayed, knowing that ample horse power resides on the HPCs at Fermilab, and while you are instead comfortably home.
+-->
 
 Virtual Network Computing (VNC) is a graphical desktop-sharing system that allows you to remotely control one computer (the server) from another device (the client/viewer) over a network. It transmits mouse and keyboard events from the client to the server and sends screen updates back, enabling full remote control. [[Reference]](https://discover.realvnc.com/what-is-vnc-remote-access-technology).
 
@@ -38,10 +46,10 @@ The iceWM is launched from the dunegpvm, and securely piped to your remote compu
 
 Starting from your personal computer, we build a dunegpvm connector script in your .ssh directory located in your home directory. If needed, from your computer’s terminal:
 ```bash
-macprompt$ cd
-macprompt$ mkdir .ssh 
-macprompt$ cd .ssh
-macprompt$ emacs -nw config-dunegpvmHH
+cd
+mkdir .ssh 
+cd .ssh
+emacs -nw config-dunegpvmHH
 ```
 
 ![xterm window image](fig/dune-vnc-figs/dune-vnc-fig1.png){alt='xterm window displayed'}
@@ -64,7 +72,7 @@ Host dunegpvm??
 Having this, connect to `dunegpvm10` using your version of the `config-dunegpvmHH`:
 
 ```bash
-$ ssh -F ~/.ssh/config-dunegpvmHH dunegpvm10
+ssh -F ~/.ssh/config-dunegpvmHH dunegpvm10
 ```
 
 ![xterm window image](fig/dune-vnc-figs/dune-vnc-fig3.png){alt='xterm window displayed'}
@@ -91,7 +99,7 @@ Note the `LocalFoward/localhost` line now listed, which is to be appended to you
 
 Save your edits and verify that that your LocalForward/localhost was inserted in your config-dungpvmHH file (located in your .ssh directory on your personal computer):
 ```bash
-$ more ~./ssh/config-dunegpvmHH dunegpvm10
+more ~./ssh/config-dunegpvmHH dunegpvm10
 ```
 
 ![xterm window image](fig/dune-vnc-figs/dune-vnc-fig6.png){alt='xterm window displayed'}
@@ -99,8 +107,8 @@ $ more ~./ssh/config-dunegpvmHH dunegpvm10
 Now in a fresh terminal window, connect to one of the virtual machines, 01-10:
 
 ```bash
-$ kinit demuth@FNAL.GOV
-$ ssh -F ~./ssh/config-dunegpvmHH dunegpvm10
+kinit demuth@FNAL.GOV
+ssh -F ~./ssh/config-dunegpvmHH dunegpvm10
 ```
 
 <!--
@@ -115,10 +123,10 @@ $ ssh -F ~./ssh/config-dunegpvmHH dunegpvm10
 You need to do some configuration on the server side, let’s start with adding a `.vnc` directory in your `$HOME` on the dunepgvm:
 
 ```bash
-$ mkdir .vnc
-$ cd .vnc
-$ touch xstartup
-$ emacs -nw xstartup
+mkdir .vnc
+cd .vnc
+touch xstartup
+emacs -nw xstartup
 ```
 
 Create xstartup using the following content:
@@ -145,16 +153,16 @@ icewm-session &
 
 Note the `icewm-session references`, and save your edits. Change the xterm -geometry if you want. Alter file permissions as: 
 ```bash
-$ chmod a+x xstartup
+chmod a+x xstartup
 ```
 
 Create a config file for tigervnc:
 ```bash
-$ cd $HOME
-$ mkdir .config
-$ mkdir .config/tigervnc
-$ touch .config/tigervnc/config
-$ emacs -nw .config/tigervnc/config
+cd $HOME
+mkdir .config
+mkdir .config/tigervnc
+touch .config/tigervnc/config
+emacs -nw .config/tigervnc/config
 ```
 
 Edit the file adding the following:
@@ -170,16 +178,16 @@ alwaysshared
 Knife the # to uncomment the geometry line if desired.  Save and more it (or less it) to verify:
 
 ```bash
-$ more .config/tigervnc/config
+more .config/tigervnc/config
 ```
 
 Another three files to build on the dunegpvm:
 
 ```bash
-$ cd $HOME
-$ pwd
-$ touch .config/baloofilerc
-$ emacs -nw .config/baloofilerc
+cd $HOME
+pwd
+touch .config/baloofilerc
+emacs -nw .config/baloofilerc
 ```
 
 Contents of baloofilerc are:
@@ -194,14 +202,14 @@ Indexing-Enabled=false
 
 Save edits and verify visually:
 ```bash
-$ more .config/baloofilerc
+more .config/baloofilerc
 ```
 
 Create a second config file:
 
 ```bash
-$ touch .config/akonadi_indexing_agentrc
-$ emacs -nw .config/akonadi_indexing_agentrc
+touch .config/akonadi_indexing_agentrc
+emacs -nw .config/akonadi_indexing_agentrc
 ```
 
 Contents of akonadi_indexing_agentrc:
@@ -215,13 +223,13 @@ initialIndexingDone=true
 
 Save edits and verify visually:
 ```bash
-$ more .config/akonadi_indexing_agentrc
+more .config/akonadi_indexing_agentrc
 ```
 
 Create a third config file:
 ```bash
-$ touch .config/akonadi/akonadiserverrc
-$ emacs -nw .config/akonadi/akonadiserverrc
+touch .config/akonadi/akonadiserverrc
+emacs -nw .config/akonadi/akonadiserverrc
 ```
 
 Contents of `akonadiserverrc`:
@@ -244,19 +252,19 @@ StartServer=false
 Where the `UNIX_SOCKET NNNNN` must be determined for the individual by running at the `dunegpvm` command line prompt:
 
 ```bash
-$ id -u
+id -u
 ```
 
 Save edits and verify visually (see that the last line StartServer=false is there).
 
 ```bash
-$ more .config/akonadi/akonadiserverrc
+more .config/akonadi/akonadiserverrc
 ```
 
 Add an 8 character vnc password for security, from the command line on the dunegpvm type
 
 ```bash
-$ vncpasswd
+vncpasswd
 ```
 
 The vnc password you set will be entered in a window prompt on your personal computer.
@@ -264,15 +272,15 @@ The vnc password you set will be entered in a window prompt on your personal com
 Okay, now to log off of the gpvm
 
 ```bash
-$ exit
+exit
 ```
 
 You might open a fresh terminal window on your personal computer, and reconnect to your favorite DUNE gpvm, I type:
 
 ```bash
-$ pwd
-$ kinit demuth@FNAL.GOV
-$ ssh -F ~./ssh/config-dunegpvmHH dunegpvm10
+pwd
+kinit demuth@FNAL.GOV
+ssh -F ~./ssh/config-dunegpvmHH dunegpvm10
 ```
 
 Verify your login was successful, and return to your personal computer opening an xterm window.
@@ -280,7 +288,7 @@ Verify your login was successful, and return to your personal computer opening a
 macOS includes a native Screen Sharing app that can connect to any standard VNC server using an IP address (localhost → 127.0.0.1).
 
 ```bash
-$ open vnc://localhost:5901
+open vnc://localhost:5901
 ```
      
 ![xterm window image](fig/dune-vnc-figs/dune-vnc-fig8.png){alt='xterm window displayed'}
@@ -288,7 +296,7 @@ $ open vnc://localhost:5901
 From this, you can verify that your listening for a connection on port 5901
 
 ```bash
-$ lsof -i :5901
+lsof -i :5901
 ```
 
 
@@ -326,11 +334,11 @@ https://dune.github.io/computing-basics/setup#sl7-version
 
 Once configured, future accesses are nearly seamless, for me (user 5664) these look like:
 ```bash
-mymac> $ kinit username@FNAL.GOV
-mymac> $ ssh -F ~/.ssh/config-dunegpvmXX dunegpvm14
-gpvm#> $ source /nashome/d/dbrailsf/setupVNCNew.sh
-mymac> $ open vnc://localhost:5901
-mymac> $ lsof -i :5901
+mymac> kinit username@FNAL.GOV
+mymac> ssh -F ~/.ssh/config-dunegpvmXX dunegpvm14
+gpvm#> source /nashome/d/dbrailsf/setupVNCNew.sh
+mymac> open vnc://localhost:5901
+mymac> lsof -i :5901
 mymac> Enter vnc pwd in pop-up when iceVM session window appears
 gpvm#> Utilize resources provided through the iceWM interface
 mymac> When completed, use corner red window button to close
@@ -343,7 +351,7 @@ gpvm#> kill PID →if you own the process; PID is a 4-6 digit #
 Alternative scheme using ssh Tunneling:
 
 ```bash
-$ ssh -L 5901:localhost:17369 dunepgvm10.fnal.gov
+ssh -L 5901:localhost:17369 dunepgvm10.fnal.gov
 ```
 
 [Testing Markdown](../instructors/testing-markdown.Rmd)

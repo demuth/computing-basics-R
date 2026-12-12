@@ -4,29 +4,31 @@ teaching: 30
 exercises: 30
 ---
 
-:::::::::::: questions
+:::::::::::::::::::: questions
 
 - How do I get my laptop or desktop set up to do scientific computing
-objectives:
+
+::::::::::::::::::::::::::::::
+
+
+::::::::::::::::::: objectives
 - Learn how to use command line tools
 - Install software you need to do scientific programing
 
-:::::::::::::::::::::
+::::::::::::::::::::::::::::::
 
-::::::::::: keypoints
+:::::::::::::::::::::::::::::::::::: keypoints
 
 - This will be useful for a lot of projects
 - It is also something almost all people who get paid to program are expected to know well
 
-:::::::::::::::::::::
-
+::::::::::::::::::::::::::::::::::::::::::::::
 
 
 ## Computer setup
 
-FIXME> include toc
-
-{% include ComputerSetup.toc.md %}
+FIXME> include ComputerSetup.toc.md repaire
+<!--{% include ComputerSetup.toc.md %}-->
 
 ### Back up your machine
 
@@ -40,15 +42,23 @@ First figure out how to open a terminal on your system.  The Carpentries Shell T
 
 This should be easy on Linux and MacOS but a bit more complicated in Windows.
 
-
 On Linux use xterm, on MacOS go to Utilities and start a Terminal.
 
 On Windows it's a bit more complicated as the underlying operating system is not a unix variant.  
 
+<!--
 > ## We suggest using the [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/about) (WSL). 
 > That page has download instructions.
 {: .callout}
+-->
 
+::::::::::: callout
+
+We suggest using the [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/about) (WSL). 
+
+That page has download instructions.
+
+::::::::::::::::::
 
 
 ### Learn how to use the Unix Shell
@@ -73,10 +83,9 @@ but you need to install [XQuartz][XQuartz]
 
 test it out by typing
 
-~~~
+```bash
 xterm &
-~~~
-{: .language-bash}
+```
 
 You should get a terminal window. You can close it.
 
@@ -87,18 +96,20 @@ Should already have a terminal
 
 test by doing
 
-~~~
+```bash
 xterm &
-~~~
-{: .language-bash}
+```
 
 #### Windows
 
-See the information about [Windows]({{ site.baseurl }}/Windows.html) terminal connections. 
+See the information about [Windows](Windows.md) terminal connections. 
 
-- To do Linux locally, many people like to run an instance of [Windows SubSystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/about).  But it is non-trivial to set up. 
+- To do Linux locally, many people like to run an instance of 
+[Windows SubSystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/about).  
+But it is non-trivial to set up. 
 
-- Alternatively, if you have access to a remote linux system through your institution you can use the Windows terminal/X-windows connections described in [Windows]({{ site.baseurl }}/Windows.html) to connect to that system and work there. 
+- Alternatively, if you have access to a remote linux system through your institution you can use the Windows terminal/X-windows 
+connections described in [Windows](Windows.md) to connect to that system and work there. 
 
 <!--
 > # Note
@@ -108,23 +119,26 @@ See the information about [Windows]({{ site.baseurl }}/Windows.html) terminal co
 
 FIXME> check link to this page
 
-::: callout
+::::::::::: callout
 
 You should now be ready to go for the [setup][setup]. 
 
-:::
+:::::::::::::::::::
 
 
 ### Extra - Get a code editor
 
-Although you will mainly be using python to code to begin with, most HEP code is actually C++ and it is good to have access to a C++ compiler.  Bonus is that you normally get a good editor as well.
+Although you will mainly be using python to code to begin with, most HEP code is actually C++ and it is good to have access 
+to a C++ compiler.  Bonus is that you normally get a good editor as well.
 
 #### OSX
-Compiler/editor: On OSX, you should install [Xcode][Xcode] from the [App store](https://www.apple.com/app-store/).  It will take a lot of disk space. When you try to use it it will ask you to install command line tools.  Do so.
+Compiler/editor: On OSX, you should install [Xcode][Xcode] from the [App store](https://www.apple.com/app-store/).  
+It will take a lot of disk space. When you try to use it it will ask you to install command line tools.  Do so.
 
-Compiler/editor: Even though Xcode is what you use to compile and has an editor, many people prefer to use the [Visual Studio Code](https://code.visualstudio.com) application from Microsoft for editing/testing code.
+Compiler/editor: Even though Xcode is what you use to compile and has an editor, many people prefer to use the 
+[Visual Studio Code](https://code.visualstudio.com) application from Microsoft for editing/testing code.
 
-You can also use vim or emacs if you are old school.
+You can also use emacs or vim or if you are old school.
 
 #### Unix
 - Compiler: your compiler will be gcc
@@ -155,10 +169,7 @@ Likely you should load up the full [Visual Studio][Visual Studio] as it has a ni
 
 [Windows Subsystem for Linux][Windows Subsystem for Linux]
 
-
-FIXME> Test for access to links.md
-
-{%include links.md%}
+<!--{%include links.md%}-->
 
 [New Shell]: https://swcarpentry.github.io/shell-novice/#open-a-new-shell
 [HSF Training Center]: https://hsf-training.org/training-center/
