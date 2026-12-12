@@ -1,16 +1,32 @@
 ---
-title: End of the basics lesson - Continue on your own to learn how to build code and submit batch jobs
+title: End of the basics lesson - continue on your own
 teaching: 5
 exercises: 0
-questions:
+---
+
+::::::::::::::::::::: questions
+
 - How do I learn more? 
-objectives:  
+
+:::::::::::::::::::::::::::::::
+
+
+:::::::::::::::::::: objectives
+
 - Find out about more documentation 
 - Find out how to ask for help from collaborators. 
-keypoints:
+
+:::::::::::::::::::::::::::::::
+
+
+:::::::::::::::::::: keypoints
+
 - There is more documentation!
 - People are hear to help
----
+
+:::::::::::::::::::::::::::::
+
+## Continue on your own to learn how to build code and submit batch jobs.
 
 ## You can ask questions here:
 
@@ -32,5 +48,9 @@ Learn about `bash`, `github`, `python`, `cmake`, `root` and many more HEP comput
 - [The LArSoft tutorial at CERN, February 3-7, 2025](https://indico.cern.ch/event/1461779/) password on the [tutorials page](https://wiki.dunescience.org/wiki/Computing_tutorials)
 
 - [Make your code more efficient]({{ site.baseurl }}/05.1-improve-code-efficiency)
+
 - [LArSoft basics](https://dune.github.io/computing-basics-larsoft)
+
 - [Batch submission basics](https://dune.github.io/computing-basics-batch) (coming soon)
+
+

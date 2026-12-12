@@ -7,7 +7,11 @@ exercises: 0
 ::::::::::::::::::: questions
 
 - Are you fortified with enough information to start your event analysis?
-objectives:
+
+::::::::::::::::::::::::::::::
+
+::::::::::::::::::: objectives
+
 - Reflect on the days of learning.
 
 :::::::::::::::::::::::::::::
@@ -29,7 +33,7 @@ The session will be captured on video a placed here after the workshop for async
 <iframe width="560" height="315" src="https://www.youtube.com/embed/hdjR4M6B8FM" title="DUNE Computing Tutorial May 2022 Closing Remarks" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </center>-->
 
-## Two Days of Training
+## Training Days
 
 The instruction in this one version of the DUNE computing workshop was provided by several experienced physicists and is 
 based on years of experience. 
@@ -44,7 +48,7 @@ We are thankful for the instructor's hard work, and for the numerous participant
 
 FIXME> Add survey link
 
-Please give us feedback on this training by filling out our SURVEY 
+Please give us feedback on this training by filling out our SURVEY (TBA)
 <!--[S U R V E Y](https://forms.gle/qPW8t97EWvbxQtKGA). -->
 
 Entries to the survey are anonymous, any impressions, praise, critiques and suggestions are appreciated.

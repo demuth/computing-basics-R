@@ -350,7 +350,7 @@ First check that you in fact did try to forward a ticket.
 kinit -f -A username@FNAL.GOV
 ```
 
-and that your `~/.ssh/config` on the originating machine actually contains the lines listed above, as an operating system upgrade 
+And that your `~/.ssh/config` on the originating machine actually contains the lines listed above, as an operating system upgrade 
 may have changed them.
 
 If all of that fails, you can `kinit` on the gpvm but do not do so in an X window as that traffic is not encrypted. 
@@ -412,7 +412,7 @@ For this to take into effect, you will need to exit and reconnect through ssh.
 
 :::callout
 
-## Avoid putting experiment specific setups in `.bashrc` or `.profile`
+### Avoid putting experiment specific setups in `.bashrc` or `.profile`
 
 You are going to be doing some setup for dune, which you will also need to  do when you submit batch jobs.  
 It is much easier to make a script `setup_dune.sh` which you execute every time you log in.  
@@ -422,9 +422,8 @@ It also makes it much easier for people to help you debug your setup.
 :::
 
 ## Step 4. Software setup
-### SL7 version
 
-FIXME> Test SL7 to Alma 9 link
+### SL7 version
 
 See [SL7_to_Alma9][SL7_to_Alma9] for more information.
 
@@ -432,7 +431,7 @@ To set up your environment in SL7, the commands are:
 
 Log into a DUNE machine running Alma9
 
-FIXME> challenge include aptainer include repair
+FIXME> challenge include aptainer include repair, currently these are hard coded in on this file.
 
 <!--
 > #### Launch an SL7 container
@@ -453,7 +452,7 @@ FIXME> challenge include aptainer include repair
 
 ::::::::::::::::::::::: challenge
 
-#### Launch an SL7 container
+### Launch an SL7 container
 
 
 ::::::::::::::: solution
@@ -484,7 +483,7 @@ You will then be in a container which looks like:
 Apptainer>
 ```
 
-You can then set up DUNE's code 
+You can then set up DUNE's code: 
 
 ```bash
 source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
@@ -497,7 +496,7 @@ Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org/products/
 Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
 ```
 
-FIXME> sl7_setup_2025.md include
+FIXME> sl7_setup_2025.md include ahead of challenge block.
 <!--{% include sl7_setup_2025.md %}-->
 
 <!--
@@ -514,13 +513,11 @@ FIXME> sl7_setup_2025.md include
 {: .challenge}
 -->
 
-:::::::::::::::::::::::::::: challenge
+<!-- solution blocks (Show me the solution) are designed to be used in challenge blocks -->
 
-#### See if ROOT works
+:::::::::::::::::::::::::::: callout
 
-Try testing ROOT to make certain things are working.
-
-:::::::::::::::: solution
+### Try testing ROOT to make certain things are working.
 
 ```bash
 setup root v6_28_12 -q e26:p3915:prof    # sets up root for you  
@@ -529,14 +526,14 @@ root -l -q $ROOTSYS/tutorials/dataframe/df013_InspectAnalysis.C
 
 You should see a plot that updates and then terminates.  You may need to `export DISPLAY=0:0`.
 
-:::::::::::::::::::::::::
-
 :::::::::::::::::::::::::::::::::::::
 
 
 ### SL7 Caveats for batch submission
 
 We haven't covered batch submission yet but ....
+
+FIXME> Add a link to previous batch submission training?
 
 <!--
 > ## Note: You cannot submit basic grid jobs from the Container
@@ -546,18 +543,16 @@ We haven't covered batch submission yet but ....
 {: .callout} 
 -->
 
-FIXME> callout's link verify
+:::::::::::::: callout
 
-::: callout
-
- ## You cannot submit basic grid jobs from the Container
+You cannot submit basic grid jobs from the Container
  
 You cannot submit jobsub jobs from the Container - you need to open a separate window. 
 In that window do the minimal [Alma9](#alma9-version) setup below and submit your jobs from that window. 
 
 You may need to print your submit command to the screen or a file to do so if your submission is done from a script running on SL7.
 
-:::
+:::::::::::::::::::::
 
 
 ### Alma9 version
@@ -583,7 +578,7 @@ You cannot submit jobs from the Container - you need to open a separate window, 
           ## 4.2 Setting up DUNE software - Alma9 version
 -->
 
-We are moved to the Alma9 version of Unix.  
+We are moved to the Alma9 version of Unix, with limited support for SL7. 
 Not all DUNE code has been ported yet but if you are doing basic root analysis work or not rebuilding LArSoft modules, try it out. 
 
 Alma9 is the operating system you get when you log onto fnal unix or lxplus at CERN.
@@ -598,7 +593,6 @@ FIXME> al9_setup_2025a.md include
 <!--{% include al9_setup_2025a.md %}-->
 
 <!-- 
-
 > > ## You may see a rucio config error message that looks like this
 > > ~~~
 > > ==> Warning: Your rucio config /nashome/X/XXXXX/.config/rucio/dune/etc/rucio.cfg does not list oidc authentication
@@ -607,11 +601,35 @@ FIXME> al9_setup_2025a.md include
 > > {: .output}
 > This happens if you've run older versions of rucio that used kx509 authentication.  Remove `$HOME/.config/rucio/dune/etc/rucio.cfg` as it advises and rerun the `spack load r-m-dd-config` command to reset the config file.  You should not need to do this again.
 {: .callout}
-
  -->
+
+<!-- discussion blocks are designed to be used in spoiler blocks (Show Details) -->
+
+
+::::::::::::::: discussion
+
+### You may see a rucio config error message that looks like this:
+
+```output
+Warning: Your rucio config /nashome/X/XXXXX/.config/rucio/dune/etc/rucio.cfg does not list oidc authentication. 
+If you remove it and spack load r-m-dd-config again it will get regenerated with oidc (Token) authentication.
+```
+
+:::::::::::: spoiler
+
+This happens if you've run older versions of rucio that used kx509 authentication.  
+Remove `$HOME/.config/rucio/dune/etc/rucio.cfg` as it advises and rerun the `spack load r-m-dd-config` command to reset 
+the config file.  You should not need to do this again.
+
+:::::::::::::::::::::
+
+
+::::::::::::::::::::::::::
+
 
 FIXME> callout solution block repair
 
+<!--
 > ### Optional
 > > ## See if ROOT works
 > > Try testing ROOT to make certain things are working
@@ -624,7 +642,20 @@ FIXME> callout solution block repair
 > > You should see a plot that updates and then terminates.   
 > {: .solution}
 {: .callout}
+-->
 
+::::::::::::::::::::: challenge
+
+### Try testing ROOT to make certain things are working on al9.
+
+```bash
+root -l -q $ROOTSYS/share/doc/root/tutorials/dataframe/df013_InspectAnalysis.C
+```
+<!-- # (the spack version of ROOT seems to bury the tutorials.)-->
+
+You should see a plot that updates and then terminates.   
+
+::::::::::::::::::::::::::::::
 
 ### Alma9 Caveats
 
@@ -633,6 +664,10 @@ We will be adding more functionality soon.
 You can run LArSoft code but if you are building code you need to use the [SL7 Container](#sl7-version) method for now. 
 
 ## Step 5. Exercises
+
+### Exercise - SL7 version.
+
+This exercise has been retired.
 
 <!-- 
 ### Exercise - SL7 version 
@@ -687,6 +722,7 @@ Write your desired option on the second line of the file you just created above.
 -->
 
 ### Exercise AL9 version 
+
 This exercise will help organizers see if you reached this step or need help.
 
 1) Start in your home area `cd ~` on the DUNE machine (normally CERN or FNAL) and create the file ```dune_presetup_2025_al9.sh```.  
@@ -696,7 +732,8 @@ And copy this into it:
 FIXME> al9_setup_2025a.md include repair
 <!--{% include al9_setup_2025a.md %}-->
 
-When you start the training, you will have to source this file:
+When you start the tutorial, you will have to source this file:
+
 ```bash
 source ~/dune_presetup_2025_al9.sh
 ```
@@ -717,16 +754,28 @@ date >& /exp/dune/app/users/${USER}/my_first_login.txt
 
 4) With the above, we will check if you reach this point. However we want to tailor this tutorial to your preferences as much as possible. We will let you decide which animals you would like to see in future material, between: "puppy", "cat", "squirrel", "sloth", "unicorn pegasus llama" (or "prefer not to say" of course). Write your desired option on the second line of the file you just created above.
 
-FIXME> Challege block repair
-
+<!--
 > ## Note
 > If you experience difficulties, please ask for help in the Slack channel [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR).  Please mention in your message this is about the Setup step 5. Thanks!
 {: .challenge}
+-->
+
+:::::::::::::::::::::: callout
+
+If you experience difficulties, please ask for help in the Slack channel 
+[#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR).  
+Please mention in your message this is about the Setup step 5. Thanks!
+
+:::::::::::::::::::::::::::::::::
 
 ## Step 6. Getting authentication for streaming and grid access
-In addition to your kerberos access, you need to be in the DUNE VO (Virtual Organization) to access to global DUNE resources. This is necessary in particular to stream data and submit jobs to the grid. If you are on the DUNE collaboration list and have a Fermilab ID you should have been added automatically to the DUNE VO.
 
-<!-- To check if you are on the VO, two commands. The kx509 gets a certificate from your kerberos ticket. On a DUNE machine, type:
+In addition to your kerberos access, you need to be in the DUNE VO (Virtual Organization) to access to global DUNE resources. 
+This is necessary in particular to stream data and submit jobs to the grid. 
+If you are on the DUNE collaboration list and have a Fermilab ID you should have been added automatically to the DUNE VO.
+
+<!-- 
+To check if you are on the VO, two commands. The kx509 gets a certificate from your kerberos ticket. On a DUNE machine, type:
 
 ```bash
 kx509
@@ -741,7 +790,37 @@ Storing certificate in /tmp/x509up_u55793
 
 Your certificate is valid until: Wed Jan 27 18:03:55 2021
 ~~~
-{: .output} -->
+{: .output} 
+-->
+
+
+FIXME> comment out this kx509 certificate, however noting discussion spoiler block function.
+
+:::::::::::::::::::::::::::::: discussion
+
+### Check if you are on the VO:
+
+The kx509 gets a certificate from your kerberos ticket. 
+
+::::::::::::::::::::: spoiler
+
+On a DUNE gpvm, type:
+
+```bash
+kx509
+```
+
+```output
+Authorizing ...... authorized
+Fetching certificate ..... fetched
+Storing certificate in /tmp/x509up_u55793
+
+Your certificate is valid until: Wed Jan 27 18:03:55 2021
+```
+:::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::::
+
 
 To access remote data and grid resources, you will need a token. 
 
@@ -800,9 +879,9 @@ FIXME> site baseurl link to sl7-tokens and ALma 9
 [Alma 9]({{ site.baseurl }}/Tokens/index.html#al9-tokens-)
 -->
 
-[Scientific Linux 7](../learners/Tokens.md#sl7-tokens-)
+[Scientific Linux 7](../learners/Tokens.md#sl7-tokens)
 
-[Alma 9](../learners/Tokens.md#al9-tokens-)
+[Alma 9](../learners/Tokens.md#al9-tokens)
 
 <!-- 
 ```bash
@@ -851,24 +930,41 @@ the `id -u` just returns your numerical user ID
 With this done, you should be able to submit jobs and access remote DUNE storage systems via xroot. 
 -->
 
-FIXME> challenge block repair
-
+<!--
 > ## Issues
 > If you have issues here, please ask [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) in Slack to get support. Please mention in your message it is the Step 6 of the setup. Thanks!
 {: .challenge}
+-->
+
+
+:::::::::::::::::::::: Discussion
+
+### If you have issues with tokens
+
+Ask [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) in Slack to get support. 
+Please mention in your message it is the Step 6 of the setup. Thanks!
+
+:::::::::::::::::::::::::::::::::
+
 
 ## Set up on CERN machines
 
-<!-- Caution: the following instructions are for those of you who do not have a valid FNAL account but have access to CERN machines. -->
+<!-- 
+Caution: the following instructions are for those of you who do not have a valid FNAL account but have access to CERN machines. 
+-->
 
-> ## Warning: Some data access operations here still require a fermilab account and the Fermilab VO. We are working on a solution.  
-{: .callout}
+::::::::::::::::::::: caution
 
-See [https://github.com/DUNE/data-mgmt-ops/wiki/Using-Rucio-to-find-Protodune-files-at-CERN](https://github.com/DUNE/data-mgmt-ops/wiki/Using-Rucio-to-find-Protodune-files-at-CERN) for instructions on getting full access to DUNE data via metacat/rucio from lxplus. 
+### Some data access operations here still require a Fermilab account and the Fermilab VO. 
+
+We are working on a solution.  
+
+:::::::::::::::::::::::::::::
+
+See [https://github.com/DUNE/data-mgmt-ops/wiki/Using-Rucio-to-find-Protodune-files-at-CERN](https://github.com/DUNE/data-mgmt-ops/wiki/Using-Rucio-to-find-Protodune-files-at-CERN) 
+for instructions on getting full access to DUNE data via `metacat/rucio` from lxplus. 
 
 ### Setup in Alma9 
-
-FIXME> Verify AL9setup link
 
 The directions above at: [AL9_setup](#alma9-version) above should work directly at CERN, do those and proceed to step 3. 
 
@@ -882,8 +978,15 @@ as you log onto a `lxplus.cern.ch` computer.
 
 Fire up the Apptainer as explained in [SL7 Setup](#sl7-version) but with a slightly different version as mounts are different.
 
-```bash
+FIXME> repair include reusable file apptainer_cern.md, currently hardcoded here
+<!--
+bash
 {% include apptainer_cern.md %}
+```
+-->
+
+```bash
+/cvmfs/oasis.opensciencegrid.org/mis/apptainer/current/bin/apptainer shell --shell=/bin/bash -B /cvmfs,/afs,/opt,/run/user,/etc/hostname --ipc --pid /cvmfs/singularity.opensciencegrid.org/fermilab/fnal-dev-sl7:latest
 ```
 
 You may have to add some mounts - here I added `/afs/` but removed `/nashome/`, `/exp/`, `/etc/krb5.conf` and `/pnfs/`.
@@ -896,8 +999,6 @@ Set up the DUNE software
 source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
 ```
 
-FIXME> output block repair
-
 ```output
 Setting up larsoft UPS area... /cvmfs/larsoft.opensciencegrid.org/products/
 Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
@@ -905,9 +1006,10 @@ Setting up DUNE UPS area... /cvmfs/dune.opensciencegrid.org/products/dune/
 
 ### Getting authentication for data access
 
-If you have a Fermilab account already, get a token as described in [tokens](#tokens-method)
+If you have a Fermilab account already, get a token as described above in the section [tokens](#tokens-method).
 
 ### Access tutorial datasets
+
 Normally, the datasets are accessible through the grid resources. 
 But with your CERN account, you may not be part of the DUNE VO yet (more on this during the tutorial). 
 We found a workaround: some datasets have been copied locally for you. You can check them here:
@@ -933,13 +1035,12 @@ Be sure to mention "Setup on CERN machines" if that is the case, and we will do 
 {: .keypoints}
 -->
 
-::: keypoints
+::::::::::: keypoints
 
 ## If you can list the files above, you should be able to do most of the tutorial on LArSoft.
 
-:::
+:::::::::::::::::::::
 
-FIXME> checklist block repair
 
 
 <!--
@@ -952,8 +1053,7 @@ FIXME> checklist block repair
 
 ## Connecting to CERN machines will not give you the best experience to understand storage spaces and data management. 
 
-If you obtain a FNAL account in the future, you can however do the training through the recorded videos that will be made 
-available after the event.
+If you obtain a FNAL account in the future, you can however do the training through the recorded videos that will be made available after the event.
 
 :::
 
@@ -963,17 +1063,16 @@ available after the event.
 {: .discussion}
 -->
 
-::: discussion
+:::::::::::::: discussion
 
-## If you have issues here 
+### Issues: If you have issues here 
 
 Please go to the [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) Slack channel to get support. 
 Please note that you are on a CERN machine in your message. Thanks!
 
-:::
+::::::::::::::::::::::::
 
-FIXME> discussion source callout repair
-
+<!--
 > ## Optional - make an alias!
 > > ## See how you can make an alias so you don't have to type everything
 > > You can store this in your (minimal) .bashrc or .profile if you want this alias to be available in all sessions. The alias will be defined but not executed. Only if you type the command `dune_setup7` yourself.> Not familiar with aliases? Read below.
@@ -1002,6 +1101,57 @@ FIXME> discussion source callout repair
 > > Your terminal will execute the long command. This will work for your current session (if you disconnect, the alias won't exist anymore). 
 > {: .solution}
 {: .callout}
+-->
+
+:::::::::::::::::::: discussion
+
+### Make an alias
+
+See how you can make an alias so you don't have to type any of these long commands.
+
+:::::::::::::::: spoiler
+
+You can store this in your (minimal) .bashrc or .profile if you want this alias to be available in all sessions. 
+
+Check your home directory on a DUNE gpvm by using the command `ls -al` to see if .bashrc or .profile exist, if not create either or both.
+Inserting an echo statement like `echo Running $PWD/.bashrc for $USER` at the bottom or top of the file.
+
+Try seeting an alias called `dune_setup9`will be defined but not executed. Only if you type the command `dune_setup9` yourself.
+
+Not familiar with aliases? Read below.
+
+To create unix custom commands for yourself, we use 'aliases':
+
+```bash
+alias my_custom_commmand='the_long_command_you_want_to_alias_in_a_shorter_custom_name'
+```
+
+For DUNE SL7 setup, you can type for instance:
+
+```bash
+alias dune_setup7='source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh'
+```
+
+or
+
+```bash
+alias dune_setup9='source /cvmfs/larsoft.opensciencegrid.org/spack-packages/setup-env.sh'
+```
+
+So after defining the alias typing 
+
+```bash
+dune_setup
+```
+
+is identical to typping the long `source` item, and your terminal will execute the long command. 
+
+This will work for your current session. If you disconnect, the alias won't exist anymore, unless you included it in your .bashrc file.
+
+
+::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::
 
 ## Useful Links
    
@@ -1009,9 +1159,9 @@ The [DUNE FAQ][DUNE FAQ] on GitHub.
 
 [Wiki page][dune-wiki-interactive-resources] on DUNE's interactive computing resources, including tips on using Kerberos and VNC.
 
-<!--
-{% include links.md %} <!-- inclusion top level links.md is automatic now -->
--->
+You have reached the end of this episode.
+
+<!--{% include links.md %} inclusion top level links.md is automatic now -->
 
 [SL7_to_Alma9]: https://wiki.dunescience.org/wiki/SL7_to_Alma9_conversion#SL7_to_Alma_9_conversion
 [Spack documentation]: https://fifewiki.fnal.gov/wiki/Spack
