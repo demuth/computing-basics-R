@@ -47,10 +47,9 @@ The May 2023 DUNE computing training spanned two days: [Indico site](https://ind
 This is a short 3 hour version of the basics which follows the agenda at [Indico 75882](https://indico.fnal.gov/event/75882/).
 
 We will be adding/offering additional tutorials.  An important recent one is:
+[The LArSoft tutorial at CERN, February 3-7, 2025](https://indico.cern.ch/event/1461779/) password on the [tutorials page](https://wiki.dunescience.org/wiki/Computing_tutorials).
 
-[The LArSoft tutorial at CERN, February 3-7, 2025](https://indico.cern.ch/event/1461779/) password on the [tutorials page](https://wiki.dunescience.org/wiki/Computing_tutorials)
-
-[Also check out the longer list of DUNE computing tutorials](https://wiki.dunescience.org/wiki/Computing_tutorials) (collaborators only)
+[Also check out the longer list of DUNE computing tutorials](https://wiki.dunescience.org/wiki/Computing_tutorials) (collaborators only).
 
 ### Workshop Welcome and Introduction Video from September 2026
 
@@ -164,9 +163,9 @@ The tutorial livedoc from January 26, 2026 is here:
 This lesson comes with extras - go to the top of the page and click on extras to get a pulldown menu of useful items.
 
 <!-- be sure extras.md is listed in the learners block of config.yaml-->
-[Go to Extras Landing Page](../learners/extras.md)
+[Go to the Extras Landing Page](../learners/extras.md)
 
-![Extras List](../learners/fig/extras.png){alt='Extras menue selectoin'}
+![Extras Listing from pre-2027 tutorials](../learners/fig/extras.png){alt='Extras menue selectoin'}
 
 [metacat]: https://dune.github.io/DataCatalogDocs/
 [rucio]: https://rucio.github.io/documentation/

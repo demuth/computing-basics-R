@@ -10,17 +10,19 @@ exercises: 5
 
 ::::::::::::::::::::::::::::::::::: 
 
-## Computer Setup
+## Related Works
 
-[Basic Computer Setup](ComputerSetup.md)
+For Learners:
 
-## Windows Setup
+- [Basic Computer Setup](ComputerSetup.md)
+- [Windows Setup](ComputerSetup.md)
+- [Putty Setup](putty.md)
+- [CVMFS](02.3-cvmfs.md)
+- [UPS](03.2-UPS.md)
+- [Improve Code Efficiency](05.1-improve-code-efficiency.md)
 
-[Windows Setup](ComputerSetup.md)
+Instructors:
 
-## Putty Setup
-
-[Putty Setup](putty.md)
-
+- [R Sandbox](../instructors/testing-markdown.Rmd)
 
 
