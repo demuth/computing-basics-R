@@ -1,6 +1,8 @@
 ---
-title: Example SL7 setup for a new session
-----
+title: 'Example SL7 setup for a new session'
+teaching: 5 
+exercises: 5
+---
 <!--permalink: sl7_setup-->
 
 ::::::::::::::::::::::::: keypoints
