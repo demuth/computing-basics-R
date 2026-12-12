@@ -68,19 +68,36 @@ contact: 'david.demuth@vcsu.edu'
 # Order of episodes in your lesson
 episodes:
 - 01-introduction.md
+- 01.7-InteractiveComputingResources.md
 - 02-storage-spaces.md
 - 03-data-management.md
+- 04-vnc-dunegpvms.Rmd
+- 05-end-of-basics.md
+- 10-closing-remarks.md
 
 # Information for Learners
 learners:
 - reference.md
 - setup.md
+- Windows.md
+- Common-Error-Messages.md
+- al9_setup.md
+- sl7_setup.md
+- al9_speedrun.md
+- sl7_speedrun.md
+- putty.md
 
 # Information for Instructors
 instructors:
+- instructor-notes.md
+- instructor-tips.md
+- glossary.md
+- testing-markdown.Rmd
 
 # Learner Profiles
 profiles:
+- instructor.md
+- maintainer.md
 
 # Customisation ---------------------------------------------
 #
