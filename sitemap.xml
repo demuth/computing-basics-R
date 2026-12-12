@@ -10,7 +10,13 @@
     <loc>https://demuth.github.io/computing-basics-R/02-storage-spaces.html</loc>
   </url>
   <url>
+    <loc>https://demuth.github.io/computing-basics-R/02.3-cvmfs.html</loc>
+  </url>
+  <url>
     <loc>https://demuth.github.io/computing-basics-R/03-data-management.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/03.2-UPS.html</loc>
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/04-Spack.html</loc>
@@ -20,6 +26,9 @@
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/05-end-of-basics.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/05.1-improve-code-efficiency.html</loc>
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/10-closing-remarks.html</loc>
@@ -76,7 +85,13 @@
     <loc>https://demuth.github.io/computing-basics-R/instructor/02-storage-spaces.html</loc>
   </url>
   <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/02.3-cvmfs.html</loc>
+  </url>
+  <url>
     <loc>https://demuth.github.io/computing-basics-R/instructor/03-data-management.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/03.2-UPS.html</loc>
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/instructor/04-Spack.html</loc>
@@ -86,6 +101,9 @@
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/instructor/05-end-of-basics.html</loc>
+  </url>
+  <url>
+    <loc>https://demuth.github.io/computing-basics-R/instructor/05.1-improve-code-efficiency.html</loc>
   </url>
   <url>
     <loc>https://demuth.github.io/computing-basics-R/instructor/10-closing-remarks.html</loc>

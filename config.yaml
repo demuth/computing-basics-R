@@ -87,6 +87,9 @@ learners:
 - sl7_speedrun.md
 - putty.md
 - extras.md
+- 02.3-cvmfs.md
+- 03.2-UPS.md
+- 05.1-improve-code-efficiency.md
 
 # Information for Instructors
 instructors:
