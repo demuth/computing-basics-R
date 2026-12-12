@@ -105,8 +105,6 @@ source dune_presetup_2026_al9.sh
 
 Here are some example scripts that do most of the setups explained in this tutorial.  You need to store these in your home area, source them every time you log in, and possibly update them as code versions evolve. 
 
-FIXME> SL7 SL9 Common Error Messages links
-
 - [SL7 setup](sl7_setup.md) 
 - [AL9 setup](al9_setup.md) RECOMMENDED
 
@@ -116,11 +114,14 @@ FIXME> SL7 SL9 Common Error Messages links
 {: .challenge} 
 -->
 
+
+FIXME> Common Error Messages links
+
 ::: callout
 
 ## If you run into problems
 
-Check out the [Common Error Messages](../learners/ErrorMessages.md) page and the [FAQ page](https://github.com/orgs/DUNE/projects/19/), if that doesn't help, use Slack to ask us about the problem - there is always a new one cropping up.
+Check out the [Common Error Messages](../learners/Common-Error-Messages.md) page and the [FAQ page](https://github.com/orgs/DUNE/projects/19/), if that doesn't help, use Slack to ask us about the problem - there is always a new one cropping up.
 
 :::
 
