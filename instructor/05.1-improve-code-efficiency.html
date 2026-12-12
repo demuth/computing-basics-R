@@ -466,13 +466,13 @@ for (size_t i=0; i&lt;n_channels; ++i)
   sum += result.at(i)*f;
 }</code></pre>
 </div>
-<p>Below: Code Example 2 (BAD)</p>
 <p>The example above also takes advantage of the fact that
 floating-point multiplies generally have significantly less latency than
 floating-point divides (this is still true, even with modern CPUs).</p>
 <p><strong>Use sqrt():</strong> Don’t use <code>pow()</code> or
 <code>TMath::Power</code> when a multiplication or <code>sqrt()</code>
 function can be used.</p>
+<p>Below: Code Example 2 (BAD)</p>
 <div class="codewrapper">
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
@@ -502,12 +502,31 @@ it to be called twice.</p>
 <div class="codewrapper">
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
+<pre class="output" tabindex="0"><code>double r = TMath::Sqrt( slow_function_calculating_x()*
+slow_function_calculating_x() +
+slow_function_calculating_y()*
+slow_function_calculating_y() );
+}</code></pre>
+</div>
+<p>Below, Code Example 3 (GOOD)</p>
+<div class="codewrapper">
+<h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="output" tabindex="0"><code>double r = TMath::Sqrt( TMath::Sq(slow_function_calculating_x()) +
+TMath::Sq(slow_function_calculating_y()));</code></pre>
+</div>
+<p><strong>Don’t call <code>sqrt()</code> if you don’t have
+to.</strong></p>
+<p>Below, Code Example 4 (BAD)</p>
+<div class="codewrapper">
+<h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
 <pre class="output" tabindex="0"><code><span><span class="kw">if</span> <span class="op">(</span><span class="fu">TMath</span><span class="fu">::</span><span class="fu">Sqrt</span><span class="op">(</span> <span class="va">x</span><span class="op">*</span><span class="va">x</span> <span class="op">+</span> <span class="va">y</span><span class="op">*</span><span class="va">y</span> <span class="op">)</span> <span class="op">&lt;</span> <span class="va">rcut</span> <span class="op">)</span></span>
 <span><span class="op">{</span></span>
 <span><span class="fu">do_something</span><span class="op">(</span><span class="op">)</span>;</span>
 <span><span class="op">}</span></span></code></pre>
 </div>
-<p>Below, Code Example 3 (GOOD)</p>
+<p>Below, Code Example 4 (GOOD)</p>
 <div class="codewrapper">
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
@@ -548,7 +567,7 @@ if you want to find the first instance of an object. If you want to find
 the last instance, just count backwards and stop at the first one you
 find; or use <code>std::upper_bound</code>.</p>
 <p><strong>Don’t needlessly mix floats and doubles.</strong></p>
-<p>Below, Code Example 4 (BAD)</p>
+<p>Below, Code Example 5 (BAD)</p>
 <div class="codewrapper">
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
@@ -561,7 +580,7 @@ float rsq = results.at(i)*result.at(i);
 sum += rsq;
 }</code></pre>
 </div>
-<p>Below, Code Example 4 (GOOD)</p>
+<p>Below, Code Example 5 (GOOD)</p>
 <div class="codewrapper">
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
@@ -605,7 +624,7 @@ from the VD coldbox channel map. Bad, inefficient code courtesy of Tom
 Junk, and good code suggestion courtesy of Alessandro Thea.<br>
 The <code>infotohcanmap</code> object is a map of maps of maps:
 <code>std::unordered_map&lt;int,std::unordered_map&lt;int,std::unordered_map&lt;int,int&gt; &gt; &gt; infotochanmap;</code></p>
-<p>Below, Code Example 5 (BAD)</p>
+<p>Below, Code Example 6 (BAD)</p>
 <div class="codewrapper">
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
@@ -623,7 +642,7 @@ if (fm3 == m2.end()) return r;
 r = fm3-&gt;second;
 return r;</code></pre>
 </div>
-<p>Below, Code Example 5 (GOOD)</p>
+<p>Below, Code Example 6 (GOOD)</p>
 <div class="codewrapper">
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
