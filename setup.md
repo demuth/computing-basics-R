@@ -1,5 +1,5 @@
 ---
-title: Mission Setup
+title: 'Mission Setup'
 teaching: 60
 exercises: 20
 ---
