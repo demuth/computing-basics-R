@@ -534,7 +534,7 @@ You should see a plot that updates and then terminates.  You may need to `export
 
 We haven't covered batch submission yet but ....
 
-FIXME> Add a link to previous batch submission training?
+FIXME> Add a reference link to previous batch submission training?
 
 <!--
 > ## Note: You cannot submit basic grid jobs from the Container
@@ -605,8 +605,6 @@ FIXME> al9_setup_2025a.md include
  -->
 
 <!-- discussion blocks are designed to be used in spoiler blocks (Show Details) -->
-
-
 ::::::::::::::: discussion
 
 ### You may see a rucio config error message that looks like this:
@@ -626,9 +624,6 @@ the config file.  You should not need to do this again.
 
 
 ::::::::::::::::::::::::::
-
-
-FIXME> callout solution block repair
 
 <!--
 > ### Optional
@@ -666,7 +661,7 @@ You can run LArSoft code but if you are building code you need to use the [SL7 C
 
 ## Step 5. Exercises
 
-### Exercise - SL7 version.
+### Exercise SL7 version.
 
 This exercise has been retired.
 
@@ -733,6 +728,8 @@ And copy this into it:
 FIXME> al9_setup_2025a.md include repair
 <!--{% include al9_setup_2025a.md %}-->
 
+[See instead](../learners/al9_setup_2025a.md)
+
 When you start the tutorial, you will have to source this file:
 
 ```bash
@@ -753,14 +750,14 @@ mkdir -p /pnfs/dune/persistent/users/${USER}
 date >& /exp/dune/app/users/${USER}/my_first_login.txt
 ```
 
-4) With the above, we will check if you reach this point. However we want to tailor this tutorial to your preferences as much as possible. We will let you decide which animals you would like to see in future material, between: "puppy", "cat", "squirrel", "sloth", "unicorn pegasus llama" (or "prefer not to say" of course). Write your desired option on the second line of the file you just created above.
+4) With the above, we will check if you reach this point. However we want to tailor this tutorial to your preferences as much as possible. 
+We will let you decide which animals you would like to see in future material, between: "puppy", "cat", "squirrel", "sloth", "unicorn pegasus llama" (or "prefer not to say" of course). Write your desired option on the second line of the file you just created above.
 
 <!--
 > ## Note
 > If you experience difficulties, please ask for help in the Slack channel [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR).  Please mention in your message this is about the Setup step 5. Thanks!
 {: .challenge}
 -->
-
 :::::::::::::::::::::: callout
 
 If you experience difficulties, please ask for help in the Slack channel 
