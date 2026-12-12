@@ -158,7 +158,7 @@ Windows users are invited to review the
 You should join the DUNE Slack instance and look 
 in [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) for help with this tutorial
 
-go to [https://atwork.dunescience.org/tools/](https://atwork.dunescience.org/tools/) scroll down to Slack and 
+Go to [https://atwork.dunescience.org/tools/](https://atwork.dunescience.org/tools/) scroll down to Slack and 
 request an invite.  Please do not do this if you are already in DUNE Slack.
 
 The tutorial livedoc from January 26, 2026 is here:
@@ -169,6 +169,8 @@ The tutorial livedoc from January 26, 2026 is here:
 This lesson comes with extras - go to the top of the page and click on extras to get a pulldown menu of useful items.
 
 FIXME> Provide a landing page for what was formerly in the _extras directory.
+
+[Go to Extras Landing Page](.../learners/extras.md)
 
 ![Extras List](../learners/fig/extras.png){alt='Extras menue selectoin'}
 
