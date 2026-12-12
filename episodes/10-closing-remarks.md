@@ -2,13 +2,21 @@
 title: Closing Remarks
 teaching: 10
 exercises: 0
-questions:
+---
+
+::::::::::::::::::: questions
+
 - Are you fortified with enough information to start your event analysis?
 objectives:
 - Reflect on the days of learning.
-keypoints:
+
+:::::::::::::::::::::::::::::
+
+::::::::::::::::::: keypoints
+
 - The DUNE Computing Consortium has presented this workshop so as to broaden the use of software tools used for analysis.
----
+
+::::::::::::::::::::::::::::
 
 # Closing Remarks
 
@@ -23,19 +31,23 @@ The session will be captured on video a placed here after the workshop for async
 
 ## Two Days of Training
 
-The instruction in this one day version of the DUNE computing workshop was provided by several experienced physicists and is based on years of experience. 
+The instruction in this one version of the DUNE computing workshop was provided by several experienced physicists and is 
+based on years of experience. 
 
 The secure access to Fermilab computing systems and a familiarity with data storage are key components.
 
 Data management and event processing tools were described and modeled. 
 
-Art and LArSoft were introduced
-
 We are thankful for the instructor's hard work, and for the numerous participants who joined.
 
 ##  Survey time!
 
-Please give us feedback on this training by filling out our [S U R V E Y](https://forms.gle/qPW8t97EWvbxQtKGA). Entries to the survey are anonymous, any impressions, praise, critiques and suggestions are appreciated.
+FIXME> Add survey link
+
+Please give us feedback on this training by filling out our SURVEY 
+<!--[S U R V E Y](https://forms.gle/qPW8t97EWvbxQtKGA). -->
+
+Entries to the survey are anonymous, any impressions, praise, critiques and suggestions are appreciated.
 
 ##  Next Steps
 
@@ -56,4 +68,4 @@ See also the [GitHub FAQ][dune-faq] site for DUNE Computing.
 [dune-slack]: https://dunescience.slack.com/archives/C02TJDHUQPR
 [dune-faq]: https://github.com/DUNE/FAQ/issues
 
-{%include links.md%} 
+<!--{%include links.md%}-->
