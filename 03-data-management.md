@@ -121,7 +121,7 @@ and share your work with others and will be required for publication of results.
 FIXME> repair include OfficialDatasets_include.md 
 <!--{% include OfficialDatasets_include.md %}-->
 
-Try [instead](OfficialDataset_include.md)
+Try [instead](OfficialDatasets_include.md).
 
 You can also query the catalogs yourself using [metacat][metacat] and [rucio][rucio] catalogs.  
 Metacat contains information about file content and official datasets, rucio stores the physical location of those files.  
