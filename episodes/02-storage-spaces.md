@@ -1,5 +1,5 @@
 ---
-title: Storage Spaces (2026)
+title: 'Storage Spaces (2026)'
 teaching: 30
 exercises: 15
 ---

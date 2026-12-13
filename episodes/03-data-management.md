@@ -261,10 +261,7 @@ children:
 
 ### What do those fields mean? 
 
-FIXME> test glossary link
-
 Look in the [glossary][MetaCatGlossary] to see what those fields mean. 
-
 
 :::::::::::::::::::: caution
 

@@ -5,7 +5,7 @@ exercises: 0
 ---
 <!-- permalink: sl7_speedrun-->
 
-:::::::::::::::::; keypoints
+::::::::::::::::: keypoints
 
 - all in one place
 
