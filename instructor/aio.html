@@ -2529,16 +2529,24 @@ before submitting them all.</p>
 </h3>
 <pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" tabindex="-1" aria-label="code-block-9-1"></a><span class="ex">metacat</span> query <span class="at">-s</span> <span class="st">"files from fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official"</span></span></code></pre>
 </div>
-<p>output Files: 20648 Total size: 34550167782531 (34.550 TB)</p>
-<pre><code>
-this may take a while as that is a big dataset.
-
-### What describes a dataset?
-
-Let's look at the metadata describing an anti-neutrino dataset: the `-j` means json output
-
-```bash
-metacat dataset show -j fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official</code></pre>
+<div class="codewrapper">
+<h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="output" tabindex="0"><code>Files:        20648
+Total size:   34550167782531 (34.550 TB)</code></pre>
+</div>
+<p>This may take a while as that is a big dataset.</p>
+</div>
+<div class="section level3">
+<h3 id="what-describes-a-dataset">What describes a dataset?<a class="anchor" aria-label="anchor" href="#what-describes-a-dataset"></a>
+</h3>
+<p>Let’s look at the metadata describing an anti-neutrino dataset: the
+<code>-j</code> means json output</p>
+<div class="codewrapper sourceCode" id="cb11">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" tabindex="-1" aria-label="code-block-11-1"></a><span class="ex">metacat</span> dataset show <span class="at">-j</span> fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official</span></code></pre>
+</div>
 <div class="codewrapper">
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
@@ -2585,10 +2593,10 @@ interesting.</p>
 <p>You can either locate and click on a dataset in the <a href="https://dune-tech.rice.edu/dunecatalog/" class="external-link">web data catalog</a> or
 use the <a href="https://metacat.fnal.gov:9443/dune_meta_prod/app/gui" class="external-link">metacat web
 interface</a> or use the command line:</p>
-<div class="codewrapper sourceCode" id="cb12">
+<div class="codewrapper sourceCode" id="cb13">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" tabindex="-1" aria-label="code-block-12-1"></a><span class="ex">metacat</span> query  <span class="st">"files from  fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official ordered limit 10"</span></span></code></pre>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" tabindex="-1" aria-label="code-block-13-1"></a><span class="ex">metacat</span> query  <span class="st">"files from  fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official ordered limit 10"</span></span></code></pre>
 </div>
 <p>will list the first 10 files in that dataset (you probably don’t want
 to list all 20648)</p>
@@ -2608,7 +2616,6 @@ export SAM_EXPERIMENT=dune
 <section><h2 class="section-heading" id="getting-file-locations-using-rucio">Getting file locations using Rucio<a class="anchor" aria-label="anchor" href="#getting-file-locations-using-rucio"></a>
 </h2>
 <hr class="half-width">
-<p>FIXME&gt; test Rucio link</p>
 <p>To find the physical location of your files, you need to use <a href="#Rucio">Rucio</a> directly or give the <a href="https://dunejustin.fnal.gov/docs/tutorials.dune.md" class="external-link">justIN</a>
 batch system your <code>metacat</code> query and it will locate them for
 you.</p>
@@ -2633,11 +2640,11 @@ it. New users may not automatically be added.</p>
 <p>You may need to redo this as tokens expire. The first time it will
 ask you to open a web browser, authenticate and enter the long string it
 delivers to you.</p>
-<div class="codewrapper sourceCode" id="cb13">
+<div class="codewrapper sourceCode" id="cb14">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" tabindex="-1" aria-label="code-block-13-1"></a><span class="ex">justin</span> time </span>
-<span id="cb13-2"><a href="#cb13-2" tabindex="-1" aria-label="code-block-13-2"></a><span class="ex">justin</span> get-token</span></code></pre>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" tabindex="-1" aria-label="code-block-14-1"></a><span class="ex">justin</span> time </span>
+<span id="cb14-2"><a href="#cb14-2" tabindex="-1" aria-label="code-block-14-2"></a><span class="ex">justin</span> get-token</span></code></pre>
 </div>
 <!-- {: .callout} -->
 <!-- You need to authenticate to rucio:
@@ -2682,10 +2689,10 @@ You will have to do this sequence weekly as your token expires.
 <p>Then use rucio to find out about a file’s locations. the –protocols
 flag makes certain you get the streaming <code>root:</code>
 location.</p>
-<div class="codewrapper sourceCode" id="cb14">
+<div class="codewrapper sourceCode" id="cb15">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" tabindex="-1" aria-label="code-block-14-1"></a><span class="ex">rucio</span> replica list file fardet-vd:prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root <span class="at">--pfns</span> <span class="at">--protocols</span><span class="op">=</span>root</span></code></pre>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb15-1"><a href="#cb15-1" tabindex="-1" aria-label="code-block-15-1"></a><span class="ex">rucio</span> replica list file fardet-vd:prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root <span class="at">--pfns</span> <span class="at">--protocols</span><span class="op">=</span>root</span></code></pre>
 </div>
 <p>returns 2 locations:</p>
 <div class="codewrapper">
@@ -2704,12 +2711,12 @@ copy the file to our local disk or access the file via xroot.</p>
 <div id="testing---access-a-file" class="callout-inner">
 <h3 class="callout-title">Testing - access a file</h3>
 <div class="callout-content">
-<p>Try to access the file at manchester using the command:</p>
-<div class="codewrapper sourceCode" id="cb16">
+<p>Try to access the file at manchester.ac.uk using the command:</p>
+<div class="codewrapper sourceCode" id="cb17">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" tabindex="-1" aria-label="code-block-16-1"></a><span class="ex">root</span> <span class="at">-l</span> root://meitner.tier2.hep.manchester.ac.uk:1094//cephfs/experiments/dune/RSE/fardet-vd/fd/a6/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root</span>
-<span id="cb16-2"><a href="#cb16-2" tabindex="-1" aria-label="code-block-16-2"></a><span class="ex">_file0-</span><span class="op">&gt;</span>ls<span class="er">(</span><span class="kw">)</span></span></code></pre>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb17-1"><a href="#cb17-1" tabindex="-1" aria-label="code-block-17-1"></a><span class="ex">root</span> <span class="at">-l</span> root://meitner.tier2.hep.manchester.ac.uk:1094//cephfs/experiments/dune/RSE/fardet-vd/fd/a6/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root</span>
+<span id="cb17-2"><a href="#cb17-2" tabindex="-1" aria-label="code-block-17-2"></a><span class="ex">_file0-</span><span class="op">&gt;</span>ls<span class="er">(</span><span class="kw">)</span></span></code></pre>
 </div>
 </div>
 </div>
