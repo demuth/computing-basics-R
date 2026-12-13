@@ -25,8 +25,6 @@ exercises: 15
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-FIXME> keypoints not listing 
-
 FIXME> 03-data-management.toc.md include repair
 <!--{% include 03-data-management.toc.md %}-->
 
@@ -42,7 +40,8 @@ FIXME> 03-data-management.toc.md include repair
 05-DUNE_Computing_Unicamp_20260912-Data-Search.mp4 https://youtu.be/pPmMlQZ-bgA 
 -->
 
-Session materials associated with Dr. Higuero's Data Search presentation can be found on [Indico 75882](https://indico.fnal.gov/event/75882/).
+Session materials associated with Dr. Higuero's Data Search presentation can be found on 
+[Indico 75882](https://indico.fnal.gov/event/75882/).
 
 <!--
 ## Session Video from December 2024
@@ -57,7 +56,8 @@ The session video on December 10, 2024 was captured for your asynchronous review
 </center>
 -->
 
-Archive of an earlier version of a data management training: [DUNE Computing Tutorial Dec 2024 Data Management](https://youtu.be/BGDdeflZDUs)
+Archive of an earlier version of a data management training: 
+[DUNE Computing Tutorial Dec 2024 Data Management](https://youtu.be/BGDdeflZDUs)
 
 
 <!--
@@ -74,7 +74,9 @@ Quiz blocks are added in this lesson and should be administered in the closing m
 ## Introduction
 
 ### What we need to do to produce accurate physics results
-DUNE has a lot of data which is processed through a complicated chain of steps. We try to abide by [FAIR](https://www.go-fair.org/fair-principles/) (Findable, Accesible, Intepretable and Reproducible) principles in our use of data.  
+DUNE has a lot of data which is processed through a complicated chain of steps. 
+We try to abide by [FAIR](https://www.go-fair.org/fair-principles/) (Findable, Accesible, Intepretable and Reproducible) principles 
+in our use of data.  
 
 Our [DUNE Physics Analysis Review Procedures](https://docs.dunescience.org/cgi-bin/sso/RetrieveFile?docid=28237&filename=physics_analysis_review_v7.pdf) state that:
 
@@ -86,42 +88,47 @@ Our [DUNE Physics Analysis Review Procedures](https://docs.dunescience.org/cgi-b
 
 2. **Data and simulation samples must come from well-documented, reproducible production campaigns. For most analyses, input samples should be official, catalogued DUNE productions.**
 
-
-
 ### How we do it ?
 
 DUNE offical data samples are produced using released code, cataloged with metadata that describes the processing chain and stored so that they are accessible to collaborators.  
 
-DUNE data is stored around the world and you cannot directly log into most of the systems. For this purpose we use the [metacat][metacat] data catalog to describe the data and collections and the [rucio][rucio] file storage system to determine where replicas of files are and provide a url that allows you to process them.  There is also a legacy SAM data access system that can be used for older files. 
+DUNE data is stored around the world and you cannot directly log into most of the systems. 
+For this purpose we use the [metacat][metacat] data catalog to describe the data and collections and the [rucio][rucio] file 
+storage system to determine where replicas of files are and provide a url that allows you to process them.  
+There is also a legacy SAM data access system that can be used for older files. 
 
 There are currently > 27M files cataloged in metacat with a total size of > 48 PB.
-   
 
 Key ideas:  
 
 - Official datasets are groups of files already defined for you.  Ask your physics group for pointers.  Otherwise you can browse the data yourself using the generic `metacat` and `rucio` tools. 
-
 - `metacat` tells us *what* the file is and *how* it was made, with what software.  
 - `rucio` tells us *where* the file is, and gets it and keeps it where it is supposed to be.
 
-All rucio entries should have a metacat entry describing them. With a few exceptions (retired, intermediate files), metacat entries correspond to real files in rucio.  
+All rucio entries should have a metacat entry describing them. With a few exceptions (retired, intermediate files), metacat 
+entries correspond to real files in rucio.  
 
 ### How do I use this. 
 
 If you want to access data, this module will help you find and examine it.
 
-If you want to process data using the full power of DUNE computing, you should talk to the data management group about methods for cataloging any data files you plan to produce.  This will allow you to use DUNE's collaborative storage capabilities to preserve and share your work with others and will be required for publication of results. 
-
+If you want to process data using the full power of DUNE computing, you should talk to the data management group about methods for 
+cataloging any data files you plan to produce.  This will allow you to use DUNE's collaborative storage capabilities to preserve 
+and share your work with others and will be required for publication of results. 
  
 ## How to find and access official data
 
-{% include OfficialDatasets_include.md %}
+FIXME> repair include OfficialDatasets_include.md 
+<!--{% include OfficialDatasets_include.md %}-->
 
-You can also query the catalogs yourself using [metacat][metacat] and [rucio][rucio] catalogs.  Metacat contains information about file content and official datasets, rucio stores the physical location of those files.  Files should have entries in both catalogs.  Generally you ask metacat first to find the files you want and then ask rucio for their location.
+You can also query the catalogs yourself using [metacat][metacat] and [rucio][rucio] catalogs.  
+Metacat contains information about file content and official datasets, rucio stores the physical location of those files.  
+Files should have entries in both catalogs. Generally you ask metacat first to find the files you want and then ask rucio for their location.
 
 ## What is metacat?
 
-Metacat is a file and dataset catalog - it allows you to search for files and datasets that have particular attributes and understand their provenance, including details on all of their processing steps. 
+Metacat is a file and dataset catalog - it allows you to search for files and datasets that have particular attributes and 
+understand their provenance, including details on all of their processing steps. 
 It also allows for querying jointly the file catalog and the DUNE conditions database.
 
 You can find extensive documentation on metacat at:
@@ -132,7 +139,8 @@ You can find extensive documentation on metacat at:
 
 ### Find a file in metacat
 
-DUNE runs multiple experiments (far detectors, protodune-sp, protodune-dp hd-protodune, vd-protodune, iceberg, coldboxes... ) and produces various kinds of data (mc/detector) and process them through different phases.
+DUNE runs multiple experiments (far detectors, protodune-sp, protodune-dp hd-protodune, vd-protodune, iceberg, coldboxes... ) and 
+produces various kinds of data (mc/detector) and process them through different phases.
 
 To find your data you need to specify at the minimum 
 
@@ -154,64 +162,66 @@ For processed data you also need to know about
 - `core.data_tier` (what kind of output is it?)
 
 
-
 ### Example of doing a metacat search
 
- Here is an example of a metacat query that gets you raw files from a recent 'hd-protodune' cosmics run.
+Here is an example of a metacat query that gets you raw files from a recent 'hd-protodune' cosmics run:
+
+FIXME> test discussion double spoier blocks
+
+First set up metacat if you have not already done so:
+
+:::::::::::::::::::::: disussion
+
+## Choose your OS
 
 
-First set up metacat if you have not already done so
+:::::::::::::::::::: spoiler
 
-FIXME> solution challenge block repair
+## SL7
 
-> ## Choose your OS
->
-> > ## SL7
-> > Make certain you have dune software set up
-> > [SL7 setup]({{ site.baseurl }}/sl7_setup)
-> > ~~~
-> > setup metacat
-> > setup rucio
-> > ~~~
-> > {: .language-bash}
-> {: .solution}
-> > ## AL9
-> > Make certain you have AL9 set up
-> > [AL9 setup]({{ site.baseurl }}/al9_setup)
-> > `metacat` and `rucio` are part of the default spack setup
-> {: .solution}
-{: .challenge}
+Make certain you have dune software set up [SL7 setup](sl7_setup.md)
 
+```bash
+setup metacat
+setup rucio
+```
+::::::::::::::::::::::::::::
+
+
+:::::::::::::::::::: spoiler
+
+## AL9
+
+Make certain you have AL9 set up [AL9 setup](al9_setup.md) `metacat` and `rucio` are part of the default spack setup
+
+::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::
 
 ### then do queries to find particular groups of files
 
-FIXME> bash block redos
-
-~~~
+```bash
 metacat query "files from dune:all where core.file_type=detector and core.run_type=hd-protodune and core.data_tier=raw and core.runs[any]=27331 ordered limit 1"
-~~~
-{: .language-bash}
+```
 
-this should give you a file:
+This should give you a file:
 
-~~~
+```output
 hd-protodune:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408.hdf5
-~~~
-{: .output}
+```
 
 
-the string before the ':' is the namespace and the string after is the filename.
+The string before the ':' is the namespace and the string after is the filename.
 
 You can find out more about your file by doing:
 
-~~~
+```bash
 metacat file show -m -l hd-protodune:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408.hdf5
-~~~
-{: .language-bash}
+```
 
 which gives you a lot of information:
 
-~~~
+```output
 checksums:
     adler32   : 5222f2ae
 created_timestamp   :	2024-06-20 17:38:45.141418+00:00
@@ -245,39 +255,44 @@ children:
    hd-protodune-det-reco:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408_reco_stage1_reco_stage2_20240926T225231_keepup.root (sxh5FHKLTGym6pDp)
    hd-protodune-det-reco:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408_reco_stage1_reco_stage2_20240623T013207_keepup.root (Xl9QXEo0RouAqO0s)
    hd-protodune-det-reco:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408_reco_stage1_20240623T013207_keepup_hists.root (xWIH9tmnSWqWBJE5)
-~~~
-{: .output}   
+```
 
 ### What do those fields mean? 
 
-look in the [glossary][MetaCatGlossary] to see what those fields mean. 
+FIXME> test glossary link
+
+Look in the [glossary][MetaCatGlossary] to see what those fields mean. 
 
 
-> ### Warning - there are multiple child files that look similar
-> Files can be reprocessed with different versions and can be reprocessesd twice if the batch system gets confused.  Experts can tell them apart with specific queries about reconstruction versions and file status (in this case there were 2 reconstruction versions core.application.version =  v09_90_02d00
+:::::::::::::::::::: caution
+
+### There are multiple child files that look similar
+
+Files can be reprocessed with different versions and can be reprocessesd twice if the batch system gets confused.  Experts can tell them apart with specific queries about reconstruction versions and file status (in this case there were 2 reconstruction versions core.application.version =  v09_90_02d00
 and v09_91_02d01).
->
-> **If you are doing real analysis please use the [official datasets](#Official_Datasets) which experts have defined** 
-> 
-> if no official dataset exists, you need to require additional fields like:
-> `dune.output_status=confirmed` and `core.application.version=v09_91_02d01` and `dune.config_file=standard_reco_stage2_calibration_protodunehd_keepup.fcl` to make certain that the job that created the file actually wrote the output back to storage and you are not looking at 2 versions of the same file.
-{: .callout}
+
+**If you are doing real analysis please use the [official datasets](#Official_Datasets) which experts have defined** 
+
+If no official dataset exists, you need to require additional fields like: `dune.output_status=confirmed` 
+and `core.application.version=v09_91_02d01` and `dune.config_file=standard_reco_stage2_calibration_protodunehd_keepup.fcl` to 
+make certain that the job that created the file actually wrote the output back to storage and you are not looking at 2 versions 
+of the same file.
+
+:::::::::::::::::::::::::::
 
 
 ### find out how much raw data there is in a run using the summary option
 
-~~~
+```bash
 metacat query -s "files from dune:all where core.file_type=detector \
  and core.run_type=hd-protodune and core.data_tier=raw \
  and core.data_stream=physics and core.runs[any]=27331"
-~~~
-{: .language-bash}
+```
 
-~~~
+```output
 Files:        4144
 Total size:   17553648200600 (17.554 TB)
-~~~
-{: .output}
+```
 
 
 ### get a limited number of files in a query
@@ -286,17 +301,15 @@ Batch workflows with more than 10,000 files are strongly discouraged (largely as
 
 To chop up a big query into smaller chunks:
 
-~~~
+```bash
 export MYBIGQUERY=<your query>
 export MYQUERY1="$MYBIGQUERY ordered skip 0 limit 1000"
 export MYQUERY2="$MYBIGQUERY ordered skip 1000 limit 1000"
 export MYQUERY3="$MYBIGQUERY ordered skip 2000 limit 1000"
 ..etc.
-~~~
-{: .language-bash}
+```
 
 - the `ordered` assures that your query is reproducible 
-
 - the `skip` needs to appear before the `limit`
 
 Always look at the output of your workflow on one of the queries before submitting them all. 
@@ -305,30 +318,26 @@ Always look at the output of your workflow on one of the queries before submitti
 
 Do a query of a dataset using the `-s` or `--summary` option
 
-~~~
+```bash
 metacat query -s "files from fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official"
-~~~
-{: .language-bash}
+```
 
-~~~
+output
 Files:        20648
 Total size:   34550167782531 (34.550 TB)
-~~~
-{: .output}
+```
 
 this may take a while as that is a big dataset. 
-
  
 ### What describes a dataset?
 
-Let's look at the metadata describing an anti-neutrino dataset: the -j means json output
+Let's look at the metadata describing an anti-neutrino dataset: the `-j` means json output
 
-~~~
+```bash
 metacat dataset show -j fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official
-~~~
-{: .language-bash}
+```
 
-~~~
+```output
 {
     "created_timestamp": 1722620726.662696,
     "creator": "dunepro",
@@ -361,8 +370,7 @@ metacat dataset show -j fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__r
     "updated_by": null,
     "updated_timestamp": null
 }
-~~~
-{: .output}
+```
 
 You can use any of those keys to refine dataset searches as we did above. You probably have to ask your physics group which are interesting. 
 
@@ -370,18 +378,13 @@ You can use any of those keys to refine dataset searches as we did above. You pr
 
 You can either locate and click on a dataset in the [web data catalog](https://dune-tech.rice.edu/dunecatalog/) or use the [metacat web interface](https://metacat.fnal.gov:9443/dune_meta_prod/app/gui)  or use the command line:
 
-~~~
+```bash
 metacat query  "files from  fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official ordered limit 10"
-~~~
-{: .languate-bash}
+```
 
 will list the first 10 files in that dataset (you probably don't want to list all 20648)
 
 You can also use a similar query in your batch job to get the files you want. 
-
-
-
-
 
 <!-- ### What is(was) SAM?  
 Sequential Access with Metadata (SAM) is/was a data handling system developed at Fermilab.  It is designed to track locations of files and other file metadata.  It has been replaced by the combination of MetaCat and Rucio.  New files are not getting declared to SAM anymore.  Any SAM locations after June of 2024 should be presumed to be wrong.  Still being used in some legacy ProtoDUNE analyses. -->
@@ -394,13 +397,16 @@ setup sam_web_client
 export SAM_EXPERIMENT=dune
 ~~~
 -->
+
 ## Getting file locations using Rucio
 
-To find the physical location of your files, you need to use [Rucio](#Rucio) directly or give the [justIN](https://dunejustin.fnal.gov/docs/tutorials.dune.md) batch system your `metacat` query and it will locate them for you. 
+FIXME> test Rucio link
 
+To find the physical location of your files, you need to use [Rucio](#Rucio) directly or give 
+the [justIN](https://dunejustin.fnal.gov/docs/tutorials.dune.md) batch system your `metacat` query and it will locate them for you. 
 
 ### What is Rucio? 
-<!-- <a name="Rucio"></a> -->
+
 `rucio` is the next-generation Data Replica service and is part of DUNE's new Distributed Data Management (DDM) system that is currently in deployment. 
 Rucio has two functions:
 1. A rule-based system to get files to Rucio Storage Elements around the world and keep them there.
@@ -414,11 +420,10 @@ As of the date of the 2026 tutorial:
 
 You may need to redo this as tokens expire.  The first time it will ask you to open a web browser, authenticate and enter the long string it delivers to you. 
 
-~~~
+```bash
 justin time 
 justin get-token
-~~~
-{: .language-bash}
+```
 
 <!-- {: .callout} -->
 
@@ -455,36 +460,38 @@ justin get-token
 ~~~
 {.. .language-bash}
 
-You will have to do this sequence weekly as your token expires.  -->
+You will have to do this sequence weekly as your token expires.  
+-->
 
 ### finding a file
 
 Then use rucio to find out about a file's locations.  the --protocols flag makes certain you get the streaming `root:` location. 
 
-~~~
+```bash
 rucio replica list file fardet-vd:prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root --pfns --protocols=root
-~~~
-{: .language-bash}
+```
 
 returns 2 locations:
 
-~~~
+```output
 root://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/dune/tape_backed/dunepro//fardet-vd/hit-reconstructed/2025/mc/out1/le_mc_2024a/00/00/51/85/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root
 root://meitner.tier2.hep.manchester.ac.uk:1094//cephfs/experiments/dune/RSE/fardet-vd/fd/a6/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root
-~~~
-{: .output}
+```
 
 
 which  the locations of the file on disk and tape. We can use this to copy the file to our local disk or access the file via xroot. 
 
-> ## Testing - access a file
-> Try to access the file at manchester using the command:
-> ~~~
-> root -l root://meitner.tier2.hep.manchester.ac.uk:1094//cephfs/experiments/dune/RSE/fardet-vd/fd/a6/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root
-> _file0->ls()
-> ~~~
-> {: .language-bash}
-{: .challenge}
+:::::::::::::::::::::: discussion
+
+## Testing - access a file
+Try to access the file at manchester using the command:
+
+```bash
+root -l root://meitner.tier2.hep.manchester.ac.uk:1094//cephfs/experiments/dune/RSE/fardet-vd/fd/a6/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root
+_file0->ls()
+```
+
+:::::::::::::::::::::::::::::::::
 
 It will complain because you haven't loaded all the information needed to read an artroot file but you should be able to read it. 
 
@@ -560,42 +567,63 @@ To see the total number (and size) of files that match a certain query expressio
 
 <!-- See the metacat documentation for more information about queries.  [DataCatalogDocs][DataCatalogDocs]  and check out the glossary of common fields at: [MetaCatGlossary][MetaCatGlossary] -->
 
-> ## Reminder - Accessing data for use in your analysis, do not use NFS links
-> To access data without copying it, `XRootD` is the tool to use. However it will work only if the file is staged to the disk.
-> You can stream files worldwide if you have a DUNE VO certificate as described in the preparation part of this tutorial.
-{: .callout}
-
-> To learn more about using Rucio and Metacat to run over large data samples go here:
-> ## Full justIN/Rucio/Metacat Tutorial
-> The [justIN tutorial](https://dunejustin.fnal.gov/docs/tutorials.dune.md)
->  and [justIN/Rucio/Metacat Tutorial](https://docs.dunescience.org/cgi-bin/sso/RetrieveFile?docid=30145)  
-{: .challenge}
+:::::::::::::  discussion
 
 
-> ## Exercise 1
-> * Use `metacat query ....` to find a file from a particular experiment/run/processing stage.  Look in [DataCatalogDocs](https://dune.github.io/DataCatalogDocs/index.html) for hints on constructing queries.  
-> * Use `metacat file show -m -l namespace:filename` to get  metadata for this file. Note that `--json` gives the output in json format.
-{: .challenge}
+## Reminder - Accessing data for use in your analysis, do not use NFS links
+To access data without copying it, `XRootD` is the tool to use. However it will work only if the file is staged to the disk.
+You can stream files worldwide if you have a DUNE VO certificate as described in the preparation part of this tutorial.
+
+::::::::::::::: spoiler
+
+To learn more about using Rucio and Metacat to run over large data samples go here consider working through the 
+fuull justIN/Rucio/Metacat Tutorial:
+
+[justIN tutorial](https://dunejustin.fnal.gov/docs/tutorials.dune.md)
+and 
+[justIN/Rucio/Metacat Tutorial](https://docs.dunescience.org/cgi-bin/sso/RetrieveFile?docid=30145)  
+
+:::::::::::::::::::::::
+
+:::::::::::::::::::::::
+
+
+::::::::::::::::::::::::::::::: challenge
+
+## Exercise 01
+* Use `metacat query ....` to find a file from a particular experiment/run/processing stage.  Look in [DataCatalogDocs](https://dune.github.io/DataCatalogDocs/index.html) for hints on constructing queries.  
+* Use `metacat file show -m -l namespace:filename` to get  metadata for this file. Note that `--json` gives the output in json format.
+
+:::::::::::::::::::::::::::::::::::::::::
 
 
 When we are analyzing large numbers of files in a group of batch jobs, we use a metacat dataset to describe the full set of files that we are going to analyze and use the JustIn system to run over that dataset. Each job will then come up and ask metacat and rucio to give it the next file in the list. It will try to find the nearest copy.  For instance if you are running at CERN and analyzing this file it will automatically take it from the CERN storage space EOS.
 
 
-> ## Exercise 2  - explore in the gui
-> [The Metacat Gui](https://metacat.fnal.gov:9443/dune_meta_prod/app/auth/login) is a nice place to explore the data we have.
-> 
-> You need to log in with your services (not kerberos) password.
->
-> do a datasets search of all namespaces for the word official in a dataset name
-> 
-> you can then click on sets to see what they contain
-{: .challenge}
+::::::::::::::::::::::::::::: challenge
 
-> ## Exercise 3 - explore a dataset
-> Use metacat to find information about the dataset justin-tutorial:justin-tutorial-2024
-> How many files are in it, what is the total size.  (metacat dataset show command, and metacat dataset files command)
-> Use rucio to find one of the files in it.
-{: .challenge}
+## Exercise 02  - explore in the gui
+
+[The Metacat Gui](https://metacat.fnal.gov:9443/dune_meta_prod/app/auth/login) is a nice place to explore the data we have.
+
+You need to log in with your services (not kerberos) password.
+
+Do a datasets search of all namespaces for the word official in a dataset name.
+
+You can then click on sets to see what they contain
+
+:::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::: challenge
+
+## Exercise 03 
+
+Explore a dataset
+- Use metacat to find information about the dataset justin-tutorial:justin-tutorial-2024
+- How many files are in it, what is the total size.  (metacat dataset show command, and metacat dataset files command)
+- Use rucio to find one of the files in it.
+
+::::::::::::::::::::::::::::::::::::::::
 
 **Resources**: 
 
@@ -604,13 +632,9 @@ When we are analyzing large numbers of files in a group of batch jobs, we use a 
 - [justin tutorial](https://dunejustin.fnal.gov/docs/tutorials.dune.md)
 
 
-
-
-
-FIXME> solution challenge block repairs in Quiz
-
 ## Quiz
 
+<!--
 > ## Question 01
 >
 > What is file metadata?
@@ -628,7 +652,34 @@ FIXME> solution challenge block repairs in Quiz
 > > Comment here
 > {: .solution}
 {: .challenge}
+-->
 
+:::::::::::::::::::::::::: challenge
+
+## Question 01
+
+What is file metadata?
+
+<ol type="A">
+<li>Information about how and when a file was made</li>
+<li>Information about what type of data the file contains</li>
+<li>Conditions such as liquid argon temperature while the file was being written</li>
+<li>Both A and B</li>
+<li>All of the above</li>
+</ol>
+
+:::::::::::::: solution
+
+### Answer 01
+
+The correct answer is D - Both A and B.
+
+:::::::::::::::::::::::
+
+
+:::::::::::::::::::::::::::::::::::
+
+<!--
 > ## Question 02
 >
 > How do we determine a DUNE data file location?
@@ -645,7 +696,31 @@ FIXME> solution challenge block repairs in Quiz
 > > Comment here
 > {: .solution}
 {: .challenge}
+-->
 
+:::::::::::::::::::::::::: challenge
+
+How do we determine a DUNE data file location?
+
+### Question 02
+
+<ol type="A">
+<li>Do `ls -R` on /pnfs/dune and grep</li>
+<li>Use `rucio replica list file` (namespace:filename) --pnfs --protocols=root</li>
+<li>Ask the data management group</li>
+<li>None of the Above</li>
+</ol>
+
+:::::::::::::: solution
+
+### Answer 02
+
+The correct answer is B - use `rucio replica list file` (namespace:filename).
+
+:::::::::::::::::::::::
+
+
+:::::::::::::::::::::::::::::::::::
 
 ## Useful links to bookmark
 * DataCatalog: [https://dune.github.io/DataCatalogDocs](https://dune.github.io/DataCatalogDocs/index.html)
@@ -670,7 +745,5 @@ FIXME> solution challenge block repairs in Quiz
 [DataCatalogDocs]: https://dune.github.io/DataCatalogDocs/index.html
 [MetaCatGlossary]: https://dune.github.io/DataCatalogDocs/glossary.html
 
-FIXME> include links.md repair
-
-{%include links.md%} 
+<!--%include links.md%} links.md from lesson top directory is automatically included.-->
 
