@@ -296,10 +296,10 @@ Files:        4144
 Total size:   17553648200600 (17.554 TB)
 ```
 
-
 ### get a limited number of files in a query
 
-Batch workflows with more than 10,000 files are strongly discouraged (largely as when they fail, they fail BIG!). You can chop up larger sets by using the skip and limit fields in your query.
+Batch workflows with more than 10,000 files are strongly discouraged (largely as when they fail, they fail BIG!). 
+You can chop up larger sets by using the skip and limit fields in your query.
 
 To chop up a big query into smaller chunks:
 
@@ -324,12 +324,12 @@ Do a query of a dataset using the `-s` or `--summary` option
 metacat query -s "files from fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official"
 ```
 
-output
+```output
 Files:        20648
 Total size:   34550167782531 (34.550 TB)
 ```
 
-this may take a while as that is a big dataset. 
+This may take a while as that is a big dataset. 
  
 ### What describes a dataset?
 
@@ -401,8 +401,6 @@ export SAM_EXPERIMENT=dune
 -->
 
 ## Getting file locations using Rucio
-
-FIXME> test Rucio link
 
 To find the physical location of your files, you need to use [Rucio](#Rucio) directly or give 
 the [justIN](https://dunejustin.fnal.gov/docs/tutorials.dune.md) batch system your `metacat` query and it will locate them for you. 
@@ -480,13 +478,12 @@ root://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/dune/tape_backed/dunepro//fardet-v
 root://meitner.tier2.hep.manchester.ac.uk:1094//cephfs/experiments/dune/RSE/fardet-vd/fd/a6/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root
 ```
 
-
 which  the locations of the file on disk and tape. We can use this to copy the file to our local disk or access the file via xroot. 
 
 :::::::::::::::::::::: discussion
 
 ## Testing - access a file
-Try to access the file at manchester using the command:
+Try to access the file at manchester.ac.uk using the command:
 
 ```bash
 root -l root://meitner.tier2.hep.manchester.ac.uk:1094//cephfs/experiments/dune/RSE/fardet-vd/fd/a6/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root
