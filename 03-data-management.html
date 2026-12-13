@@ -356,7 +356,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Data Management (2025 updated for metacat/justIN/rucio)</h1>
-        <p>Last updated on 2026-12-11 |
+        <p>Last updated on 2026-12-13 |
 
         <a href="https://github.com/demuth/computing-basics-R/edit/main/episodes/03-data-management.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -406,7 +406,6 @@ collaboration to retrieve data.</li>
 </ul></div>
 </div>
 </div>
-<p>FIXME&gt; keypoints not listing</p>
 <p>FIXME&gt; 03-data-management.toc.md include repair
 <!--{% include 03-data-management.toc.md %}--></p>
 <div class="section level4">
@@ -480,19 +479,22 @@ they are accessible to collaborators.</p>
 most of the systems. For this purpose we use the [metacat][metacat] data
 catalog to describe the data and collections and the [rucio][rucio] file
 storage system to determine where replicas of files are and provide a
-url that allows you to process them. There is also a legacy SAM data
-access system that can be used for older files.</p>
+url that allows you to process them.<br>
+There is also a legacy SAM data access system that can be used for older
+files.</p>
 <p>There are currently &gt; 27M files cataloged in metacat with a total
 size of &gt; 48 PB.</p>
 <p>Key ideas:</p>
-<ul><li><p>Official datasets are groups of files already defined for you.
-Ask your physics group for pointers. Otherwise you can browse the data
+<ul><li>Official datasets are groups of files already defined for you. Ask
+your physics group for pointers. Otherwise you can browse the data
 yourself using the generic <code>metacat</code> and <code>rucio</code>
-tools.</p></li>
-<li><p><code>metacat</code> tells us <em>what</em> the file is and
-<em>how</em> it was made, with what software.<br></p></li>
-<li><p><code>rucio</code> tells us <em>where</em> the file is, and gets
-it and keeps it where it is supposed to be.</p></li>
+tools.</li>
+<li>
+<code>metacat</code> tells us <em>what</em> the file is and
+<em>how</em> it was made, with what software.<br></li>
+<li>
+<code>rucio</code> tells us <em>where</em> the file is, and gets it
+and keeps it where it is supposed to be.</li>
 </ul><p>All rucio entries should have a metacat entry describing them. With a
 few exceptions (retired, intermediate files), metacat entries correspond
 to real files in rucio.</p>
@@ -508,12 +510,14 @@ use DUNE’s collaborative storage capabilities to preserve and share your
 work with others and will be required for publication of results.</p>
 </div>
 </section><section><h2 class="section-heading" id="how-to-find-and-access-official-data">How to find and access official data<a class="anchor" aria-label="anchor" href="#how-to-find-and-access-official-data"></a></h2>
-<hr class="half-width"><p>{% include OfficialDatasets_include.md %}</p>
+<hr class="half-width"><p>FIXME&gt; repair include OfficialDatasets_include.md
+<!--{% include OfficialDatasets_include.md %}--></p>
 <p>You can also query the catalogs yourself using [metacat][metacat] and
-[rucio][rucio] catalogs. Metacat contains information about file content
-and official datasets, rucio stores the physical location of those
-files. Files should have entries in both catalogs. Generally you ask
-metacat first to find the files you want and then ask rucio for their
+[rucio][rucio] catalogs.<br>
+Metacat contains information about file content and official datasets,
+rucio stores the physical location of those files.<br>
+Files should have entries in both catalogs. Generally you ask metacat
+first to find the files you want and then ask rucio for their
 location.</p>
 </section><section><h2 class="section-heading" id="what-is-metacat">What is metacat?<a class="anchor" aria-label="anchor" href="#what-is-metacat"></a></h2>
 <hr class="half-width"><p>Metacat is a file and dataset catalog - it allows you to search for
@@ -563,36 +567,71 @@ processed files. If it is not, the file likely never got stored.)</li>
 <div class="section level3">
 <h3 id="example-of-doing-a-metacat-search">Example of doing a metacat search<a class="anchor" aria-label="anchor" href="#example-of-doing-a-metacat-search"></a></h3>
 <p>Here is an example of a metacat query that gets you raw files from a
-recent ‘hd-protodune’ cosmics run.</p>
-<p>First set up metacat if you have not already done so</p>
-<p>FIXME&gt; solution challenge block repair</p>
-<blockquote>
-<h2 id="choose-your-os">Choose your OS</h2>
-<blockquote>
-<h2 id="sl7">SL7</h2>
-<p>Make certain you have dune software set up <a href="%7B%7B%20site.baseurl%20%7D%7D/sl7_setup">SL7 setup</a>
-<sub></sub>~ setup metacat setup rucio <sub></sub>~ {: .language-bash}
-{: .solution} ## AL9 Make certain you have AL9 set up <a href="%7B%7B%20site.baseurl%20%7D%7D/al9_setup">AL9 setup</a>
-<code>metacat</code> and <code>rucio</code> are part of the default
-spack setup {: .solution} {: .challenge}</p>
-</blockquote>
-</blockquote>
+recent ‘hd-protodune’ cosmics run:</p>
+<p>FIXME&gt; test discussion double spoier blocks</p>
+<p>First set up metacat if you have not already done so:</p>
+</div>
+</section><div class="section level2 disussion">
+<h2 id="choose-your-os">Choose your OS<a class="anchor" aria-label="anchor" href="#choose-your-os"></a></h2>
+<div id="accordionSpoiler1" class="accordion spoiler-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button spoiler-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSpoiler1" aria-expanded="false" aria-controls="collapseSpoiler1">
+  <h3 class="accordion-header" id="headingSpoiler1">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="eye"></i></div> SL7 </h3>
+</button>
+<div id="collapseSpoiler1" class="accordion-collapse collapse" data-bs-parent="#accordionSpoiler1" aria-labelledby="headingSpoiler1">
+<div class="accordion-body">
+<p>Make certain you have dune software set up <a href="sl7_setup.html">SL7 setup</a></p>
+<div class="codewrapper sourceCode" id="cb1">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" tabindex="-1" aria-label="code-block-1-1"></a><span class="ex">setup</span> metacat</span>
+<span id="cb1-2"><a href="#cb1-2" tabindex="-1" aria-label="code-block-1-2"></a><span class="ex">setup</span> rucio</span></code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="accordionSpoiler2" class="accordion spoiler-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button spoiler-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSpoiler2" aria-expanded="false" aria-controls="collapseSpoiler2">
+  <h3 class="accordion-header" id="headingSpoiler2">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="eye"></i></div> AL9 </h3>
+</button>
+<div id="collapseSpoiler2" class="accordion-collapse collapse" data-bs-parent="#accordionSpoiler2" aria-labelledby="headingSpoiler2">
+<div class="accordion-body">
+<p>Make certain you have AL9 set up <a href="al9_setup.html">AL9
+setup</a> <code>metacat</code> and <code>rucio</code> are part of the
+default spack setup</p>
+</div>
+</div>
+</div>
+</div>
 </div>
 <div class="section level3">
 <h3 id="then-do-queries-to-find-particular-groups-of-files">then do queries to find particular groups of files<a class="anchor" aria-label="anchor" href="#then-do-queries-to-find-particular-groups-of-files"></a></h3>
-<p>FIXME&gt; bash block redos</p>
-<pre><code>metacat query "files from dune:all where core.file_type=detector and core.run_type=hd-protodune and core.data_tier=raw and core.runs[any]=27331 ordered limit 1"</code></pre>
-<p>{: .language-bash}</p>
-<p>this should give you a file:</p>
-<pre><code><span><span class="va">hd</span><span class="op">-</span><span class="va">protodune</span><span class="op">:</span><span class="va">np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408.hdf5</span></span></code></pre>
-<p>{: .output}</p>
-<p>the string before the ‘:’ is the namespace and the string after is
+<div class="codewrapper sourceCode" id="cb2">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" tabindex="-1" aria-label="code-block-2-1"></a><span class="ex">metacat</span> query <span class="st">"files from dune:all where core.file_type=detector and core.run_type=hd-protodune and core.data_tier=raw and core.runs[any]=27331 ordered limit 1"</span></span></code></pre>
+</div>
+<p>This should give you a file:</p>
+<div class="codewrapper">
+<h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="output" tabindex="0"><code><span><span class="va">hd</span><span class="op">-</span><span class="va">protodune</span><span class="op">:</span><span class="va">np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408.hdf5</span></span></code></pre>
+</div>
+<p>The string before the ‘:’ is the namespace and the string after is
 the filename.</p>
 <p>You can find out more about your file by doing:</p>
-<pre><code>metacat file show -m -l hd-protodune:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408.hdf5</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb4">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" tabindex="-1" aria-label="code-block-4-1"></a><span class="ex">metacat</span> file show <span class="at">-m</span> <span class="at">-l</span> hd-protodune:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408.hdf5</span></code></pre>
+</div>
 <p>which gives you a lot of information:</p>
-<pre><code>checksums:
+<div class="codewrapper">
+<h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="output" tabindex="0"><code>checksums:
     adler32   : 5222f2ae
 created_timestamp   :	2024-06-20 17:38:45.141418+00:00
 creator             :	dunepro
@@ -625,15 +664,22 @@ children:
    hd-protodune-det-reco:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408_reco_stage1_reco_stage2_20240926T225231_keepup.root (sxh5FHKLTGym6pDp)
    hd-protodune-det-reco:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408_reco_stage1_reco_stage2_20240623T013207_keepup.root (Xl9QXEo0RouAqO0s)
    hd-protodune-det-reco:np04hd_raw_run027331_0254_dataflow0_datawriter_0_20240620T173408_reco_stage1_20240623T013207_keepup_hists.root (xWIH9tmnSWqWBJE5)</code></pre>
-<p>{: .output}</p>
+</div>
 </div>
 <div class="section level3">
 <h3 id="what-do-those-fields-mean">What do those fields mean?<a class="anchor" aria-label="anchor" href="#what-do-those-fields-mean"></a></h3>
-<p>look in the <a href="https://dune.github.io/DataCatalogDocs/glossary.html" class="external-link">glossary</a>
+<p>FIXME&gt; test glossary link</p>
+<p>Look in the <a href="https://dune.github.io/DataCatalogDocs/glossary.html" class="external-link">glossary</a>
 to see what those fields mean.</p>
-<blockquote>
-<h3 id="warning---there-are-multiple-child-files-that-look-similar">Warning
-- there are multiple child files that look similar</h3>
+<div id="there-are-multiple-child-files-that-look-similar" class="callout caution">
+<div class="callout-square">
+<i class="callout-icon" data-feather="alert-triangle"></i>
+</div>
+<span class="callout-header">Caution</span>
+<div id="there-are-multiple-child-files-that-look-similar" class="callout-inner">
+<h3 class="callout-title">There are multiple child files that look
+similar</h3>
+<div class="callout-content">
 <p>Files can be reprocessed with different versions and can be
 reprocessesd twice if the batch system gets confused. Experts can tell
 them apart with specific queries about reconstruction versions and file
@@ -641,25 +687,33 @@ status (in this case there were 2 reconstruction versions
 core.application.version = v09_90_02d00 and v09_91_02d01).</p>
 <p><strong>If you are doing real analysis please use the <a href="#Official_Datasets">official datasets</a> which experts have
 defined</strong></p>
-<p>if no official dataset exists, you need to require additional fields
+<p>If no official dataset exists, you need to require additional fields
 like: <code>dune.output_status=confirmed</code> and
 <code>core.application.version=v09_91_02d01</code> and
 <code>dune.config_file=standard_reco_stage2_calibration_protodunehd_keepup.fcl</code>
 to make certain that the job that created the file actually wrote the
 output back to storage and you are not looking at 2 versions of the same
-file. {: .callout}</p>
-</blockquote>
+file.</p>
+</div>
+</div>
+</div>
 </div>
 <div class="section level3">
 <h3 id="find-out-how-much-raw-data-there-is-in-a-run-using-the-summary-option">find out how much raw data there is in a run using the summary
 option<a class="anchor" aria-label="anchor" href="#find-out-how-much-raw-data-there-is-in-a-run-using-the-summary-option"></a></h3>
-<pre><code>metacat query -s "files from dune:all where core.file_type=detector \
- and core.run_type=hd-protodune and core.data_tier=raw \
- and core.data_stream=physics and core.runs[any]=27331"</code></pre>
-<p>{: .language-bash}</p>
-<pre><code>Files:        4144
+<div class="codewrapper sourceCode" id="cb6">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" tabindex="-1" aria-label="code-block-6-1"></a><span class="ex">metacat</span> query <span class="at">-s</span> <span class="st">"files from dune:all where core.file_type=detector </span><span class="dt">\</span></span>
+<span id="cb6-2"><a href="#cb6-2" tabindex="-1" aria-label="code-block-6-2"></a><span class="st"> and core.run_type=hd-protodune and core.data_tier=raw </span><span class="dt">\</span></span>
+<span id="cb6-3"><a href="#cb6-3" tabindex="-1" aria-label="code-block-6-3"></a><span class="st"> and core.data_stream=physics and core.runs[any]=27331"</span></span></code></pre>
+</div>
+<div class="codewrapper">
+<h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="output" tabindex="0"><code>Files:        4144
 Total size:   17553648200600 (17.554 TB)</code></pre>
-<p>{: .output}</p>
+</div>
 </div>
 <div class="section level3">
 <h3 id="get-a-limited-number-of-files-in-a-query">get a limited number of files in a query<a class="anchor" aria-label="anchor" href="#get-a-limited-number-of-files-in-a-query"></a></h3>
@@ -667,16 +721,20 @@ Total size:   17553648200600 (17.554 TB)</code></pre>
 (largely as when they fail, they fail BIG!). You can chop up larger sets
 by using the skip and limit fields in your query.</p>
 <p>To chop up a big query into smaller chunks:</p>
-<pre><code>export MYBIGQUERY=&lt;your query&gt;
-export MYQUERY1="$MYBIGQUERY ordered skip 0 limit 1000"
-export MYQUERY2="$MYBIGQUERY ordered skip 1000 limit 1000"
-export MYQUERY3="$MYBIGQUERY ordered skip 2000 limit 1000"
-..etc.</code></pre>
-<p>{: .language-bash}</p>
-<ul><li><p>the <code>ordered</code> assures that your query is
-reproducible</p></li>
-<li><p>the <code>skip</code> needs to appear before the
-<code>limit</code></p></li>
+<div class="codewrapper sourceCode" id="cb8">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" tabindex="-1" aria-label="code-block-8-1"></a><span class="bu">export</span> <span class="va">MYBIGQUERY</span><span class="op">=&lt;</span>your query<span class="op">&gt;</span></span>
+<span id="cb8-2"><a href="#cb8-2" tabindex="-1" aria-label="code-block-8-2"></a><span class="bu">export</span> <span class="va">MYQUERY1</span><span class="op">=</span><span class="st">"</span><span class="va">$MYBIGQUERY</span><span class="st"> ordered skip 0 limit 1000"</span></span>
+<span id="cb8-3"><a href="#cb8-3" tabindex="-1" aria-label="code-block-8-3"></a><span class="bu">export</span> <span class="va">MYQUERY2</span><span class="op">=</span><span class="st">"</span><span class="va">$MYBIGQUERY</span><span class="st"> ordered skip 1000 limit 1000"</span></span>
+<span id="cb8-4"><a href="#cb8-4" tabindex="-1" aria-label="code-block-8-4"></a><span class="bu">export</span> <span class="va">MYQUERY3</span><span class="op">=</span><span class="st">"</span><span class="va">$MYBIGQUERY</span><span class="st"> ordered skip 2000 limit 1000"</span></span>
+<span id="cb8-5"><a href="#cb8-5" tabindex="-1" aria-label="code-block-8-5"></a><span class="ex">..etc.</span></span></code></pre>
+</div>
+<ul><li>the <code>ordered</code> assures that your query is
+reproducible</li>
+<li>the <code>skip</code> needs to appear before the
+<code>limit</code>
+</li>
 </ul><p>Always look at the output of your workflow on one of the queries
 before submitting them all.</p>
 </div>
@@ -684,20 +742,25 @@ before submitting them all.</p>
 <h3 id="find-out-how-much-data-there-is-in-a-dataset">find out how much data there is in a dataset<a class="anchor" aria-label="anchor" href="#find-out-how-much-data-there-is-in-a-dataset"></a></h3>
 <p>Do a query of a dataset using the <code>-s</code> or
 <code>--summary</code> option</p>
-<pre><code>metacat query -s "files from fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official"</code></pre>
-<p>{: .language-bash}</p>
-<pre><code>Files:        20648
-Total size:   34550167782531 (34.550 TB)</code></pre>
-<p>{: .output}</p>
-<p>this may take a while as that is a big dataset.</p>
+<div class="codewrapper sourceCode" id="cb9">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" tabindex="-1" aria-label="code-block-9-1"></a><span class="ex">metacat</span> query <span class="at">-s</span> <span class="st">"files from fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official"</span></span></code></pre>
 </div>
-<div class="section level3">
-<h3 id="what-describes-a-dataset">What describes a dataset?<a class="anchor" aria-label="anchor" href="#what-describes-a-dataset"></a></h3>
-<p>Let’s look at the metadata describing an anti-neutrino dataset: the
--j means json output</p>
-<pre><code>metacat dataset show -j fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official</code></pre>
-<p>{: .language-bash}</p>
-<pre><code>{
+<p>output Files: 20648 Total size: 34550167782531 (34.550 TB)</p>
+<pre><code>
+this may take a while as that is a big dataset.
+
+### What describes a dataset?
+
+Let's look at the metadata describing an anti-neutrino dataset: the `-j` means json output
+
+```bash
+metacat dataset show -j fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official</code></pre>
+<div class="codewrapper">
+<h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="output" tabindex="0"><code>{
     "created_timestamp": 1722620726.662696,
     "creator": "dunepro",
     "description": "files where namespace='fardet-vd' and core.application.version=v09_81_00d02 and core.application.name=reco2 and core.data_stream=out1 and core.data_tier='full-reconstructed' and core.file_type=mc and core.run_type='fardet-vd' and dune.campaign=fd_mc_2023a_reco2 and dune.config_file=reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3.fcl and dune.requestid=ritm1780305 and dune_mc.detector_type='fardet-vd' and dune_mc.gen_fcl_filename=prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg.fcl and dune.output_status=confirmed and core.group=dune",
@@ -729,7 +792,7 @@ Total size:   34550167782531 (34.550 TB)</code></pre>
     "updated_by": null,
     "updated_timestamp": null
 }</code></pre>
-<p>{: .output}</p>
+</div>
 <p>You can use any of those keys to refine dataset searches as we did
 above. You probably have to ask your physics group which are
 interesting.</p>
@@ -739,8 +802,11 @@ interesting.</p>
 <p>You can either locate and click on a dataset in the <a href="https://dune-tech.rice.edu/dunecatalog/" class="external-link">web data catalog</a> or
 use the <a href="https://metacat.fnal.gov:9443/dune_meta_prod/app/gui" class="external-link">metacat web
 interface</a> or use the command line:</p>
-<pre><code>metacat query  "files from  fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official ordered limit 10"</code></pre>
-<p>{: .languate-bash}</p>
+<div class="codewrapper sourceCode" id="cb12">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" tabindex="-1" aria-label="code-block-12-1"></a><span class="ex">metacat</span> query  <span class="st">"files from  fardet-vd:fardet-vd__full-reconstructed__v09_81_00d02__reco2_dunevd10kt_anu_1x8x6_3view_30deg_geov3__prodgenie_anu_numu2nue_nue2nutau_dunevd10kt_1x8x6_3view_30deg__out1__v2_official ordered limit 10"</span></span></code></pre>
+</div>
 <p>will list the first 10 files in that dataset (you probably don’t want
 to list all 20648)</p>
 <p>You can also use a similar query in your batch job to get the files
@@ -756,13 +822,13 @@ export SAM_EXPERIMENT=dune
 ~~~
 -->
 </div>
-</section><section><h2 class="section-heading" id="getting-file-locations-using-rucio">Getting file locations using Rucio<a class="anchor" aria-label="anchor" href="#getting-file-locations-using-rucio"></a></h2>
-<hr class="half-width"><p>To find the physical location of your files, you need to use <a href="#Rucio">Rucio</a> directly or give the <a href="https://dunejustin.fnal.gov/docs/tutorials.dune.md" class="external-link">justIN</a>
+<section><h2 class="section-heading" id="getting-file-locations-using-rucio">Getting file locations using Rucio<a class="anchor" aria-label="anchor" href="#getting-file-locations-using-rucio"></a></h2>
+<hr class="half-width"><p>FIXME&gt; test Rucio link</p>
+<p>To find the physical location of your files, you need to use <a href="#Rucio">Rucio</a> directly or give the <a href="https://dunejustin.fnal.gov/docs/tutorials.dune.md" class="external-link">justIN</a>
 batch system your <code>metacat</code> query and it will locate them for
 you.</p>
 <div class="section level3">
 <h3 id="what-is-rucio">What is Rucio?<a class="anchor" aria-label="anchor" href="#what-is-rucio"></a></h3>
-<!-- <a name="Rucio"></a> -->
 <p><code>rucio</code> is the next-generation Data Replica service and is
 part of DUNE’s new Distributed Data Management (DDM) system that is
 currently in deployment. Rucio has two functions: 1. A rule-based system
@@ -780,9 +846,12 @@ it. New users may not automatically be added.</p>
 <p>You may need to redo this as tokens expire. The first time it will
 ask you to open a web browser, authenticate and enter the long string it
 delivers to you.</p>
-<pre><code>justin time
-justin get-token</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb13">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" tabindex="-1" aria-label="code-block-13-1"></a><span class="ex">justin</span> time </span>
+<span id="cb13-2"><a href="#cb13-2" tabindex="-1" aria-label="code-block-13-2"></a><span class="ex">justin</span> get-token</span></code></pre>
+</div>
 <!-- {: .callout} -->
 <!-- You need to authenticate to rucio:
 
@@ -817,28 +886,46 @@ justin get-token
 ~~~
 {.. .language-bash}
 
-You will have to do this sequence weekly as your token expires.  -->
+You will have to do this sequence weekly as your token expires.
+-->
 </div>
 <div class="section level3">
 <h3 id="finding-a-file">finding a file<a class="anchor" aria-label="anchor" href="#finding-a-file"></a></h3>
 <p>Then use rucio to find out about a file’s locations. the –protocols
 flag makes certain you get the streaming <code>root:</code>
 location.</p>
-<pre><code>rucio replica list file fardet-vd:prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root --pfns --protocols=root</code></pre>
-<p>{: .language-bash}</p>
+<div class="codewrapper sourceCode" id="cb14">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" tabindex="-1" aria-label="code-block-14-1"></a><span class="ex">rucio</span> replica list file fardet-vd:prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root <span class="at">--pfns</span> <span class="at">--protocols</span><span class="op">=</span>root</span></code></pre>
+</div>
 <p>returns 2 locations:</p>
-<pre><code>root://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/dune/tape_backed/dunepro//fardet-vd/hit-reconstructed/2025/mc/out1/le_mc_2024a/00/00/51/85/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root
+<div class="codewrapper">
+<h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="output" tabindex="0"><code>root://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/dune/tape_backed/dunepro//fardet-vd/hit-reconstructed/2025/mc/out1/le_mc_2024a/00/00/51/85/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root
 root://meitner.tier2.hep.manchester.ac.uk:1094//cephfs/experiments/dune/RSE/fardet-vd/fd/a6/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root</code></pre>
-<p>{: .output}</p>
+</div>
 <p>which the locations of the file on disk and tape. We can use this to
 copy the file to our local disk or access the file via xroot.</p>
-<blockquote>
-<h2 id="testing---access-a-file">Testing - access a file</h2>
-<p>Try to access the file at manchester using the command: <sub></sub>~
-root -l
-root://meitner.tier2.hep.manchester.ac.uk:1094//cephfs/experiments/dune/RSE/fardet-vd/fd/a6/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root
-_file0-&gt;ls() <sub></sub>~ {: .language-bash} {: .challenge}</p>
-</blockquote>
+<div id="testing---access-a-file" class="callout discussion">
+<div class="callout-square">
+<i class="callout-icon" data-feather="message-circle"></i>
+</div>
+<span class="callout-header">Discussion</span>
+<div id="testing---access-a-file" class="callout-inner">
+<h3 class="callout-title">Testing - access a file</h3>
+<div class="callout-content">
+<p>Try to access the file at manchester using the command:</p>
+<div class="codewrapper sourceCode" id="cb16">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" tabindex="-1" aria-label="code-block-16-1"></a><span class="ex">root</span> <span class="at">-l</span> root://meitner.tier2.hep.manchester.ac.uk:1094//cephfs/experiments/dune/RSE/fardet-vd/fd/a6/prodmarley_nue_es_flat_radiological_decay0_dunevd10kt_1x8x14_3view_30deg_20250217T033222Z_gen_004122_supernova_g4stage1_g4stage2_detsim_reco.root</span>
+<span id="cb16-2"><a href="#cb16-2" tabindex="-1" aria-label="code-block-16-2"></a><span class="ex">_file0-</span><span class="op">&gt;</span>ls<span class="er">(</span><span class="kw">)</span></span></code></pre>
+</div>
+</div>
+</div>
+</div>
 <p>It will complain because you haven’t loaded all the information
 needed to read an artroot file but you should be able to read it.</p>
 <blockquote>
@@ -913,30 +1000,56 @@ To see the total number (and size) of files that match a certain query expressio
 
 -->
 <!-- See the metacat documentation for more information about queries.  [DataCatalogDocs][DataCatalogDocs]  and check out the glossary of common fields at: [MetaCatGlossary][MetaCatGlossary] -->
-<blockquote>
-<h2 id="reminder---accessing-data-for-use-in-your-analysis-do-not-use-nfs-links">Reminder
-- Accessing data for use in your analysis, do not use NFS links</h2>
+<div id="reminder---accessing-data-for-use-in-your-analysis-do-not-use-nfs-links" class="callout discussion">
+<div class="callout-square">
+<i class="callout-icon" data-feather="message-circle"></i>
+</div>
+<span class="callout-header">Discussion</span>
+<div id="reminder---accessing-data-for-use-in-your-analysis-do-not-use-nfs-links" class="callout-inner">
+<h3 class="callout-title">Reminder - Accessing data for use in your
+analysis, do not use NFS links</h3>
+<div class="callout-content">
 <p>To access data without copying it, <code>XRootD</code> is the tool to
 use. However it will work only if the file is staged to the disk. You
 can stream files worldwide if you have a DUNE VO certificate as
-described in the preparation part of this tutorial. {: .callout}</p>
-</blockquote>
-<blockquote>
+described in the preparation part of this tutorial.</p>
+<div id="accordionSpoiler3" class="accordion spoiler-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button spoiler-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSpoiler3" aria-expanded="false" aria-controls="collapseSpoiler3">
+  <h3 class="accordion-header" id="headingSpoiler3">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="eye"></i></div> Show details </h3>
+</button>
+<div id="collapseSpoiler3" class="accordion-collapse collapse" data-bs-parent="#accordionSpoiler3" aria-labelledby="headingSpoiler3">
+<div class="accordion-body">
 <p>To learn more about using Rucio and Metacat to run over large data
-samples go here: ## Full justIN/Rucio/Metacat Tutorial The <a href="https://dunejustin.fnal.gov/docs/tutorials.dune.md" class="external-link">justIN
+samples go here consider working through the fuull justIN/Rucio/Metacat
+Tutorial:</p>
+<p><a href="https://dunejustin.fnal.gov/docs/tutorials.dune.md" class="external-link">justIN
 tutorial</a> and <a href="https://docs.dunescience.org/cgi-bin/sso/RetrieveFile?docid=30145" class="external-link">justIN/Rucio/Metacat
-Tutorial</a><br>
-{: .challenge}</p>
-</blockquote>
-<blockquote>
-<h2 id="exercise-1">Exercise 1</h2>
+Tutorial</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="exercise-01" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div id="exercise-01" class="callout-inner">
+<h3 class="callout-title">Exercise 01</h3>
+<div class="callout-content">
 <ul><li>Use <code>metacat query ....</code> to find a file from a particular
 experiment/run/processing stage. Look in <a href="https://dune.github.io/DataCatalogDocs/index.html" class="external-link">DataCatalogDocs</a>
 for hints on constructing queries.<br></li>
 <li>Use <code>metacat file show -m -l namespace:filename</code> to get
 metadata for this file. Note that <code>--json</code> gives the output
-in json format. {: .challenge}</li>
-</ul></blockquote>
+in json format.</li>
+</ul></div>
+</div>
+</div>
 <p>When we are analyzing large numbers of files in a group of batch
 jobs, we use a metacat dataset to describe the full set of files that we
 are going to analyze and use the JustIn system to run over that dataset.
@@ -944,25 +1057,38 @@ Each job will then come up and ask metacat and rucio to give it the next
 file in the list. It will try to find the nearest copy. For instance if
 you are running at CERN and analyzing this file it will automatically
 take it from the CERN storage space EOS.</p>
-<blockquote>
-<h2 id="exercise-2---explore-in-the-gui">Exercise 2 - explore in the
-gui</h2>
+<div id="exercise-02---explore-in-the-gui" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div id="exercise-02---explore-in-the-gui" class="callout-inner">
+<h3 class="callout-title">Exercise 02 - explore in the gui</h3>
+<div class="callout-content">
 <p><a href="https://metacat.fnal.gov:9443/dune_meta_prod/app/auth/login" class="external-link">The
 Metacat Gui</a> is a nice place to explore the data we have.</p>
 <p>You need to log in with your services (not kerberos) password.</p>
-<p>do a datasets search of all namespaces for the word official in a
-dataset name</p>
-<p>you can then click on sets to see what they contain {:
-.challenge}</p>
-</blockquote>
-<blockquote>
-<h2 id="exercise-3---explore-a-dataset">Exercise 3 - explore a
-dataset</h2>
-<p>Use metacat to find information about the dataset
-justin-tutorial:justin-tutorial-2024 How many files are in it, what is
+<p>Do a datasets search of all namespaces for the word official in a
+dataset name.</p>
+<p>You can then click on sets to see what they contain</p>
+</div>
+</div>
+</div>
+<div id="exercise-03" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div id="exercise-03" class="callout-inner">
+<h3 class="callout-title">Exercise 03</h3>
+<div class="callout-content">
+<p>Explore a dataset - Use metacat to find information about the dataset
+justin-tutorial:justin-tutorial-2024 - How many files are in it, what is
 the total size. (metacat dataset show command, and metacat dataset files
-command) Use rucio to find one of the files in it. {: .challenge}</p>
-</blockquote>
+command) - Use rucio to find one of the files in it.</p>
+</div>
+</div>
+</div>
 <p><strong>Resources</strong>:</p>
 <ul><li>
 <a href="https://dune.github.io/DataCatalogDocs/index.html" class="external-link">DataCatalogDocs</a><br></li>
@@ -971,12 +1097,35 @@ Tutorial</a>
 </li>
 <li><a href="https://dunejustin.fnal.gov/docs/tutorials.dune.md" class="external-link">justin
 tutorial</a></li>
-</ul><p>FIXME&gt; solution challenge block repairs in Quiz</p>
-</div>
+</ul></div>
 </section><section><h2 class="section-heading" id="quiz">Quiz<a class="anchor" aria-label="anchor" href="#quiz"></a></h2>
-<hr class="half-width"><blockquote>
-<h2 id="question-01">Question 01</h2>
-What is file metadata?
+<hr class="half-width"><!--
+> ## Question 01
+>
+> What is file metadata?
+> <ol type="A">
+> <li>Information about how and when a file was made</li>
+> <li>Information about what type of data the file contains</li>
+> <li>Conditions such as liquid argon temperature while the file was being written</li>
+> <li>Both A and B</li>
+> <li>All of the above</li>
+> </ol>
+>
+> > ## Answer
+> > The correct answer is D - Both A and B.
+> > {: .output}
+> > Comment here
+> {: .solution}
+{: .challenge}
+--><div id="question-01" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div id="question-01" class="callout-inner">
+<h3 class="callout-title">Question 01</h3>
+<div class="callout-content">
+<p>What is file metadata?</p>
 <ol type="A"><li>
 Information about how and when a file was made
 </li>
@@ -993,15 +1142,50 @@ Both A and B
 <li>
 All of the above
 </li>
-</ol><blockquote>
-<h2 id="answer">Answer</h2>
-<p>The correct answer is D - Both A and B. {: .output} Comment here {:
-.solution} {: .challenge}</p>
-</blockquote>
-</blockquote>
-<blockquote>
-<h2 id="question-02">Question 02</h2>
-How do we determine a DUNE data file location?
+</ol></div>
+</div>
+</div>
+<div id="accordionSolution1" class="accordion challenge-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
+  <h4 class="accordion-header" id="headingSolution1"> Answer 01 </h4>
+</button>
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div class="accordion-body">
+<p>The correct answer is D - Both A and B.</p>
+</div>
+</div>
+</div>
+</div>
+<!--
+> ## Question 02
+>
+> How do we determine a DUNE data file location?
+> <ol type="A">
+> <li>Do `ls -R` on /pnfs/dune and grep</li>
+> <li>Use `rucio replica list file` (namespace:filename) --pnfs --protocols=root</li>
+> <li>Ask the data management group</li>
+> <li>None of the Above</li>
+> </ol>
+>
+> > ## Answer
+> > The correct answer is B - use `rucio replica list file` (namespace:filename).
+> > {: .output}
+> > Comment here
+> {: .solution}
+{: .challenge}
+-->
+<div id="challenge5" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div class="callout-inner">
+<h3 class="callout-title">Challenge</h3>
+<div class="callout-content">
+<p>How do we determine a DUNE data file location?</p>
+<div class="section level3">
+<h3 id="question-02">Question 02<a class="anchor" aria-label="anchor" href="#question-02"></a></h3>
 <ol type="A"><li>
 Do <code>ls -R</code> on /pnfs/dune and grep
 </li>
@@ -1015,13 +1199,23 @@ Ask the data management group
 <li>
 None of the Above
 </li>
-</ol><blockquote>
-<h2 id="answer-1">Answer</h2>
+</ol></div>
+</div>
+</div>
+</div>
+<div id="accordionSolution2" class="accordion challenge-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
+  <h4 class="accordion-header" id="headingSolution2"> Answer 02 </h4>
+</button>
+<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
+<div class="accordion-body">
 <p>The correct answer is B - use <code>rucio replica list file</code>
-(namespace:filename). {: .output} Comment here {: .solution} {:
-.challenge}</p>
-</blockquote>
-</blockquote>
+(namespace:filename).</p>
+</div>
+</div>
+</div>
+</div>
 </section><section><h2 class="section-heading" id="useful-links-to-bookmark">Useful links to bookmark<a class="anchor" aria-label="anchor" href="#useful-links-to-bookmark"></a></h2>
 <hr class="half-width"><ul><li>DataCatalog: <a href="https://dune.github.io/DataCatalogDocs/index.html" class="external-link">https://dune.github.io/DataCatalogDocs</a>
 </li>
@@ -1041,9 +1235,7 @@ reference guide (redmine)</a></li>
 <li>CVMFS on DUNE wiki: <a href="https://wiki.dunescience.org/wiki/DUNE_Computing/Access_files_in_CVMFS" class="external-link">Access
 files in CVMFS</a>
 </li>
-</ul><p>FIXME&gt; include links.md repair</p>
-<p>{%include links.md%}</p>
-</section></div> <!-- / div.lesson-content -->
+</ul><!--%include links.md%} links.md from lesson top directory is automatically included.--></section></div> <!-- / div.lesson-content -->
     </main><!-- / main#main-content.main-content --><nav class="bottom-pagination mx-md-4" aria-label="Previous and Next Chapter Bottom"><div class="d-block d-sm-block d-md-none">
         <a class="chapter-link" href="02-storage-spaces.html"><i aria-hidden="true" class="small-arrow" data-feather="arrow-left"></i>Previous</a>
         <a class="chapter-link float-end" href="04-vnc-dunegpvms.html">Next<i aria-hidden="true" class="small-arrow" data-feather="arrow-right"></i></a>
@@ -1103,7 +1295,7 @@ files in CVMFS</a>
   "url": "https://demuth.github.io/computing-basics-R/03-data-management.html",
   "identifier": "https://demuth.github.io/computing-basics-R/03-data-management.html",
   "dateCreated": "2026-11-29",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-13",
   "datePublished": "2026-12-13"
 }
 
