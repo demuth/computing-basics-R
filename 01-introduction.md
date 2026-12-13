@@ -147,7 +147,8 @@ There will be live documents linked from [Indico][indico-event-link] for each [Z
 
 You must be on the DUNE Collaboration member list and have a valid FNAL or CERN account. 
 See the old [Indico Requirement page][indico-event-requirements] for more information. 
-Windows users are invited to review the [Windows Setup page](..learners/Windows.md).
+
+Windows users are invited to review the [Windows Setup page](Windows.md). <!-- ../learners/Windows.md not necessary-->
 
 You should join the DUNE Slack instance and look 
 in [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) for help with this tutorial
@@ -156,9 +157,9 @@ Go to [https://atwork.dunescience.org/tools/](https://atwork.dunescience.org/too
 request an invite.  Please do not do this if you are already in DUNE Slack.
 
 The tutorial livedoc from January 26, 2026 is here:
-[livedoc](https://docs.google.com/document/d/1lFJmNGIPYaqGWQxGzisxleJYUH6t8_Be20P8t4iixqk/edit?usp=sharing)
+[livedoc](https://docs.google.com/document/d/1lFJmNGIPYaqGWQxGzisxleJYUH6t8_Be20P8t4iixqk/edit?usp=sharing).
 
-## Extra bonus. 
+## Extras 
 
 This lesson comes with extras - go to the top of the page and click on extras to get a pulldown menu of useful items.
 
