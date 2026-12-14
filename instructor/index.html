@@ -517,8 +517,7 @@ with <code>other</code>.</p>
 </section><section><h2 class="section-heading" id="step-2-getting-accounts">Step 2: Getting accounts<a class="anchor" aria-label="anchor" href="#step-2-getting-accounts"></a></h2>
 <hr class="half-width"><div class="section level3">
 <h3 id="with-fnal">With FNAL<a class="anchor" aria-label="anchor" href="#with-fnal"></a></h3>
-<p>If you have a valid FNAL computing account with DUNE, go to step
-3.</p>
+<p>If you have a valid FNAL computing account with DUNE, go to <a href="#step-3-mission-setup">step 3</a>.</p>
 <p>If you have a valid FNAL computing account but not on DUNE yet (say
 you have access to another experiment’s resources), you can ask for a
 DUNE-specific account using the Service Now <a href="https://fermi.servicenowservices.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D9a35be8d1b42a550746aa82fe54bcb6f%26sysparm_link_parent%3Da5a8218af15014008638c2db58a72314%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default%26sysparm_view%3Dcatalog_default" class="external-link">Update
@@ -526,7 +525,7 @@ my Affiliation/Experiment/Collaboration membership Request</a> form.</p>
 <p>If you do not have an FNAL account, you need to contact your
 supervisor and/or Institutional Board representative and then apply for
 an account. The application requires a contact person at Fermilab - that
-is Laura Rogas, <a href="mailto:lrogas@fnal.gov">lrogas@fnal.gov</a>.</p>
+is Laura Rogas, <a href="mailto:lrogas@fnal.gov" class="email">lrogas@fnal.gov</a>.</p>
 <p>More info: <a href="https://get-connected.fnal.gov/users/access/" class="external-link">https://get-connected.fnal.gov/users/access/</a>.<br>
 Esablishing computing user access can take several weeks.</p>
 </div>
@@ -720,8 +719,8 @@ If you have tickets from a non-working kinit, be sure to use the
 corresponding kdestroy to remove them.<br><code>klist</code> should return an empty list to make sure you have a
 clean setup before running the system-provided kinit.</p>
 <p>Some users have reported that an installation of Anaconda interferes
-with the use of the system kinit. If you must use the kinit supplied
-with Anaconda, see these <a href="https://github.com/DUNE/FAQ/issues/22" class="external-link">instructions</a>.</p>
+with the use of the system kinit.<br>
+If you must use the kinit supplied with Anaconda, see these <a href="https://github.com/DUNE/FAQ/issues/22" class="external-link">instructions</a>.</p>
 <p>Check out the DUNE FAQ for a long list of possible error messages and
 suggested solutions.</p>
 <p><a href="https://github.com/orgs/DUNE/projects/19/views/1" class="external-link">DUNE
@@ -807,7 +806,7 @@ that machine.</p>
 </h3>
 <pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" tabindex="-1" aria-label="code-block-14-1"></a><span class="fu">touch</span> ~/test.txt</span></code></pre>
 </div>
-<p>If it works, you are fine. If not:</p>
+<p>If it works, you are fine, if not:</p>
 <p>You may see errors like</p>
 <div class="codewrapper sourceCode" id="cb15">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
@@ -936,6 +935,8 @@ are hard coded in on this file.</p>
 > > {: .language-bash}
 > {: .solution}
 -->
+<p>FIXME&gt; verify aptainer bash statements are correct, repair for
+include style</p>
 <div id="launch-an-sl7-container" class="callout challenge">
 <div class="callout-square">
 <i class="callout-icon" data-feather="zap"></i>
@@ -953,7 +954,7 @@ are hard coded in on this file.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> gpvm apptainer </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
 <div class="accordion-body">
 <div class="codewrapper sourceCode" id="cb19">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
@@ -969,7 +970,7 @@ are hard coded in on this file.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> cern apptainer </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
 <div class="accordion-body">
 <div class="codewrapper sourceCode" id="cb20">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
@@ -1080,12 +1081,11 @@ root -l -q $ROOTSYS/tutorials/dataframe/df013_InspectAnalysis.C
 
 You should see a plot that updates and then terminates.   You may need to `export DISPLAY=0:0` .
 
-    ### Caveats for later
+### Caveats for later
 
 You cannot submit jobs from the Container - you need to open a separate window, not do the apptainer and submit your jobs from that window.
 
-
-          ## 4.2 Setting up DUNE software - Alma9 version
+## 4.2 Setting up DUNE software - Alma9 version
 -->
 <p>We are moved to the Alma9 version of Unix, with limited support for
 SL7. Not all DUNE code has been ported yet but if you are doing basic
@@ -1098,8 +1098,8 @@ access to code.</p>
 <ol style="list-style-type: decimal"><li>login into a Unix machine at FNAL (dunegpvmXX) or CERN
 (lxplus).</li>
 <li>run this setup</li>
-</ol><p>FIXME&gt; al9_setup_2025a.md include, linking instead printing file:
-<!--{% include al9_setup_2025a.md %}-->
+</ol><p>FIXME&gt; al9_setup_2025a.md include, linking, here instead printing
+pasted file: <!--{% include al9_setup_2025a.md %}-->
 <!--See instead [al9 setup 2025a](al9_setup_2025a.md).--></p>
 <div class="codewrapper sourceCode" id="cb25">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
@@ -1172,7 +1172,7 @@ If you remove it and spack load r-m-dd-config again it will get regenerated with
 <button class="accordion-button spoiler-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSpoiler1" aria-expanded="false" aria-controls="collapseSpoiler1">
   <h3 class="accordion-header" id="headingSpoiler1">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="eye"></i></div> Show details </h3>
 </button>
-<div id="collapseSpoiler1" class="accordion-collapse collapse" aria-labelledby="headingSpoiler1" data-bs-parent="#accordionSpoiler1">
+<div id="collapseSpoiler1" class="accordion-collapse collapse" data-bs-parent="#accordionSpoiler1" aria-labelledby="headingSpoiler1">
 <div class="accordion-body">
 <p>This happens if you’ve run older versions of rucio that used kx509
 authentication.<br>
@@ -1384,7 +1384,7 @@ discussion spoiler block function.</p>
 <button class="accordion-button spoiler-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSpoiler2" aria-expanded="false" aria-controls="collapseSpoiler2">
   <h3 class="accordion-header" id="headingSpoiler2">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="eye"></i></div> Show details </h3>
 </button>
-<div id="collapseSpoiler2" class="accordion-collapse collapse" aria-labelledby="headingSpoiler2" data-bs-parent="#accordionSpoiler2">
+<div id="collapseSpoiler2" class="accordion-collapse collapse" data-bs-parent="#accordionSpoiler2" aria-labelledby="headingSpoiler2">
 <div class="accordion-body">
 <p>On a DUNE gpvm, type:</p>
 <div class="codewrapper sourceCode" id="cb32">
@@ -1456,7 +1456,8 @@ With this done, you should be able to submit jobs and access remote DUNE storage
 2025.</p>
 <div class="section level4">
 <h4 id="get-and-store-your-token">Get and store your token<a class="anchor" aria-label="anchor" href="#get-and-store-your-token"></a></h4>
-<p>FIXME&gt; site baseurl link to sl7-tokens and ALma 9</p>
+<p>FIXME&gt; site baseurl link to sl7-tokens and ALma 9 references
+Token.md</p>
 <!--
 [Scientific Linux 7]({{ site.baseurl }}/Tokens/index.html#sl7-tokens-)
 [Alma 9]({{ site.baseurl }}/Tokens/index.html#al9-tokens-)
@@ -1719,10 +1720,11 @@ long commands.</p>
 <button class="accordion-button spoiler-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSpoiler3" aria-expanded="false" aria-controls="collapseSpoiler3">
   <h3 class="accordion-header" id="headingSpoiler3">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="eye"></i></div> Show details </h3>
 </button>
-<div id="collapseSpoiler3" class="accordion-collapse collapse" aria-labelledby="headingSpoiler3" data-bs-parent="#accordionSpoiler3">
+<div id="collapseSpoiler3" class="accordion-collapse collapse" data-bs-parent="#accordionSpoiler3" aria-labelledby="headingSpoiler3">
 <div class="accordion-body">
-<p>You can store this in your (minimal) .bashrc or .profile if you want
-this alias to be available in all sessions.</p>
+<p>You can store this in your (minimal) <code>.bashrc</code> or
+<code>.profile</code> if you want this alias to be available in all
+sessions.</p>
 <p>Check your home directory on a DUNE gpvm by using the command
 <code>ls -al</code> to see if .bashrc or .profile exist, if not create
 either or both. Inserting an echo statement like
