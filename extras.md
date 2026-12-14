@@ -20,6 +20,7 @@ For Learners:
 - [CVMFS](02.3-cvmfs.md)
 - [UPS](03.2-UPS.md)
 - [Improve Code Efficiency](05.1-improve-code-efficiency.md)
+- [VNC Cheatsheet](VNC.md)
 
 Instructors:
 
