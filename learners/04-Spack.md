@@ -1,5 +1,5 @@
 ---
-title: The new Spack code management system
+title: 'The new Spack code management system'
 teaching: 15
 exercises: 5
 ---
@@ -10,22 +10,27 @@ exercises: 5
 
 :::::::::::::::::::::::::::::::
 
+
 :::::::::::::::::::: objectives
 
 - Understand the role of Spack
 
 ::::::::::::::::::::::::::::::
 
+
 ::::::::::::::::::: keypoints
 
-- Spack is a tool to deliver well defined software configurations
+- Spack is a tool to deliver well defined software configurations.
 - CVMFS distributes software and related files without installing them on the target computer (using a VM, Virtual Machine).
 
 :::::::::::::::::::::::::::::
 
-{% include 04-Spack.toc.md %}
-## What is Spack and why do we need it?
 
+FIXME> include 04-Spack.toc md repair
+<!--{% include 04-Spack.toc.md %}-->
+
+
+## What is Spack and why do we need it?
 
 ::::::::::::::::: callout
 
