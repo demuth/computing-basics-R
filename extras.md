@@ -1,7 +1,7 @@
 ---
 title: 'Extras'
 teaching: 5 
-exercises: 5
+exercises: 0
 ---
 
 ::::::::::::::::::::::::: keypoints
