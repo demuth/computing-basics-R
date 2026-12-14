@@ -14,7 +14,7 @@ export BEARER_TOKEN_FILE=/run/user/`id -u`/bt_u`id -u`
 export X509_CERT_DIR=/cvmfs/oasis.opensciencegrid.org/mis/certificates
 ```
 
-put this in a file called `dune_token.sh`  
+Put this in a file called `dune_token.sh`  
 
 The first time you do this you will see:
 ```output
@@ -28,7 +28,7 @@ No web open command defined, please copy/paste the above to any web browser
 Waiting for response in web browser
 ```
 
-Go to that web site and authenticate
+Go to that web site and authenticate.
 
 ```output
 Storing vault token in /tmp/vt_uXXX
@@ -40,7 +40,7 @@ Storing bearer token in /run/user/XXXX/bt_XXXX
 
 ### Accessing rucio and justIn resources requires a bit more
 
-in SL7 - put this in a file called `dune_data_sl7.sh` so you can use it again.
+In SL7 - put this in a file called `dune_data_sl7.sh` so you can use it again.
 
 ```bash
 setup metacat
@@ -51,14 +51,14 @@ justin time # this just tells justin that you exist and want to authenticate
 justin get-token # this actually gets a token and associated proxy for access to rucio and the batch system
 ```
 
-The first time you do this you will get asked (after the `justin time` command)
+The first time you do this you will get asked (after the `justin time` command):
 
 ```bash
 To authorize this computer to run the justin command, visit this page with your
 usual web browser and follow the instructions within the next 10 minutes:
 https://dunejustin.fnal.gov/authorize/XXXXX
 
-Check that the Session ID displayed on that page is BfhVBmQ
+Check that the Session ID displayed on that page is BfhVBmQ.
 
 Once you've followed the instructions on that web page, please run the command
 you tried again. You won't need to authorize this computer again for 7 days.
@@ -84,3 +84,4 @@ Despite the name of this command it gets you both a token and a special X.509 pr
 using to talk to `rucio` in these SL7 examples.
 
 :::::::::::::::::::::::
+

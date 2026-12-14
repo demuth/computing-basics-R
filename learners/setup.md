@@ -55,14 +55,16 @@ about the problem - there is always a new one cropping up.
 
 You must be on the DUNE Collaboration member list and have a valid FNAL or CERN account. <!-- See the old [Indico Requirement page][indico-event-requirements] for more information.-->
 
-You should join the [DUNE Slack instance](https://dunescience.slack.com) and look in #computing-training-basics (see Mission Setup below)  for help with this tutorial.  To join, email dune-slack@fnal.gov
+You should join the [DUNE Slack instance](https://dunescience.slack.com) and look in #computing-training-basics (see Mission Setup below)  for help with this tutorial.  
+Email dune-slack@fnal.gov to join.
 
 Windows users are invited to review the [Windows Setup](Windows.md).
 <!--[Windows Setup page]({{ site.baseurl }}/Windows.html).-->
 
 ## Step 1: DUNE membership
 
-To follow most of this training, you must be on the DUNE Collaboration member list. If you are not, talk to your supervisor or Institutional Board representative to get on it.
+To follow most of this training, you must be on the DUNE Collaboration member list. 
+If you are not, talk to your supervisor or Institutional Board representative to get added to the member list.
 
 <!--
 >### Note: Other experiments may find the setup and first few modules useful.
@@ -72,8 +74,7 @@ To follow most of this training, you must be on the DUNE Collaboration member li
 
 ::: callout
 
-Other experiments may find the setup and first few modules of this lesson useful.
-
+Other experiments may find the setup and first few modules of this lesson useful. 
 The first few modules on access and disk spaces should work for other Fermilab experiments if you substitute `dune` with `other`.
 
 :::
@@ -89,11 +90,11 @@ for a DUNE-specific account using the Service Now
 [Update my Affiliation/Experiment/Collaboration membership Request](https://fermi.servicenowservices.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D9a35be8d1b42a550746aa82fe54bcb6f%26sysparm_link_parent%3Da5a8218af15014008638c2db58a72314%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default%26sysparm_view%3Dcatalog_default) 
 form. 
 
-If you do not have any FNAL accounts yet, you need to contact  your supervisor and/or Institutional Board representative and then apply 
+If you do not have an FNAL account, you need to contact your supervisor and/or Institutional Board representative and then apply 
 for an account.  The application requires a contact person at Fermilab - that is Laura Rogas, [lrogas@fnal.gov](mailto:lrogas@fnal.gov). 
 
 More info: [https://get-connected.fnal.gov/users/access/](https://get-connected.fnal.gov/users/access/).  
-This can take several weeks the first time. 
+Esablishing computing user access can take several weeks. 
 
 ### With CERN
 If you have a valid CERN account and access to CERN machines, you will be able to do many of the exercises as some data is available at CERN. 
@@ -111,12 +112,12 @@ We cannot help you the day of the tutorial as we are busy doing the tutorial.
 ## Step 3: Mission setup
 
 Before you start the tutorial, we ask that you have completed this setup to verify your access to the DUNE servers. 
-It is not complicated, and should take 10 - 20 min.
+It is not complicated, and should take 15 minutes.
 
 If you are not familiar with Unix shell commands, here is a tutorial you can do on your own to be ready: 
 [The Unix Shell](https://swcarpentry.github.io/shell-novice/).
 
-If you have any questions, contact us at `dune-computing-training@fnal.gov` or on DUNE Slack `#computing_training_basics`.
+If you have questions, contact us at `dune-computing-training@fnal.gov` or on DUNE Slack `#computing_training_basics`.
 
 You should join the DUNE Slack instance and look in [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHUQPR) for 
 help with this tutorial.
@@ -124,12 +125,14 @@ help with this tutorial.
 Go to [https://atwork.dunescience.org/tools/](https://atwork.dunescience.org/tools/) scroll down to Slack and request an invite.  
 Please do not do this if you are already in DUNE Slack.
 
-Also check out our [Computing FAQ](https://github.com/orgs/DUNE/projects/19/views/1) for help with connection and account issues. 
+Also check out [Computing FAQ](https://github.com/orgs/DUNE/projects/19/views/1) for help with connection and account issues. 
 
 ### Basic setup on your computer
 
+FIXME> test ComputerSetup link 
+
 <!--[Computer Setup]({{ site.baseurl }}/ComputerSetup) -->
-[Computer Setup](../learners/ComputerSetup.md) goes through how to find a terminal and set up xwindows on MacOS and Windows.  
+[Computer Setup](ComputerSetup.md) goes through how to find a terminal and set up xwindows on MacOS and Windows.  
 You can skip this if already familiar with doing that. 
 
 <!--
@@ -144,7 +147,8 @@ FIXME> setup on CERN machines internal link repair
 ::: callout
 
 The instructions directly below are for FNAL accounts. 
-If you do not have a valid FNAL account but a CERN one, go at the bottom of this page to the [Setup on CERN machines](#setup-on-cern-machines) section.
+If you do not have a valid FNAL account but a CERN one, go at the bottom of this page to the 
+[Setup on CERN machines](#setup-on-cern-machines) section.
 
 :::
 
@@ -165,7 +169,6 @@ If you do not have any FNAL accounts yet, go through this form: [https://get-con
 
 **STEP 3**: Kerberos business 
 -->
-<!-- eclosing with double astericks bold text -->
 
 If you already are a Kerberos aficionado, go to the next section. If not, we give you a little tour of it below.
 
@@ -590,8 +593,48 @@ We are using the super-computer packaging system [Spack][Spack documentation] to
 1. login into a Unix machine at FNAL (dunegpvmXX) or CERN (lxplus).
 2. run this setup 
 
-FIXME> al9_setup_2025a.md include
+FIXME> al9_setup_2025a.md include, linking instead printing file:
 <!--{% include al9_setup_2025a.md %}-->
+<!--See instead [al9 setup 2025a](al9_setup_2025a.md).-->
+
+```bash
+# find a spack environment and set it up
+# setup spack   
+
+# this is for spack v1.2.2
+echo "setup-prototype.sh"
+. /cvmfs/dune.opensciencegrid.org/spack/setup-env.sh
+spack env activate dune-prototype
+echo "Activated dune-prototype"
+
+echo "load GCC so don't use system"
+echo "GCC"
+spack load gcc@12.5.0 arch=linux-almalinux9-x86_64_v2 # need v2 for very old cpu
+
+# access some disks
+export DUNEDATA=/exp/dune/data/users/$USER
+export DUNEAPP=/exp/dune/app/users/$USER
+export PERSISTENT=/pnfs/dune/persistent/users/$USER
+export SCRATCH=/pnfs/dune/scratch/users/$USER
+```
+
+You can check your environment by doing this
+
+```bash
+# test-paths.sh
+echo "which root"
+which root
+root --version
+echo "which gcc"
+which gcc
+gcc --version
+echo "which python"
+which python
+python --version
+echo "which cmake"
+which cmake
+cmake --version
+```
 
 <!-- 
 > > ## You may see a rucio config error message that looks like this
@@ -1139,7 +1182,7 @@ alias dune_setup9='source /cvmfs/larsoft.opensciencegrid.org/spack-packages/setu
 So after defining the alias typing 
 
 ```bash
-dune_setup
+dune_setup9
 ```
 
 is identical to typping the long `source` item, and your terminal will execute the long command. 

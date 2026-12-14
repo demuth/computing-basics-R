@@ -1,6 +1,10 @@
 ---
 title: al9 setup 2025a
+teaching: 5
+exercises: 0
 ---
+
+## al9 setup 2025a
 
 ```bash
 # find a spack environment and set it up
@@ -40,3 +44,4 @@ echo "which cmake"
 which cmake
 cmake --version
 ```
+
