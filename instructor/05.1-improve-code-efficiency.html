@@ -332,7 +332,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Bonus episode - Code-makeover on how to code for better efficiency</h1>
-        <p>Last updated on 2026-12-12 |
+        <p>Last updated on 2026-12-14 |
 
         <a href="https://github.com/demuth/computing-basics-R/edit/main/learners/05.1-improve-code-efficiency.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -558,14 +558,15 @@ for (size_t i=0; i&lt;my_vector.size(); ++i)
 <p>If you have to search through a list of items many times, it is best
 to sort it and use std::lower_bound; see the example <a href="https://en.cppreference.com/w/cpp/algorithm/lower_bound" class="external-link">here</a>.
 <code>std::map</code> is sorted, and <code>std::unordered_map</code>
-uses a quicker hash table. Generally looking things up in maps is
-<code>O(log(n))</code> and in a <code>std::unordered_map</code> is
-<code>O(1)</code> in CPU time, while searching for it from the beginning
-is <code>O(n)</code>. The bad example above can be sped up by an average
-factor of 2 by putting a break statement after <code>found=true;</code>
-if you want to find the first instance of an object. If you want to find
-the last instance, just count backwards and stop at the first one you
-find; or use <code>std::upper_bound</code>.</p>
+uses a quicker hash table.<br>
+Generally looking things up in maps is <code>O(log(n))</code> and in a
+<code>std::unordered_map</code> is <code>O(1)</code> in CPU time, while
+searching for it from the beginning is <code>O(n)</code>. The bad
+example above can be sped up by an average factor of 2 by putting a
+break statement after <code>found=true;</code> if you want to find the
+first instance of an object. If you want to find the last instance, just
+count backwards and stop at the first one you find; or use
+<code>std::upper_bound</code>.</p>
 <p><strong>Don’t needlessly mix floats and doubles.</strong></p>
 <p>Below, Code Example 5 (BAD)</p>
 <div class="codewrapper">
@@ -955,7 +956,7 @@ safety.</p>
   "url": "https://demuth.github.io/computing-basics-R/instructor/05.1-improve-code-efficiency.html",
   "identifier": "https://demuth.github.io/computing-basics-R/instructor/05.1-improve-code-efficiency.html",
   "dateCreated": "2026-11-29",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-14",
   "datePublished": "2026-12-14"
 }
 
