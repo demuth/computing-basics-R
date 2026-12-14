@@ -19,6 +19,7 @@ For Learners:
 - [Putty Setup](putty.md)
 - [CVMFS](02.3-cvmfs.md)
 - [UPS](03.2-UPS.md)
+- [Spack](04-Spack.md)
 - [Improve Code Efficiency](05.1-improve-code-efficiency.md)
 - [VNC Cheatsheet](VNC.md)
 

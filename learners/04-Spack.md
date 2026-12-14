@@ -247,9 +247,9 @@ py-certifi@2026.1.4          py-pyjwt@2.4.0
 ==> 0 concretized packages to be installed (show with `spack find -c`)
 ```
 
-:::::::::::::::::::::::::::;
+:::::::::::::::::::::::::::
 
-::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::
 
 This particular environment loads only one version of most of the packages.
 
@@ -273,22 +273,22 @@ You can use it with released code and your own fcls.  To modify you need to try 
 
 ## Tools to build code against spack releases - under development
 
-You can find tools for building/developing code [here](https://wiki.dunescience.org/wiki/Spack_Tools)
+You can find tools for building/developing code [here](https://wiki.dunescience.org/wiki/Spack_Tools).
 
-<!-- 
+
 ## A more flexible environment with more packages but you have to make choices of versions
 
-An older instance with more packages and more flexibility is here: [AL9 setup]({{ site.baseurl }}/al9_setup)
+An older instance with more packages and more flexibility is here: [AL9 setup](al9_setup.md).
 
-Here if you execute the setup in [AL9 setup]({{ site.baseurl }}/al9_setup) and then try to do, for example
+Here if you execute the setup in [AL9 setup](al9_setup.md) and then try to do, for example:
 
 ```bash
 spack load geant4
 ```
 
-you have to make a choice:
+You have to make a choice:
 
-```
+```output
 ==> Error: geant4 matches multiple packages.
   Matching packages:
     r2dcnvb geant4@10.6.1%gcc@12.2.0 arch=linux-almalinux9-x86_64_v3
@@ -311,22 +311,25 @@ or if you change your mind
 spack unload geant4
 spack load geant4/5pqylh6. # changed my mind and used the hash for v2
 ```
-::::::::::::::::::
--->
 
-<!-- 
+::::::::::::::::::
+
+
 :::::::::: challenge
 
 ## Exercise 3
 
-* show all the versions of dunesw that are currently available by using the `ups list -aK+ dunesw` command
-* pick one version and substitute that for DUNELAR_VERSION and DUNELAR_QUALIFIER above and set up dunesw
+* Show all the versions of dunesw that are currently available by using the `ups list -aK+ dunesw` command
+* Pick one version and substitute that for DUNELAR_VERSION and DUNELAR_QUALIFIER above and set up dunesw
 
 :::::::::::::::::
 
-Many products modify the following search path variables, prepending their pieces when set up. These search paths are needed by _art_ jobs.
+Many products modify the following search path variables, prepending their pieces when set up. 
+These search paths are needed by _art_ jobs.
 
-`PATH`: colon-separated list of directories the shell uses when searching for programs to execute when you type their names at the command line. The command `which` tells you which version of a program is found first in the PATH search list. Example:
+`PATH`: colon-separated list of directories the shell uses when searching for programs to execute when you type their names 
+at the command line. The command `which` tells you which version of a program is found first in the PATH search list. Example:
+
 ```bash
 which lar
 ```
@@ -337,7 +340,6 @@ The other paths are needed by _art_ for finding plug-in libraries, fcl files, an
 `LD_LIBRARY_PATH`  
 `FHICL_FILE_PATH`  
 `FW_SEARCH_PATH`   
--->
 
 Also the PYTHONPATH describes where Python modules will be loaded from.
 
@@ -359,12 +361,15 @@ to see the version of root that spack sets up. Try it out!
 | `spack unload`                         | Unload a package |
 
 
-<!-- 
+
+
+FIXME> strike the following UPS 
 
 :::::::: challenge
 
 ## Exercise 4
-* show all the dependencies of dunesw by using "ups depend dunesw $DUNELAR_VERSION -q $DUNELAR_QUALIFIER"
+
+Show all the dependencies of dunesw by using "ups depend dunesw $DUNELAR_VERSION -q $DUNELAR_QUALIFIER"
 
 ::::::::::::::::::
 
@@ -378,7 +383,6 @@ to see the version of root that spack sets up. Try it out!
 
 :::::::::::::::::::
 
--->
 
 [Spack documention]: (https://fifewiki.fnal.gov/wiki/Spack) (requires FNAL SSO)
 
