@@ -93,6 +93,7 @@ learners:
 - Tokens.md
 - OfficialDatasets_include.md
 - VNC.md
+- 04-Spack.md
 
 # Information for Instructors
 instructors:

@@ -1,5 +1,5 @@
 ---
-title: 'The new Spack code management system'
+title: 'The Spack code management system'
 teaching: 15
 exercises: 5
 ---
@@ -26,19 +26,17 @@ exercises: 5
 :::::::::::::::::::::::::::::
 
 
-FIXME> include 04-Spack.toc md repair
+FIXME> include 04-Spack.toc.md repair
 <!--{% include 04-Spack.toc.md %}-->
 
 
 ## What is Spack and why do we need it?
 
-::::::::::::::::: callout
 
 ## Note 
 
 UPS is being replaced by a new [spack](https://fifewiki.fnal.gov/wiki/Spack) system for Alma9. 
 
-::::::::::::::::::::::::
 
 An important requirement for making valid physics results is computational reproducibility. 
 You need to be able to repeat the same calculations on the data and MC and get the same answers every time. 
@@ -64,7 +62,7 @@ You can get spack going with our minimal implementation
 spack env activate dune-prototype
 ```
 
-Use [the Al9 setup example]({{ site.baseurl }}/al9_setup.html) for a more complete setup experience.
+Use [the Al9 setup example](al9_setup.md) for a more complete setup experience.
 
 This sets up the file and job management packages (metacat, rucio, justin) and a version of root that can do streaming transfers.  
 It is useful for end stage tuple analysis. 
@@ -81,11 +79,7 @@ spack find
 
 Which lists packages like this:
 
-<!--
-```output
-{% include spack_find_Nov2026.md %}
-```
--->
+<!--```output {% include spack_find_Nov2026.md %}```-->
 
 :::::::::::::::::::::::: discussion
 
