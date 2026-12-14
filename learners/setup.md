@@ -83,7 +83,7 @@ The first few modules on access and disk spaces should work for other Fermilab e
 ## Step 2: Getting accounts
 
 ### With FNAL
-If you have a valid FNAL computing account with DUNE, go to step 3.
+If you have a valid FNAL computing account with DUNE, go to [step 3](#step-3-mission-setup).
 
 If you have a valid FNAL computing account but not on DUNE yet (say you have access to another experiment's resources), you can ask 
 for a DUNE-specific account using the Service Now 
@@ -91,7 +91,7 @@ for a DUNE-specific account using the Service Now
 form. 
 
 If you do not have an FNAL account, you need to contact your supervisor and/or Institutional Board representative and then apply 
-for an account.  The application requires a contact person at Fermilab - that is Laura Rogas, [lrogas@fnal.gov](mailto:lrogas@fnal.gov). 
+for an account.  The application requires a contact person at Fermilab - that is Laura Rogas, <lrogas@fnal.gov>. 
 
 More info: [https://get-connected.fnal.gov/users/access/](https://get-connected.fnal.gov/users/access/).  
 Esablishing computing user access can take several weeks. 
@@ -266,7 +266,8 @@ After executing this command, you will have to use kinit again to get a new tick
 If you have tickets from a non-working kinit, be sure to use the corresponding kdestroy to remove them.  
 `klist` should return an empty list to make sure you have a clean setup before running the system-provided kinit.
 
-Some users have reported that an installation of Anaconda interferes with the use of the system kinit.  If you must use the kinit supplied with Anaconda, see these [instructions][anaconda-faq-kinit].
+Some users have reported that an installation of Anaconda interferes with the use of the system kinit.  
+If you must use the kinit supplied with Anaconda, see these [instructions][anaconda-faq-kinit].
 
 Check out the DUNE FAQ for a long list of possible error messages and suggested solutions. 
 
@@ -338,14 +339,13 @@ Try the following:
 touch ~/test.txt
 ```
 
-If it works, you are fine. If not:
+If it works, you are fine, if not:
 
 You may see errors like
 
 ```bash
 Could not chdir to home directory /nashome/x/xenon: Permission denied
 ```
-
 or it may complain about `.Xauthority` or other home area features.
 
 First check that you in fact did try to forward a ticket. 
@@ -353,7 +353,6 @@ First check that you in fact did try to forward a ticket.
 ```bash
 kinit -f -A username@FNAL.GOV
 ```
-
 And that your `~/.ssh/config` on the originating machine actually contains the lines listed above, as an operating system upgrade 
 may have changed them.
 
@@ -453,6 +452,8 @@ FIXME> challenge include aptainer include repair, currently these are hard coded
 > > {: .language-bash}
 > {: .solution}
 -->
+
+FIXME> verify aptainer bash statements are correct, repair for include style 
 
 ::::::::::::::::::::::: challenge
 
@@ -574,12 +575,11 @@ root -l -q $ROOTSYS/tutorials/dataframe/df013_InspectAnalysis.C
 
 You should see a plot that updates and then terminates.   You may need to `export DISPLAY=0:0` .
 
-    ### Caveats for later
+### Caveats for later
 
 You cannot submit jobs from the Container - you need to open a separate window, not do the apptainer and submit your jobs from that window. 
 
-
-          ## 4.2 Setting up DUNE software - Alma9 version
+## 4.2 Setting up DUNE software - Alma9 version
 -->
 
 We are moved to the Alma9 version of Unix, with limited support for SL7. 
@@ -593,7 +593,7 @@ We are using the super-computer packaging system [Spack][Spack documentation] to
 1. login into a Unix machine at FNAL (dunegpvmXX) or CERN (lxplus).
 2. run this setup 
 
-FIXME> al9_setup_2025a.md include, linking instead printing file:
+FIXME> al9_setup_2025a.md include, linking, here instead printing pasted file:
 <!--{% include al9_setup_2025a.md %}-->
 <!--See instead [al9 setup 2025a](al9_setup_2025a.md).-->
 
@@ -834,7 +834,6 @@ Your certificate is valid until: Wed Jan 27 18:03:55 2021
 {: .output} 
 -->
 
-
 FIXME> comment out this kx509 certificate, however noting discussion spoiler block function.
 
 :::::::::::::::::::::::::::::: discussion
@@ -913,7 +912,7 @@ We have moved from proxies to tokens for authentication as of 2025.
 
 #### Get and store your token
 
-FIXME> site baseurl link to sl7-tokens and ALma 9
+FIXME> site baseurl link to sl7-tokens and ALma 9 references Token.md
 
 <!--
 [Scientific Linux 7]({{ site.baseurl }}/Tokens/index.html#sl7-tokens-)
@@ -977,7 +976,6 @@ With this done, you should be able to submit jobs and access remote DUNE storage
 {: .challenge}
 -->
 
-
 :::::::::::::::::::::: Discussion
 
 ### If you have issues with tokens
@@ -986,7 +984,6 @@ Ask [#computing-training-basics](https://dunescience.slack.com/archives/C02TJDHU
 Please mention in your message it is the Step 6 of the setup. Thanks!
 
 :::::::::::::::::::::::::::::::::
-
 
 ## Set up on CERN machines
 
@@ -1063,7 +1060,6 @@ ls /afs/cern.ch/work/t/tjunk/public/may2023tutorialfiles/
 np04_raw_run005387_0019_dl5_reco_12900894_0_20181102T023521.root
 PDSPProd4_protoDUNE_sp_reco_stage1_p1GeV_35ms_sce_datadriven_41094796_0_20210121T214555Z.root
 ```
-
 ### Notify us
 
 You should be good to go.
@@ -1081,8 +1077,6 @@ Be sure to mention "Setup on CERN machines" if that is the case, and we will do 
 ## If you can list the files above, you should be able to do most of the tutorial on LArSoft.
 
 :::::::::::::::::::::
-
-
 
 <!--
 > ## Warning
@@ -1152,7 +1146,7 @@ See how you can make an alias so you don't have to type any of these long comman
 
 :::::::::::::::: spoiler
 
-You can store this in your (minimal) .bashrc or .profile if you want this alias to be available in all sessions. 
+You can store this in your (minimal) `.bashrc` or `.profile` if you want this alias to be available in all sessions. 
 
 Check your home directory on a DUNE gpvm by using the command `ls -al` to see if .bashrc or .profile exist, if not create either or both.
 Inserting an echo statement like `echo Running $PWD/.bashrc for $USER` at the bottom or top of the file.
@@ -1172,23 +1166,19 @@ For DUNE SL7 setup, you can type for instance:
 ```bash
 alias dune_setup7='source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh'
 ```
-
 or
 
 ```bash
 alias dune_setup9='source /cvmfs/larsoft.opensciencegrid.org/spack-packages/setup-env.sh'
 ```
-
 So after defining the alias typing 
 
 ```bash
 dune_setup9
 ```
-
 is identical to typping the long `source` item, and your terminal will execute the long command. 
 
 This will work for your current session. If you disconnect, the alias won't exist anymore, unless you included it in your .bashrc file.
-
 
 ::::::::::::::::::::::::
 
