@@ -1,34 +1,34 @@
 ---
-title: Common Error Messages
+title: 'Common Error Messages'
 teaching: 10
 exercises: 0
 --- 
+
 <!--permalink: ErrorMessages-->
 
-:::::::::::::::::::::::::::::::::::::::  questions
+:::::::::::::::::::::::::::::  questions
 
 - What common error messages do you see?
 
-::::::::::::::::::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::: objectives
 
 - Efficently omit common errors.
 - Reach out for help with questions on Slack.
 
-:::::::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::
 
-:::::::::::::::::::::::::::::: keypoints
+::::::::::::::::::::::::::: keypoints
 
 - If you have a question, another five have the same question.
 
-::::::::::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::
 
 ## Common Error Messages 
 
 <!--{% include Common-Error-Messages.toc.md %}-->
 FIXME> include Common-Error-Messages.toc.md
-
 
 ###  Error: /usr/bin/xauth: unable to write authority file
 
@@ -40,7 +40,6 @@ Do a kinit in your terminal session, or possibly you really have filled your hom
 Note that `setup` is a UPS command.  
 You need to be running in the Apptainer and setup the DUNE ups system - check out the instructions in 
 [SL7 setup](sl7_setup.md).  <!-- this file sits in the same directory as setup.md does.-->
-
 
 ### SyntaxError: future feature annotations is not defined
 
@@ -67,7 +66,7 @@ spack load root@6.28.12
 ```
 
   Choose a version and then
- ```bash
+```bash
   spack load somecode@6.28.12
 ```
 

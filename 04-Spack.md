@@ -32,6 +32,7 @@ FIXME> include 04-Spack.toc.md repair
 
 ## What is Spack and why do we need it?
 
+For more information, see [Spack ReadtheDocs](https://spack.readthedocs.io/en/latest/package_fundamentals.html).
 
 ## Note 
 
